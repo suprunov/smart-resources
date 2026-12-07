@@ -1,7 +1,7 @@
 """Publish explicit catalog assets to this repository's Releases using Git Credential Manager.
 No tokens are written to files, arguments or logs. Existing differing assets are never replaced.
 """
-import argparse,hashlib,http.client,json,os,pathlib,subprocess,time,urllib.request,urllib.parse,concurrent.futures
+import argparse,hashlib,http.client,json,os,pathlib,subprocess,time,urllib.request,urllib.parse,concurrent.futures,socket
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 REPO='suprunov/smart-resources'
 def sha(p):
@@ -50,6 +50,9 @@ def main():
         if upload.scheme!='https' or upload.hostname!='uploads.github.com':raise ValueError('Unexpected upload host')
         conn=http.client.HTTPSConnection(upload.hostname,timeout=300)
         try:
+            # Windows' default 64 KiB send buffer throttles a long TLS upload on high-RTT links.
+            conn.connect()
+            conn.sock.setsockopt(socket.SOL_SOCKET,socket.SO_SNDBUF,4*1024*1024)
             url=upload.path+'?'+urllib.parse.urlencode({'name':row['file']})
             conn.putrequest('POST',url)
             for key,value in {**headers,'Content-Type':'application/octet-stream','Content-Length':str(row['bytes'])}.items():conn.putheader(key,value)
