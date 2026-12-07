@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "runtime": {
+    "package": "onnxruntime-web",
+    "version": "1.30.0",
+    "provider": "wasm",
+    "numThreads": 1,
+    "proxy": false,
+    "gpu": false
+  },
+  "assets": {
+    "yunet.onnx": {
+      "file": "yunet.onnx",
+      "bytes": 232589,
+      "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+      "component": "YuNet",
+      "version": "2023mar",
+      "source": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+      "sourceCommit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+      "license": "MIT",
+      "licenseFile": "licenses/YuNet-MIT.txt",
+      "upstreamIntegrity": {
+        "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+      },
+      "mime": "application/octet-stream"
+    },
+    "u2netp.onnx": {
+      "file": "u2netp.onnx",
+      "bytes": 4574861,
+      "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+      "component": "U2-NetP",
+      "version": "rembg-v0.0.0/asset-85857953",
+      "source": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx",
+      "sourceCommit": "c5b48b0417a0254df7d461efa14573597f369a83",
+      "license": "Apache-2.0 (U2-Net weights/source); MIT rembg conversion/distribution code",
+      "licenseFile": "licenses/U2-Net-Apache-2.0.txt",
+      "provenance": {
+        "architectureRepository": "https://github.com/xuebinqin/U-2-Net",
+        "architectureCommit": "ac7e1c817ecab7c7dff5ce6b1abba61cd213ff29",
+        "modelMapping": "https://raw.githubusercontent.com/danielgatis/rembg/c5b48b0417a0254df7d461efa14573597f369a83/README.md#models",
+        "checksumRegistry": "https://raw.githubusercontent.com/danielgatis/rembg/c5b48b0417a0254df7d461efa14573597f369a83/rembg/sessions/u2netp.py",
+        "md5": "8e83ca70e441ab06c318d82300c84806"
+      },
+      "mime": "application/octet-stream"
+    },
+    "ort-wasm-simd-threaded.wasm": {
+      "file": "ort-wasm-simd-threaded.wasm",
+      "bytes": 14239897,
+      "sha256": "3398c10d07d229bd91b364548e130e0e51a8e5704b88c7c083ebbeb78842dee2",
+      "component": "ONNX Runtime CPU/WASM",
+      "version": "1.30.0",
+      "source": "npm:onnxruntime-web@1.30.0",
+      "license": "MIT and included third-party notices",
+      "licenseFile": "licenses/ONNX-Runtime-MIT.txt",
+      "mime": "application/wasm"
+    },
+    "ort-wasm-simd-threaded.mjs": {
+      "file": "ort-wasm-simd-threaded.mjs",
+      "bytes": 24381,
+      "sha256": "e13f7f94fc51b4ca72b12faeb1ee95f4ace6dfbc8939bc718aabdc0a27c4299b",
+      "component": "ONNX Runtime WASM module",
+      "version": "1.30.0",
+      "source": "npm:onnxruntime-web@1.30.0",
+      "license": "MIT and included third-party notices",
+      "licenseFile": "licenses/ONNX-Runtime-MIT.txt",
+      "mime": "text/javascript"
+    },
+    "pose.onnx": {
+      "file": "pose.onnx",
+      "bytes": 5557238,
+      "sha256": "9d89c599319a18fb7d2e28451a883476164543182bafca5f09eb2cf767ed2f3f",
+      "component": "MediaPipe Pose (OpenCV Zoo)",
+      "version": "2023mar",
+      "source": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/pose_estimation_mediapipe/pose_estimation_mediapipe_2023mar.onnx",
+      "sourceCommit": "48b10fa505aeb51fbd127fc60a5c660040e823b7",
+      "license": "Apache-2.0, all files including weights in upstream model directory",
+      "licenseFile": "licenses/MediaPipe-Pose-Apache-2.0.txt",
+      "mime": "application/octet-stream"
+    }
+  },
+  "models": {
+    "yunet": {
+      "inputFormat": "float32 NCHW BGR 0..255, square letterbox 640",
+      "decodeSource": "https://raw.githubusercontent.com/opencv/opencv/7dc486f74c625533a3b1fcdcbe6fc082ca25a945/modules/objdetect/src/face_detect.cpp"
+    },
+    "u2netp": {
+      "inputFormat": "float32 NCHW RGB 320x320 warp, image max normalization, ImageNet mean/std",
+      "postprocess": "First output channel, min-max probabilities, inverse resize to original, soft alpha"
+    },
+    "pose": {
+      "inputFormat": "float32 NHWC RGB [0,1], 256x256; heuristic 3x portrait ROI with area resampling and 8% top padding",
+      "decodeSource": "https://github.com/opencv/opencv_zoo/blob/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/pose_estimation_mediapipe/mp_pose.py",
+      "limits": "Diagnostic only: quality acceptance FAILED on controlled shoulder skew. Applying automatic correction is disabled. Geometry gates alone are insufficient."
+    }
+  },
+  "redistributionBasis": "YuNet model directory MIT. Exact U2-NetP ONNX is the checksum-pinned artifact linked as U2-NetP to the Apache-2.0 U-2-Net source by rembg upstream; retain original Apache-2.0 and rembg MIT notices. Other rembg models are not included.",
+  "startupDownloads": false
+}

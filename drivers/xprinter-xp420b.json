@@ -1,0 +1,16 @@
+{
+  "model": "Xprinter XP-420B",
+  "platform": "Windows x64",
+  "testedDriverVersion": "12.6.0.0",
+  "testedResolutionDpi": 203,
+  "testedMediaMm": [[60, 60], [60, 40]],
+  "mediaType": "gap",
+  "officialModelPage": "https://www.xprintertech.com/download/xp-420b",
+  "officialDriverPage": "https://www.bartendersoftware.com/resources/printer-drivers/xprinter/xprinter-xp-420b",
+  "distribution": "official-links-only",
+  "reason": "Public redistribution permission for the Seagull driver package has not been established. Installed driver backup stays local and is not a Release asset.",
+  "testedInfSha256": "96d30a75caa7921f3fdbff1a916e1e450bf143d0072c7efbbbd32fa4ccf6822f",
+  "testedCatalogSha256": "493e28bcbee5e1cdcfc4fbadd2e2c686316a8847229997431a80d7faa299f888",
+  "catalogAuthenticode": "Valid",
+  "driverInstallAutomatic": false
+}

@@ -1,0 +1,5485 @@
+{
+  "schemaVersion": 1,
+  "rights": "Owner-authorized PNG usage/distribution: P2A §10 and owner Trello decision 2026-10-25.",
+  "geometry": "Pixels only; overlay placement is manually relative to crop, never physical_* metadata.",
+  "items": [
+    {
+      "id": "FORM-FDB6589A916B",
+      "name": "Мужская форменная одежда — ефрейтор",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-40A7C890C838",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-412CB91B0356",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-48EC166D556B",
+      "name": "Мужская форменная одежда — майор",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 952,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D2403F68AF4E",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C380D5CC4A8D",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-DA7FB6F1A151",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 952,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-71DD0C6956D0",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 952,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C446AEBDAD5B",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A492EE02F622",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D4453AA62D21",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-085A2F9DB994",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-66C4B9E527D7",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-77229F665434",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-42A3A46E0429",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "armed-forces-air-force",
+      "categoryName": "Военно-воздушные силы",
+      "width": 1600,
+      "height": 934,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-396B331E4E6E",
+      "name": "Женская форменная одежда — ефрейтор",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1282,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FB2926D933E0",
+      "name": "Женская форменная одежда — капитан",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1282,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-002A789A51D5",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1285,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-AA436C4730EA",
+      "name": "Женская форменная одежда — майор",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1276,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0BEA959A23DF",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1279,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A847BA1393A8",
+      "name": "Женская форменная одежда — младший сержант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1285,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A2CB069BDF84",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1276,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-6220A1727C45",
+      "name": "Женская форменная одежда — полковник",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1282,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5F569B8DA1E4",
+      "name": "Женская форменная одежда — прапорщик",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1276,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-194651932850",
+      "name": "Женская форменная одежда — рядовой",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1282,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-52972902935A",
+      "name": "Женская форменная одежда — сержант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1288,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-377BF37E9FCD",
+      "name": "Женская форменная одежда — старшина",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1285,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-22767CC25787",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1282,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-4170A8E9EB32",
+      "name": "Женская форменная одежда — старший прапорщик",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1282,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D5BF8B4A5C47",
+      "name": "Женская форменная одежда — старший сержант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1285,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-906FB2315D91",
+      "name": "Мужская форменная одежда — ефрейтор",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E7A76D0908F5",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9EDAEC72F167",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FDB46A83477B",
+      "name": "Мужская форменная одежда — майор",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F725EA08158E",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F396FFBC765E",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E415FB7BFAAE",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3C9F83C31DC0",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-4ABC7C4E3805",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7640675A6782",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-4834036B543D",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C0CD209BB2E7",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3C94C5E96984",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5104204AE52B",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8396A03F4519",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "armed-forces-general",
+      "categoryName": "Общевойсковая форма",
+      "width": 1600,
+      "height": 1064,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5064ED31AF00",
+      "name": "Женская форменная одежда — ефрейтор",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2C1D8A15620C",
+      "name": "Женская форменная одежда — капитан",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-22931C1CA64F",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E9AAD01518C2",
+      "name": "Женская форменная одежда — майор",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-945A22585234",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-105C772BE542",
+      "name": "Женская форменная одежда — младший сержант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-60A1A21D3E71",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-758B10DF3A99",
+      "name": "Женская форменная одежда — полковник",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1D416B29692A",
+      "name": "Женская форменная одежда — прапорщик",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-00C51EDF3997",
+      "name": "Женская форменная одежда — рядовой",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E40882C14318",
+      "name": "Женская форменная одежда — сержант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-69334A20935C",
+      "name": "Женская форменная одежда — старшина",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-83F6A7B51BE9",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-98864B731910",
+      "name": "Женская форменная одежда — старший прапорщик",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B2DBEC4DD432",
+      "name": "Женская форменная одежда — старший сержант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1291,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-67E1F13A657F",
+      "name": "Мужская форменная одежда — ефрейтор",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-34A867ABA351",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B26A5B67A933",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-AC861A07731B",
+      "name": "Мужская форменная одежда — майор",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C689C9DEB90E",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B7F888F387B6",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1CADE35C7C5A",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-933DEF58D778",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E78052D129DA",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FFCE250F024F",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-249FA354D122",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7EDA00DF7DCB",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0CB2CEF9D490",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A4A961F61B94",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FD22B44F9FB2",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "armed-forces-missile-artillery",
+      "categoryName": "Ракетные войска и артиллерия",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0402191B6D4E",
+      "name": "Мужская форменная одежда — главный корабельный старшина",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3C2BE83A1417",
+      "name": "Мужская форменная одежда — главный старшина",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-70B0D9DFDC87",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-16B8D57DA2B7",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-79D671681BC0",
+      "name": "Мужская форменная одежда — мичман",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1DF43157A4FC",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A7001528C81A",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-AFB13ECAA408",
+      "name": "Мужская форменная одежда — старшина 1 статьи",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A21AC6CB2274",
+      "name": "Мужская форменная одежда — старшина 2 статьи",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-92641A499CF9",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-82C41CDFC201",
+      "name": "Мужская форменная одежда — старший матрос",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A9262DD8E69D",
+      "name": "Мужская форменная одежда — старший мичман",
+      "category": "armed-forces-navy",
+      "categoryName": "Военно-морской флот",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D1DBB24C9D93",
+      "name": "Женская классическая одежда — блузка",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 979,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-5DF4F440C94A",
+      "name": "Женская классическая одежда — блузка, с шейным платком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1123,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-AE761A9E6165",
+      "name": "Женская классическая одежда — пиджак, с белой блузкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1139,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-CE327ECD826F",
+      "name": "Женская классическая одежда — пиджак, с белой блузкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1245,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-FC6DFDA37659",
+      "name": "Женская классическая одежда — пиджак, с белой блузкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1266,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-5A808574A0F5",
+      "name": "Женская классическая одежда — пиджак, с белой блузкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1244,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-1A91FE94FE3C",
+      "name": "Женская классическая одежда — пиджак, с водолазкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1309,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-139F53F9D235",
+      "name": "Женская классическая одежда — пиджак, с водолазкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1056,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-F507057DA20F",
+      "name": "Женская классическая одежда — рубашка, с голубым галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1080,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-E12897023ABF",
+      "name": "Женская классическая одежда — рубашка, с голубым галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1203,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-A2CCC6F23BB5",
+      "name": "Женская классическая одежда — жилет, с белой блузкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1152,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-6FCB301B7569",
+      "name": "Женская классическая одежда — жилет, с белой блузкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1181,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-FE9BD6561786",
+      "name": "Женская классическая одежда — жилет, с белой блузкой и украшением",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1032,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-355C49A0CD16",
+      "name": "Мужская классическая одежда — костюм, с чёрной рубашкой",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1179,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-F29A5401F965",
+      "name": "Мужская классическая одежда — костюм, с чёрным галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 992,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-D5000C20C5CC",
+      "name": "Мужская классическая одежда — костюм, с чёрным галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1272,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-14DBFB7EEFB9",
+      "name": "Мужская классическая одежда — костюм, с полосатым галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1157,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-D2EBB2D3FB20",
+      "name": "Мужская классическая одежда — костюм, со светлым галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1134,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-9098D685C369",
+      "name": "Мужская классическая одежда — костюм, с полосатым галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1083,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-C91A963A88E7",
+      "name": "Мужская классическая одежда — костюм, с чёрным галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1157,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-7F6FC4BD4D89",
+      "name": "Мужская классическая одежда — костюм, со светлым полосатым галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1179,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-2C41A38C0001",
+      "name": "Мужская классическая одежда — пиджак, со светлым галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 984,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-AB7747879945",
+      "name": "Мужская классическая одежда — рубашка, с чёрным галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1088,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-C4E05B555677",
+      "name": "Мужская классическая одежда — жилет, с рубашкой и галстуком",
+      "category": "civilian",
+      "categoryName": "Гражданская одежда",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Подтвердить пол модели по первичному источнику.",
+        "Подтвердить тип одежды и цвет по первичному источнику."
+      ]
+    },
+    {
+      "id": "FORM-6BD525472A44",
+      "name": "Мужская форменная одежда — референт 1 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1112,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-70907460772A",
+      "name": "Мужская форменная одежда — референт 2 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1112,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-032BF6F1652F",
+      "name": "Мужская форменная одежда — референт 3 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1115,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E8F192597672",
+      "name": "Мужская форменная одежда — секретарь 1 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1157,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-36EB1594F3D7",
+      "name": "Мужская форменная одежда — секретарь 2 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1157,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-43D969651458",
+      "name": "Мужская форменная одежда — секретарь 3 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1157,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-643097BFF562",
+      "name": "Мужская форменная одежда — советник 1 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1115,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-312A1E10DCD1",
+      "name": "Мужская форменная одежда — советник 2 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1112,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-30F2252224D8",
+      "name": "Мужская форменная одежда — советник 3 класса",
+      "category": "fns",
+      "categoryName": "ФНС России",
+      "width": 1600,
+      "height": 1115,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B062AA9707C4",
+      "name": "Женская форменная одежда — капитан",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1209,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-CC74FF5529D3",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1212,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D0C401532982",
+      "name": "Женская форменная одежда — майор",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-AB8AF19191FC",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-666A6D5F0959",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1209,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-4D8AA998BCF2",
+      "name": "Женская форменная одежда — полковник",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-91ECE0BFF8E2",
+      "name": "Женская форменная одежда — прапорщик",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1212,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C6997F5AF7BD",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1210,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F0D141CE3B4D",
+      "name": "Женская форменная одежда — старший прапорщик",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1210,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D47DD9E8F027",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1185,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-53695BAB8896",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1185,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-DB5F66958383",
+      "name": "Мужская форменная одежда — майор",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1182,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9259A6F70985",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1185,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F01F8CEA6B2A",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1185,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A1DD94818AE2",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1185,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-76216671856D",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1186,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-31875BBE0F56",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1184,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-393535702E5D",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "fsb",
+      "categoryName": "ФСБ России",
+      "width": 1600,
+      "height": 1185,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F097C0B4C0C8",
+      "name": "Женская форменная одежда — капитан",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1101,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7581B77C02AD",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1101,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C24497C10CBE",
+      "name": "Женская форменная одежда — майор",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1085,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C28541FFC9E2",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1101,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-4D25F248B4A2",
+      "name": "Женская форменная одежда — младший сержант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1092,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BC3DE9AB35FA",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1085,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-DDEB4E8B1015",
+      "name": "Женская форменная одежда — полковник",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1085,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7887ACE6492B",
+      "name": "Женская форменная одежда — прапорщик",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1101,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-AD8ADC92CF82",
+      "name": "Женская форменная одежда — рядовой",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1106,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5FE841EF08E4",
+      "name": "Женская форменная одежда — сержант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1092,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9AA46678A805",
+      "name": "Женская форменная одежда — старшина",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1092,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0F1F125101A5",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1101,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-67F935B25A73",
+      "name": "Женская форменная одежда — старший прапорщик",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1101,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-53AB00CA3789",
+      "name": "Женская форменная одежда — старший сержант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1092,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-AFFEA169F155",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1386,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FEC01A07BD2D",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1386,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-79EB940339AA",
+      "name": "Мужская форменная одежда — майор",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1304,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-15CF2328C0A7",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1386,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8608AE2D358D",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1414,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A42AEDC9736A",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1344,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3890D9F407ED",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1312,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7DE2599F28E1",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1435,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-402721B6BAA4",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1405,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-87B595A9F7FF",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1414,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-082D1AC5AE23",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1331,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E2ABB43D913E",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1386,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D3DFB164E74F",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1432,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5CB1C4124E7D",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "fsin",
+      "categoryName": "ФСИН России",
+      "width": 1600,
+      "height": 1405,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-6FAAB9097510",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "fso",
+      "categoryName": "ФСО России",
+      "width": 1600,
+      "height": 1155,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2E4AFA50F581",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "fso",
+      "categoryName": "ФСО России",
+      "width": 1600,
+      "height": 1160,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C734D446DB92",
+      "name": "Мужская форменная одежда — майор",
+      "category": "fso",
+      "categoryName": "ФСО России",
+      "width": 1600,
+      "height": 1155,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FF886FAF4EB1",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "fso",
+      "categoryName": "ФСО России",
+      "width": 1600,
+      "height": 1186,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A6D0FCC80B0E",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "fso",
+      "categoryName": "ФСО России",
+      "width": 1600,
+      "height": 1155,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-480AE42A8FB4",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "fso",
+      "categoryName": "ФСО России",
+      "width": 1600,
+      "height": 1155,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-EB5EA3C356F0",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "fso",
+      "categoryName": "ФСО России",
+      "width": 1600,
+      "height": 1186,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-148872A6B1CA",
+      "name": "Женская форменная одежда — секретарь 1 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-10FA4D1A22ED",
+      "name": "Женская форменная одежда — секретарь 2 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3789F16CF21E",
+      "name": "Женская форменная одежда — секретарь 3 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-EDB2C2B81E36",
+      "name": "Женская форменная одежда — советник юстиции 1 кл",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E6560CF6EAFE",
+      "name": "Женская форменная одежда — советник юстиции 2 кл",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F3D737A8AF44",
+      "name": "Женская форменная одежда — советник юстиции 3 кл",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A471199B627E",
+      "name": "Женская форменная одежда — юрист 1 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5E850404D59C",
+      "name": "Женская форменная одежда — юрист 2 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-36FE59256423",
+      "name": "Женская форменная одежда — юрист 3 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-CF799B3EB2D9",
+      "name": "Мужская форменная одежда — секретарь 1 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A59458FD615F",
+      "name": "Мужская форменная одежда — секретарь 2 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-20275C6BA7A6",
+      "name": "Мужская форменная одежда — секретарь 3 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-45E6A3AEA91D",
+      "name": "Мужская форменная одежда — советник юстиции 1 кл",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E854F1021B9E",
+      "name": "Мужская форменная одежда — советник юстиции 2 кл",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FDFE63EFCA74",
+      "name": "Мужская форменная одежда — советник юстиции 3 кл",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3DC153E3674F",
+      "name": "Мужская форменная одежда — юрист 1 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BBDE3F47DFBC",
+      "name": "Мужская форменная одежда — юрист 2 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C77FDAD6D3AA",
+      "name": "Мужская форменная одежда — юрист 3 класса",
+      "category": "fssp",
+      "categoryName": "ФССП России",
+      "width": 1600,
+      "height": 1229,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D56833FBF4F7",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-6854243BEF7B",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5352C7BDA93A",
+      "name": "Мужская форменная одежда — майор",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1346,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-932BC6D07F32",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3ED30025A2DF",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1346,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-58A8DDED6116",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1346,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-96D857D33FDC",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9AF713EF2F1C",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8F4F61CBA0DD",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "fts",
+      "categoryName": "ФТС России",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-026A74BD442B",
+      "name": "Женская форменная одежда — капитан",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1506,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-07ABA4B6F068",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1509,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8D769CA75CC7",
+      "name": "Женская форменная одежда — майор",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1509,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-587B995AD78B",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1517,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-EC8756B7E049",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1520,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C8C4F8618A91",
+      "name": "Женская форменная одежда — полковник",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1506,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-60765527856F",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1506,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1DB251812712",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1021,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-80F0CF0CFD2C",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1016,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1BF7399AB034",
+      "name": "Мужская форменная одежда — майор",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1000,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C452DF9BF199",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1517,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-20FE512FA12C",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 997,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D5944A18CDFD",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 971,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-84D90B43D562",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "investigative-committee",
+      "categoryName": "Следственный комитет РФ",
+      "width": 1600,
+      "height": 1014,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-87BBBF80F554",
+      "name": "Женская форменная одежда — неоднозначные знаки различия",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Уточнить звание по первичному источнику или официальному образцу знаков различия."
+      ]
+    },
+    {
+      "id": "FORM-6B2A3789E9C7",
+      "name": "Женская форменная одежда — капитан",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BA1D36CE1881",
+      "name": "Женская форменная одежда — курсант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1360,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-4D5EE44D7AB8",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D50C26A69162",
+      "name": "Женская форменная одежда — майор",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BA74084A2F13",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3B49DDF8ABE4",
+      "name": "Женская форменная одежда — младший сержант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3BC4E015DFA8",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5DF4DC95CCBE",
+      "name": "Женская форменная одежда — полковник",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7C0102E3E35C",
+      "name": "Женская форменная одежда — прапорщик",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1389,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2102768223D1",
+      "name": "Женская форменная одежда — сержант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1379,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7BA4C7A22D54",
+      "name": "Женская форменная одежда — старшина",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1306,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0D67BF79FF2E",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1397,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-256C0EB00BBB",
+      "name": "Женская форменная одежда — старший прапорщик",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1389,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9557C1F60A14",
+      "name": "Женская форменная одежда — старший сержант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1306,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-889BC3D246C4",
+      "name": "Мужская форменная одежда — неоднозначные знаки различия",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": true,
+      "reviewQuestions": [
+        "Уточнить звание по первичному источнику или официальному образцу знаков различия."
+      ]
+    },
+    {
+      "id": "FORM-C62039A05BA9",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-97F03D873A58",
+      "name": "Мужская форменная одежда — курсант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0FFA10DD9665",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3883A7358944",
+      "name": "Мужская форменная одежда — майор",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0CA2478A7C2D",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BBE7229A6F80",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-730E951B975B",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-CA925248B04D",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1226,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B9B63571C133",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2725B02501ED",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F087707A04D2",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-933FE69BCB21",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8CB623063BAF",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1176,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-CFA70667DABA",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "mchs",
+      "categoryName": "МЧС России",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-99A3FBAF96FE",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-11E03BE8315A",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0817039ECF46",
+      "name": "Мужская форменная одежда — майор",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1240,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-83D968C67DAD",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5950B02C496C",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1195,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9BEB885CA71C",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1240,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B0FE08BF43F4",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1648,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FFAA6852B934",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1195,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-AB54019FECAB",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1195,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D4C6FACBC40D",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1195,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-73F559048501",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-470875A75FB0",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1451,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9119FBF83A36",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1195,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-DF91414EBB14",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "minjust",
+      "categoryName": "Министерство юстиции РФ",
+      "width": 1600,
+      "height": 1195,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-113959A511D3",
+      "name": "Женская форменная одежда — капитан",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1490,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-DF6D43187162",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1421,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F2051085A89E",
+      "name": "Женская форменная одежда — майор",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1523,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-854DDD9EA48A",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1487,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-6385BC1FC454",
+      "name": "Женская форменная одежда — младший сержант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1481,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B00822AE89F2",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1490,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-659CF86407FE",
+      "name": "Женская форменная одежда — полковник",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1490,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-CC096A404CC2",
+      "name": "Женская форменная одежда — прапорщик",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1492,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8B8AAE0A9A90",
+      "name": "Женская форменная одежда — рядовой",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1446,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-73584F0A1F13",
+      "name": "Женская форменная одежда — сержант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1487,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-564792F28C2A",
+      "name": "Женская форменная одежда — старшина",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1484,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3B0D955AA215",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1421,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-0359740879E0",
+      "name": "Женская форменная одежда — старший прапорщик",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1490,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C0320312E61E",
+      "name": "Женская форменная одежда — старший сержант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1484,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-43B2D72409C7",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1567,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-B42913D24198",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1567,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-956D5267829F",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1368,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E1A9DC2534D4",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1446,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C92ABB5443A5",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1360,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E373931CAB60",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1368,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-62BF66160682",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1567,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2A5F4F0F2029",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "mvd-internal-service",
+      "categoryName": "Внутренняя служба",
+      "width": 1600,
+      "height": 1567,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A57237A85753",
+      "name": "Женская форменная одежда — капитан",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1491,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-6391329D1F9C",
+      "name": "Женская форменная одежда — лейтенант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1421,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F19EBC4880FD",
+      "name": "Женская форменная одежда — майор",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1525,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1B0CEFC832E6",
+      "name": "Женская форменная одежда — младший лейтенант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1488,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-86509A69A2F8",
+      "name": "Женская форменная одежда — младший сержант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1494,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-70D61E05F2B5",
+      "name": "Женская форменная одежда — подполковник",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1491,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-372D70DF6A18",
+      "name": "Женская форменная одежда — полковник",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1491,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7797E0D2F333",
+      "name": "Женская форменная одежда — прапорщик",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1494,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C3FAFA45DDF7",
+      "name": "Женская форменная одежда — рядовой",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1523,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-366A7C8E5354",
+      "name": "Женская форменная одежда — сержант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1488,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3FA190905751",
+      "name": "Женская форменная одежда — старшина",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1485,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8645917B45E5",
+      "name": "Женская форменная одежда — старший лейтенант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1421,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-578357FB7761",
+      "name": "Женская форменная одежда — старший прапорщик",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1491,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2C0316D00843",
+      "name": "Женская форменная одежда — старший сержант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1477,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-08FCE1A330BC",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1389,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D1896C224213",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1378,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-00D04668198D",
+      "name": "Мужская форменная одежда — майор",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1392,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8434B4626D41",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1385,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8EFFB87834C6",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1334,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-39402E893835",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1366,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2CAA7D6F07E4",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1305,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9E28D8A206BA",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1371,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7433082FC819",
+      "name": "Мужская форменная одежда — рядовой",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1280,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FFA0D07AE151",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1360,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A74FB3EAE397",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1372,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-3F561CBF9066",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1398,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FFDD16EE9AF7",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1364,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-140DD7B46D9F",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "mvd-police",
+      "categoryName": "Полиция",
+      "width": 1600,
+      "height": 1328,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F00C97DA9308",
+      "name": "Женская форменная одежда — младший советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-59A4D051A81A",
+      "name": "Женская форменная одежда — младший советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-6BFDA79F3955",
+      "name": "Женская форменная одежда — советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1294,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1B7E0095E944",
+      "name": "Женская форменная одежда — советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1294,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9360E9D2C933",
+      "name": "Женская форменная одежда — старший советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1203,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-70AB8CEB5012",
+      "name": "Женская форменная одежда — старший советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1203,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E7165BDCB3E5",
+      "name": "Женская форменная одежда — юрист 1 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1106,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BAA1A5A5D778",
+      "name": "Женская форменная одежда — юрист 1 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1106,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D18698D3A87D",
+      "name": "Женская форменная одежда — юрист 2 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1181,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5C9A2738858D",
+      "name": "Женская форменная одежда — юрист 2 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1181,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-9E3FC53E8CAE",
+      "name": "Женская форменная одежда — юрист 3 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1219,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-437FEF130BB4",
+      "name": "Женская форменная одежда — юрист 3 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1232,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-577A8BAB570E",
+      "name": "Мужская форменная одежда — младший советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1189,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-5D9AAF44D8E4",
+      "name": "Мужская форменная одежда — советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1211,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A2EEF0966133",
+      "name": "Мужская форменная одежда — старший советник",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1165,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-A39DC7C3A7F1",
+      "name": "Мужская форменная одежда — юрист 1 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1280,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BEB7AA4FDF18",
+      "name": "Мужская форменная одежда — юрист 2 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1357,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-47309BFF2F73",
+      "name": "Мужская форменная одежда — юрист 3 класса",
+      "category": "prosecutor-office",
+      "categoryName": "Прокуратура РФ",
+      "width": 1600,
+      "height": 1174,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7130048B6D10",
+      "name": "Мужская форменная одежда — капитан",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C5C7CCB435BA",
+      "name": "Мужская форменная одежда — лейтенант",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7622FEA2926D",
+      "name": "Мужская форменная одежда — майор",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-376D0B123180",
+      "name": "Мужская форменная одежда — младший лейтенант",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FBC5A6DA1CEB",
+      "name": "Мужская форменная одежда — младший сержант",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-40909FB498F0",
+      "name": "Мужская форменная одежда — подполковник",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-8270D9C077CA",
+      "name": "Мужская форменная одежда — полковник",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-1D0772E9FBE5",
+      "name": "Мужская форменная одежда — прапорщик",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1273,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7B18748DBDC6",
+      "name": "Мужская форменная одежда — сержант",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-DD17EEBB697E",
+      "name": "Мужская форменная одежда — старшина",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1273,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C0BF0F1C3842",
+      "name": "Мужская форменная одежда — старший лейтенант",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1273,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-00B75383E631",
+      "name": "Мужская форменная одежда — старший прапорщик",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-DEB48FC7DCAA",
+      "name": "Мужская форменная одежда — старший сержант",
+      "category": "rosgvardiya",
+      "categoryName": "Росгвардия",
+      "width": 1600,
+      "height": 1286,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-354A8B320C1C",
+      "name": "Женская форменная одежда — референт 1 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-4E8B5E1EEA0E",
+      "name": "Женская форменная одежда — референт 2 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-95F69797A9AE",
+      "name": "Женская форменная одежда — референт 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-33472F491F6D",
+      "name": "Женская форменная одежда — советник 1 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-130E38B0BA6A",
+      "name": "Женская форменная одежда — советник 1 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-E2D7953A3569",
+      "name": "Женская форменная одежда — советник 2 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-BF3E75CBED96",
+      "name": "Женская форменная одежда — советник 2 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-FFEA4C3A132F",
+      "name": "Женская форменная одежда — советник 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7D39C87D55FF",
+      "name": "Женская форменная одежда — советник 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1208,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D55584BB7906",
+      "name": "Мужская форменная одежда — государственный советник 1 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1235,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-52E9AF601530",
+      "name": "Мужская форменная одежда — государственный советник 2 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1235,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-D70AFA9AB786",
+      "name": "Мужская форменная одежда — государственный советник 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1235,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-31971BB4BCC1",
+      "name": "Мужская форменная одежда — референт 2 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-7359FD49C871",
+      "name": "Мужская форменная одежда — референт 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-295EB9966398",
+      "name": "Мужская форменная одежда — референт 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-2D27A4C4147A",
+      "name": "Мужская форменная одежда — секретарь 1 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F074057E49FA",
+      "name": "Мужская форменная одежда — секретарь 2 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C49450DD63DB",
+      "name": "Мужская форменная одежда — секретарь 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-F3252FA9062E",
+      "name": "Мужская форменная одежда — советник 1 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-C6BB4C5CFAC3",
+      "name": "Мужская форменная одежда — советник 2 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1231,
+      "needsReview": false,
+      "reviewQuestions": []
+    },
+    {
+      "id": "FORM-474001BAD64D",
+      "name": "Мужская форменная одежда — советник 3 класса",
+      "category": "rospotrebnadzor",
+      "categoryName": "Роспотребнадзор",
+      "width": 1600,
+      "height": 1232,
+      "needsReview": false,
+      "reviewQuestions": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "FORM-FDB6589A916B",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-efreytor.png",
+      "sha256": "a6339324abb4f0cac04ce3bcd0732f33c149219329a109ffd7c875425cd18abf"
+    },
+    {
+      "id": "FORM-40A7C890C838",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-kapitan.png",
+      "sha256": "b5bf7a37bb8a31185e54792cec1d36fdc5e930608386c635bfb8bd9baf92a40d"
+    },
+    {
+      "id": "FORM-412CB91B0356",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-leytenant.png",
+      "sha256": "6fdb34325b01cb755334a2c565a695c0b04a1be5aa79363fbf762381c2cda461"
+    },
+    {
+      "id": "FORM-48EC166D556B",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-mayor.png",
+      "sha256": "37967db5e75468fa6dbf9641628e11b35e67aeecfdbef972686f9f5914545d40"
+    },
+    {
+      "id": "FORM-D2403F68AF4E",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-mladshiy-leytenant.png",
+      "sha256": "18e2f5b91175bfed33ced04771c1c042898ce84c964a1e861be4ce487629679e"
+    },
+    {
+      "id": "FORM-C380D5CC4A8D",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-mladshiy-serzhant.png",
+      "sha256": "6325d74e38d7953700b5b1d89d675f7f82c772f0fd488101065b9ad47a069771"
+    },
+    {
+      "id": "FORM-DA7FB6F1A151",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-podpolkovnik.png",
+      "sha256": "a599d71f6c8051fbd82dcfee0d24bbd02f15ed5a47aa028944ef4eeb0d445f78"
+    },
+    {
+      "id": "FORM-71DD0C6956D0",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-polkovnik.png",
+      "sha256": "c75235571c7d3d8bcdc308fb2f9626ac3fe95b7e9e6622f8d7ecf3c2b9596752"
+    },
+    {
+      "id": "FORM-C446AEBDAD5B",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-praporshchik.png",
+      "sha256": "b06e3c444f846d605014c36a51c9628fa34328c1bddc1778691ed0f8546cbe48"
+    },
+    {
+      "id": "FORM-A492EE02F622",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-ryadovoy.png",
+      "sha256": "2ea2d4a8ffff2cc7d63c3549ef607ca2d97813fb1c8e215e66496c74474d5a36"
+    },
+    {
+      "id": "FORM-D4453AA62D21",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-serzhant.png",
+      "sha256": "8750dc382ac3ed891789de2cae223debdc2a6cf667d4d2aba88ae3591d43682e"
+    },
+    {
+      "id": "FORM-085A2F9DB994",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-starshina.png",
+      "sha256": "b3d4eced392c0ceec3ff3c9299ba8197fcccef8e816c14d20a712085a8149abc"
+    },
+    {
+      "id": "FORM-66C4B9E527D7",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-starshiy-leytenant.png",
+      "sha256": "9a3528dbac6addbe52e9a24d50d6f5aceac40a7fcea49e3373abc5d2f03620f3"
+    },
+    {
+      "id": "FORM-77229F665434",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-starshiy-praporshchik.png",
+      "sha256": "8eeefff4b996072812fc72647022d7a19ccd911daaa78e2ac10d7e4704c1614e"
+    },
+    {
+      "id": "FORM-42A3A46E0429",
+      "original": "catalog-originals/armed-forces/air-force/male-uniform-starshiy-serzhant.png",
+      "sha256": "0d1a142b1c59ec09163433f58ae37423f99bc54e362171324b46aaaf65020677"
+    },
+    {
+      "id": "FORM-396B331E4E6E",
+      "original": "catalog-originals/armed-forces/general/female-uniform-efreytor.png",
+      "sha256": "fbda73f997249afe40f9e8fd711c382eed00ae2ee3d1a0cadc68c2166f2d3d9b"
+    },
+    {
+      "id": "FORM-FB2926D933E0",
+      "original": "catalog-originals/armed-forces/general/female-uniform-kapitan.png",
+      "sha256": "22924140827b20005043061c1da22d7d2fd722495fca90241d30650aeca3cf13"
+    },
+    {
+      "id": "FORM-002A789A51D5",
+      "original": "catalog-originals/armed-forces/general/female-uniform-leytenant.png",
+      "sha256": "fdd6951e658464b90674bbcaa41362ccc7b90069b5c319b0bfa7f5a53af908ed"
+    },
+    {
+      "id": "FORM-AA436C4730EA",
+      "original": "catalog-originals/armed-forces/general/female-uniform-mayor.png",
+      "sha256": "193f34cacbd1e6c7dd58274a92411be6cdebdfdf2339b2c93e13f00a58c9fd0b"
+    },
+    {
+      "id": "FORM-0BEA959A23DF",
+      "original": "catalog-originals/armed-forces/general/female-uniform-mladshiy-leytenant.png",
+      "sha256": "2aae5cd4e42da9990a0080c43a9b887bee91847ed1fc5d8543060c606ad95caf"
+    },
+    {
+      "id": "FORM-A847BA1393A8",
+      "original": "catalog-originals/armed-forces/general/female-uniform-mladshiy-serzhant.png",
+      "sha256": "762d970ceab265c7e741ec062eb845df77a5221970d2ec001684864e7e18d79a"
+    },
+    {
+      "id": "FORM-A2CB069BDF84",
+      "original": "catalog-originals/armed-forces/general/female-uniform-podpolkovnik.png",
+      "sha256": "f9ffc9041701d4de9bebcf64b39eb9a8bb282da9033a016cae65c56347f9823d"
+    },
+    {
+      "id": "FORM-6220A1727C45",
+      "original": "catalog-originals/armed-forces/general/female-uniform-polkovnik.png",
+      "sha256": "612e43d9ca8a02747f3a136c4c4f94112b88d69f0295a3b7672dc7b814c5a8c4"
+    },
+    {
+      "id": "FORM-5F569B8DA1E4",
+      "original": "catalog-originals/armed-forces/general/female-uniform-praporshchik.png",
+      "sha256": "9eff2259b505c60bd3f7ce35f166df55b019d8b685c382dcfa9ab329ec737422"
+    },
+    {
+      "id": "FORM-194651932850",
+      "original": "catalog-originals/armed-forces/general/female-uniform-ryadovoy.png",
+      "sha256": "86ee4c945b1a165fcef2a2ce1326f999e55e3a7a42ad2f330e43a109dd835057"
+    },
+    {
+      "id": "FORM-52972902935A",
+      "original": "catalog-originals/armed-forces/general/female-uniform-serzhant.png",
+      "sha256": "06fe71f1470d5521476b1fce16a74a90ab06897618726e1ec61f777bb5db510a"
+    },
+    {
+      "id": "FORM-377BF37E9FCD",
+      "original": "catalog-originals/armed-forces/general/female-uniform-starshina.png",
+      "sha256": "f8c1ce894a488107d9b8504ba0b0605920b03ce4bd35be04a7aefb342f31ba2d"
+    },
+    {
+      "id": "FORM-22767CC25787",
+      "original": "catalog-originals/armed-forces/general/female-uniform-starshiy-leytenant.png",
+      "sha256": "434b5dc44c2ef462a56afb715aaf984c4da4c1888c1b8f85c5fbb8ffefac3df6"
+    },
+    {
+      "id": "FORM-4170A8E9EB32",
+      "original": "catalog-originals/armed-forces/general/female-uniform-starshiy-praporshchik.png",
+      "sha256": "794b83f9e1d5c3b733896d68657ffc38865426ce7b2b3eff533166f47d2e1ab0"
+    },
+    {
+      "id": "FORM-D5BF8B4A5C47",
+      "original": "catalog-originals/armed-forces/general/female-uniform-starshiy-serzhant.png",
+      "sha256": "cda823458bf4d8121ce8625ce089362496c048e2ac97ed34d4e8b847db362e39"
+    },
+    {
+      "id": "FORM-906FB2315D91",
+      "original": "catalog-originals/armed-forces/general/male-uniform-efreytor.png",
+      "sha256": "651928b5df7f1d41447d85ece2ccd05190fa16e800a59a1b8a56068e0a501f0e"
+    },
+    {
+      "id": "FORM-E7A76D0908F5",
+      "original": "catalog-originals/armed-forces/general/male-uniform-kapitan.png",
+      "sha256": "870c982ba8621d02b355aa544079817343c43846decb0d541be09f558139b43a"
+    },
+    {
+      "id": "FORM-9EDAEC72F167",
+      "original": "catalog-originals/armed-forces/general/male-uniform-leytenant.png",
+      "sha256": "1225e42ea7fb35ffe2e9789cf4da47fc53fcb69629846a8f98c2ca85d924bd42"
+    },
+    {
+      "id": "FORM-FDB46A83477B",
+      "original": "catalog-originals/armed-forces/general/male-uniform-mayor.png",
+      "sha256": "e17a1ab6df61827deecffdc6131f5040fa69ab3c18c2bae47490b9bea6c3ffb6"
+    },
+    {
+      "id": "FORM-F725EA08158E",
+      "original": "catalog-originals/armed-forces/general/male-uniform-mladshiy-leytenant.png",
+      "sha256": "511d7c6b94d063c1c77dfafd6ae55b84dc0e19f1ccd92907161b95591dc5c655"
+    },
+    {
+      "id": "FORM-F396FFBC765E",
+      "original": "catalog-originals/armed-forces/general/male-uniform-mladshiy-serzhant.png",
+      "sha256": "40a64bc9e78396bd47aaa0bda7f8106363f7dc2810427fee2740d4a9993eed15"
+    },
+    {
+      "id": "FORM-E415FB7BFAAE",
+      "original": "catalog-originals/armed-forces/general/male-uniform-podpolkovnik.png",
+      "sha256": "2d311c85a7e2c03543d6ef32feee91cd824a57cd50eccd6ec4759d52e722ed69"
+    },
+    {
+      "id": "FORM-3C9F83C31DC0",
+      "original": "catalog-originals/armed-forces/general/male-uniform-polkovnik.png",
+      "sha256": "d85b77281fde35615c557228fe5086beeb0c50c098a5139333a30f6120c28274"
+    },
+    {
+      "id": "FORM-4ABC7C4E3805",
+      "original": "catalog-originals/armed-forces/general/male-uniform-praporshchik.png",
+      "sha256": "8ac4fb5f894946e0f32144417861514a25f880ad54785fcda10bddf983727521"
+    },
+    {
+      "id": "FORM-7640675A6782",
+      "original": "catalog-originals/armed-forces/general/male-uniform-ryadovoy.png",
+      "sha256": "43598dd305044646fb29d3bee9e4457ec9e8fc205893b2f57d704214d9b648c1"
+    },
+    {
+      "id": "FORM-4834036B543D",
+      "original": "catalog-originals/armed-forces/general/male-uniform-serzhant.png",
+      "sha256": "ed380110ee6e88c163a32f608fed595be050203a8643b687b67567bcaf3819d7"
+    },
+    {
+      "id": "FORM-C0CD209BB2E7",
+      "original": "catalog-originals/armed-forces/general/male-uniform-starshina.png",
+      "sha256": "fc8f8d6bd5faa934d39fe811ba293a38a6c385e2d21d99b858cfe50119ce1fd5"
+    },
+    {
+      "id": "FORM-3C94C5E96984",
+      "original": "catalog-originals/armed-forces/general/male-uniform-starshiy-leytenant.png",
+      "sha256": "f0e4983e0dea84c9665153afb43f22d0bc1c5c0e1b8ceac1fe5bb757e373af97"
+    },
+    {
+      "id": "FORM-5104204AE52B",
+      "original": "catalog-originals/armed-forces/general/male-uniform-starshiy-praporshchik.png",
+      "sha256": "4d079242341f70b786a5261c3fffd585b3ce241569b066d9dc582cd72f098b3e"
+    },
+    {
+      "id": "FORM-8396A03F4519",
+      "original": "catalog-originals/armed-forces/general/male-uniform-starshiy-serzhant.png",
+      "sha256": "4d7b8b1f1f9464429b8a7c5a3dcdf77de585d516f940d3506ba69081bb563ade"
+    },
+    {
+      "id": "FORM-5064ED31AF00",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-efreytor.png",
+      "sha256": "f56975a25c8bf76f928c491abf51dbb4fa5d8dd6a77d4c49a7379081f283431a"
+    },
+    {
+      "id": "FORM-2C1D8A15620C",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-kapitan.png",
+      "sha256": "5b23e531d557d2b92daf18878014fac047639704841ec4b7fe0c1985c8f3b0e7"
+    },
+    {
+      "id": "FORM-22931C1CA64F",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-leytenant.png",
+      "sha256": "26cc7c9ad48d5e2581e76a1bfde9369e1dcf056456d84e9f713048e40f090a81"
+    },
+    {
+      "id": "FORM-E9AAD01518C2",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-mayor.png",
+      "sha256": "cc3ed57f545d4d7358d6d1ae66fa6391de74dbff26870f1e3c6412644cd3a6ee"
+    },
+    {
+      "id": "FORM-945A22585234",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-mladshiy-leytenant.png",
+      "sha256": "41a43550fd421a0d3cfe441a03d590f66a36927e7ef117f488ce2dac91b4be2f"
+    },
+    {
+      "id": "FORM-105C772BE542",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-mladshiy-serzhant.png",
+      "sha256": "0c7cbfdd97eb9971aa5f756ed2b0a40be8f5392bc73aceca630fe5e7e9785053"
+    },
+    {
+      "id": "FORM-60A1A21D3E71",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-podpolkovnik.png",
+      "sha256": "99e033e67d359aec6cd25636e5e07b0ded7eb8b80ca56717227826c0ff867dfc"
+    },
+    {
+      "id": "FORM-758B10DF3A99",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-polkovnik.png",
+      "sha256": "b98236c9eb39846142e6f719f44eced724d2f0b92ae443d05e0e54fbd8046bd3"
+    },
+    {
+      "id": "FORM-1D416B29692A",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-praporshchik.png",
+      "sha256": "4ecc366c254da08fb47f696034b38825c93bc91053dc7c754711e3d94abcb01d"
+    },
+    {
+      "id": "FORM-00C51EDF3997",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-ryadovoy.png",
+      "sha256": "3a7b8f1405e4ea72dd6412c0cbe305f0520e518f1723fe8f2e306f13af1520a6"
+    },
+    {
+      "id": "FORM-E40882C14318",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-serzhant.png",
+      "sha256": "50f74554d76f3223daee8a0812e6f423529fe41ab22cef13f4fc2f6be90b87b4"
+    },
+    {
+      "id": "FORM-69334A20935C",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshina.png",
+      "sha256": "14f07578fec8a190f216628792fed228c1586ed11d6302a89e72856c7dd8b843"
+    },
+    {
+      "id": "FORM-83F6A7B51BE9",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshiy-leytenant.png",
+      "sha256": "ed22e37675cdb2875fa4b3699a192cb7de8da2a93805853d4b46b653a76dc626"
+    },
+    {
+      "id": "FORM-98864B731910",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshiy-praporshchik.png",
+      "sha256": "877579b0a5fbaf09f0d1e4e65dec7bb14b0d324cac569b4b240dd489dc139175"
+    },
+    {
+      "id": "FORM-B2DBEC4DD432",
+      "original": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshiy-serzhant.png",
+      "sha256": "3951420fe5914ff9d353706e6ef65c54a0d9768f614d5505a301bc18962e8f14"
+    },
+    {
+      "id": "FORM-67E1F13A657F",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-efreytor.png",
+      "sha256": "bf3672d1166376dd4bc281b6eeceb497d282e4c943ab6adac59514d0617d098b"
+    },
+    {
+      "id": "FORM-34A867ABA351",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-kapitan.png",
+      "sha256": "650ae62429441bd2051f0113571ad0351e53c15ea59a16e2e7effcefd19bb65b"
+    },
+    {
+      "id": "FORM-B26A5B67A933",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-leytenant.png",
+      "sha256": "f2ade5b6468cc94ce7da1294998526cf455505689a95f10e5a27c62dca65beba"
+    },
+    {
+      "id": "FORM-AC861A07731B",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-mayor.png",
+      "sha256": "2a53a8c778ace7cf329797a9568451d45cb4205f10cb75c890c80712131bd888"
+    },
+    {
+      "id": "FORM-C689C9DEB90E",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-mladshiy-leytenant.png",
+      "sha256": "2cab9e1d06ffdbe8d3be6dc811296bf20c47eb4ef5d7a06e3e71fbc369b7de32"
+    },
+    {
+      "id": "FORM-B7F888F387B6",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-mladshiy-serzhant.png",
+      "sha256": "7cc0defb0bb30864aa2db75ae56f2a38460c9130301a4fba7253304282ad580e"
+    },
+    {
+      "id": "FORM-1CADE35C7C5A",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-podpolkovnik.png",
+      "sha256": "e0015ea5d1f38a1fe9fa8fd9ca025fbef05e8fea11ca7786d638e898d47f978d"
+    },
+    {
+      "id": "FORM-933DEF58D778",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-polkovnik.png",
+      "sha256": "fcc1fc0d6dd142024b9892ab53a134ce397f1018da919e44f17bd723bb00dea2"
+    },
+    {
+      "id": "FORM-E78052D129DA",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-praporshchik.png",
+      "sha256": "152ad47f2092fbb6d58451add6387f27cbe9a799b16c24f52cb08a18fd3e6852"
+    },
+    {
+      "id": "FORM-FFCE250F024F",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-ryadovoy.png",
+      "sha256": "7c4a1a5963ddce9633b46e2ef598145fd759b013e6f43254e3ab767023517ad2"
+    },
+    {
+      "id": "FORM-249FA354D122",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-serzhant.png",
+      "sha256": "ae6f3fa27cab177d2dc0e881f8a2e75706e3ae280863f0bcf6cea1dae8862fdc"
+    },
+    {
+      "id": "FORM-7EDA00DF7DCB",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshina.png",
+      "sha256": "5aeeb07686b38006e15515ad4f3938ceb6ce2056726bc4253ec081ecf139a658"
+    },
+    {
+      "id": "FORM-0CB2CEF9D490",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshiy-leytenant.png",
+      "sha256": "3323b06f8886dfeca8747026f7cd6598f6ab45c63338400972fe5c456d99a06b"
+    },
+    {
+      "id": "FORM-A4A961F61B94",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshiy-praporshchik.png",
+      "sha256": "49f6a48ce638eb66073acb3a5a2d5a54e80a05191482d2e0e515ca73e3338171"
+    },
+    {
+      "id": "FORM-FD22B44F9FB2",
+      "original": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshiy-serzhant.png",
+      "sha256": "1545ffdac31bfb5a289bcc032428fde6a1e560f2e4d27c474c2ebd9ed878c5ba"
+    },
+    {
+      "id": "FORM-0402191B6D4E",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-glavnyy-korabelnyy-starshina.png",
+      "sha256": "11c721b6964a287efc1c3ec62ca350142e6c6d63030c88fb6dabe2d0862e2c41"
+    },
+    {
+      "id": "FORM-3C2BE83A1417",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-glavnyy-starshina.png",
+      "sha256": "3222e1c310e850b1abb98cd280e8611011cc709c848bfeab0b5f91efbe908fa7"
+    },
+    {
+      "id": "FORM-70B0D9DFDC87",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-kapitan.png",
+      "sha256": "84d881088fb668c3bd78073a435249abb1151d02d04ab852d7b418bbca1298cf"
+    },
+    {
+      "id": "FORM-16B8D57DA2B7",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-leytenant.png",
+      "sha256": "270391dff387ce694748549a50743af629c463b91c2009dafacf5707205569a8"
+    },
+    {
+      "id": "FORM-79D671681BC0",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-michman.png",
+      "sha256": "b5c3512ada462e0751c8d0265587e9570f0a1fdcd7e977e887fbe73c3677861f"
+    },
+    {
+      "id": "FORM-1DF43157A4FC",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-mladshiy-leytenant.png",
+      "sha256": "ee185c5879bad51fb49062959f41fff57529b7c29274d82e18bae01e65162e1d"
+    },
+    {
+      "id": "FORM-A7001528C81A",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-ryadovoy.png",
+      "sha256": "b6513fb2b0887969a80d7ee80b932c8e0290c4c089ca87ce2bb10ed702fe424d"
+    },
+    {
+      "id": "FORM-AFB13ECAA408",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-starshina-1-stati.png",
+      "sha256": "2a67b2275111d1b6e2cfcaa19e79346d94e73f87b913d2dafcf035a8fc546c68"
+    },
+    {
+      "id": "FORM-A21AC6CB2274",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-starshina-2-stati.png",
+      "sha256": "d6f8a044e645ad08ab30e55a52a2a29389af47cdafa78bcf98d355d31562beb8"
+    },
+    {
+      "id": "FORM-92641A499CF9",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-starshiy-leytenant.png",
+      "sha256": "3e9ed007b262c5c7bdea1f79a3e88820621022f6351e081cee924e76c263d948"
+    },
+    {
+      "id": "FORM-82C41CDFC201",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-starshiy-matros.png",
+      "sha256": "cdc9a63b4b7beba19bf5d796d45aa2f6479456d9dc66982e7097b2608af4cb7a"
+    },
+    {
+      "id": "FORM-A9262DD8E69D",
+      "original": "catalog-originals/armed-forces/navy/male-uniform-starshiy-michman.png",
+      "sha256": "7f0a4e54ff4135a2158abe4f1399954be08d4e0e05b8a55da8325156870cfe61"
+    },
+    {
+      "id": "FORM-D1DBB24C9D93",
+      "original": "catalog-originals/civilian/female-classic-bluzka-goluboy-v-kletku.png",
+      "sha256": "d8adf89ff4fc907caed0f132e9682175f5a9bc89fcd74d459c325d3196be5531"
+    },
+    {
+      "id": "FORM-5DF4F440C94A",
+      "original": "catalog-originals/civilian/female-classic-bluzka-tyomno-siniy-s-sheynym-platkom.png",
+      "sha256": "a910776e0097f334c61eccf042b3c9e40409d5bc147b804ca21c2d94733c87da"
+    },
+    {
+      "id": "FORM-AE761A9E6165",
+      "original": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy-variant-02.png",
+      "sha256": "13153492e2befe239e28ed2038f1c54591c97e23998ba0ad6a842fc8a387330c"
+    },
+    {
+      "id": "FORM-CE327ECD826F",
+      "original": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy-variant-03.png",
+      "sha256": "6493109e7bf7219829f07c8d066c08dee9beb093920997f89524a10da30cb0a2"
+    },
+    {
+      "id": "FORM-FC6DFDA37659",
+      "original": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy-variant-04.png",
+      "sha256": "7869804417f9ba5879bd3259c2553237a5ef91247c87d5a136b7a44654e477fd"
+    },
+    {
+      "id": "FORM-5A808574A0F5",
+      "original": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy.png",
+      "sha256": "65bb144fbd47d3dfdb950498fcf9f79f85224a7599d22b4319940b1189db0c82"
+    },
+    {
+      "id": "FORM-1A91FE94FE3C",
+      "original": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-vodolazkoy.png",
+      "sha256": "5b4c5444cf883059279cc8152901f6f4c144e6497847e1c3fd3daadc135aa930"
+    },
+    {
+      "id": "FORM-139F53F9D235",
+      "original": "catalog-originals/civilian/female-classic-pidzhak-seryy-s-vodolazkoy.png",
+      "sha256": "41e2654fafb8438a848237916c07fa3b798b3566ccd11e5c794ab429eb7e803d"
+    },
+    {
+      "id": "FORM-F507057DA20F",
+      "original": "catalog-originals/civilian/female-classic-rubashka-goluboy-s-golubym-galstukom-variant-02.png",
+      "sha256": "78c8f8317695d48c75e505b31b0282f4b6328be9ac4ced1abc68739ed5c9b8e5"
+    },
+    {
+      "id": "FORM-E12897023ABF",
+      "original": "catalog-originals/civilian/female-classic-rubashka-goluboy-s-golubym-galstukom.png",
+      "sha256": "d85f0a62249e2893ad83cf82daee969585085513e28763a91ee25a5390e95f2f"
+    },
+    {
+      "id": "FORM-A2CCC6F23BB5",
+      "original": "catalog-originals/civilian/female-classic-zhilet-chyornyy-s-beloy-bluzkoy-variant-02.png",
+      "sha256": "23074291738fe9710ee3b88f93b5401ee79eec5ba7546e75e4b4feefb853f88f"
+    },
+    {
+      "id": "FORM-6FCB301B7569",
+      "original": "catalog-originals/civilian/female-classic-zhilet-chyornyy-s-beloy-bluzkoy.png",
+      "sha256": "282ef34084543277c43062cb698ba1a39567da62f130a7e6d81b6c72d8de7bfa"
+    },
+    {
+      "id": "FORM-FE9BD6561786",
+      "original": "catalog-originals/civilian/female-classic-zhilet-siniy-s-beloy-bluzkoy-i-ukrasheniem.png",
+      "sha256": "74498133c988ccfb5455be5d5a48ca682bbd6403500bc5c5f28e32d9c2f9ddf4"
+    },
+    {
+      "id": "FORM-355C49A0CD16",
+      "original": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-chyornoy-rubashkoy.png",
+      "sha256": "0a37ec972f434a75c319aef3d48aefa4c34cdf4ff48cc7a3961d04ed79fcbb11"
+    },
+    {
+      "id": "FORM-F29A5401F965",
+      "original": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-chyornym-galstukom-variant-02.png",
+      "sha256": "4816cde2359b25d6b876959ccecce0fa900212a58aa18b3ef2c0dfd503ff737e"
+    },
+    {
+      "id": "FORM-D5000C20C5CC",
+      "original": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-chyornym-galstukom.png",
+      "sha256": "ba0d8bd842273cda4313bef8e0df9e013162425a63a6b4a1d7dafeac8ea6c5cf"
+    },
+    {
+      "id": "FORM-14DBFB7EEFB9",
+      "original": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-polosatym-galstukom.png",
+      "sha256": "2a11724ab5daeb393c38613aa1a5d88d9fa33d0a549038e637f0738828891002"
+    },
+    {
+      "id": "FORM-D2EBB2D3FB20",
+      "original": "catalog-originals/civilian/male-classic-kostyum-chyornyy-so-svetlym-galstukom.png",
+      "sha256": "b0cb3dc1c6cdc7b994aeedcb1cb2a2e2323c0f8c4689cde9e03952ee8c60762c"
+    },
+    {
+      "id": "FORM-9098D685C369",
+      "original": "catalog-originals/civilian/male-classic-kostyum-chyornyy-v-polosku-s-polosatym-galstukom.png",
+      "sha256": "df814088487451e4dfa682727e7771482c98f879ec0c96eec4e09247798e388d"
+    },
+    {
+      "id": "FORM-C91A963A88E7",
+      "original": "catalog-originals/civilian/male-classic-kostyum-tyomno-siniy-s-chyornym-galstukom.png",
+      "sha256": "53f4e74d0f091556a5c068012310a394f8e56dd0877153b4c7ec8ce40b321f58"
+    },
+    {
+      "id": "FORM-7F6FC4BD4D89",
+      "original": "catalog-originals/civilian/male-classic-kostyum-tyomno-siniy-so-svetlym-polosatym-galstukom.png",
+      "sha256": "18659925c38e68aa9a2cc24a2f9d123804c80916fa18803180a69493498b45c4"
+    },
+    {
+      "id": "FORM-2C41A38C0001",
+      "original": "catalog-originals/civilian/male-classic-pidzhak-seryy-so-svetlym-galstukom.png",
+      "sha256": "040bf1cdbbecfeb5eb1a13d0be0df0eb876fbf6af1f07a9f6dc4b5c93d9448e9"
+    },
+    {
+      "id": "FORM-AB7747879945",
+      "original": "catalog-originals/civilian/male-classic-rubashka-belyy-s-chyornym-galstukom.png",
+      "sha256": "e254834c8afaa7f1e3b9ee1dc5b689f108067213a3022fb69327a250a13ffb72"
+    },
+    {
+      "id": "FORM-C4E05B555677",
+      "original": "catalog-originals/civilian/male-classic-zhilet-seryy-s-rubashkoy-i-galstukom.png",
+      "sha256": "da1334402271122cc582ff5a5f291f98875b35500a7582cdc1072c097172709f"
+    },
+    {
+      "id": "FORM-6BD525472A44",
+      "original": "catalog-originals/fns/male-uniform-referent-1-klassa.png",
+      "sha256": "fdb0657321be946062edb4029dfe38b00291d22fb8964c30574f36a69c0db609"
+    },
+    {
+      "id": "FORM-70907460772A",
+      "original": "catalog-originals/fns/male-uniform-referent-2-klassa.png",
+      "sha256": "04526b4bfa283e5ecec9e2a4934b2552b7ddedae4cb8f8a05e108eada012bf56"
+    },
+    {
+      "id": "FORM-032BF6F1652F",
+      "original": "catalog-originals/fns/male-uniform-referent-3-klassa.png",
+      "sha256": "cb1377fa5d002a6d6e11ee9f846a44e26995e1bc19b756a6695db7f48a6e5d0f"
+    },
+    {
+      "id": "FORM-E8F192597672",
+      "original": "catalog-originals/fns/male-uniform-sekretar-1-klassa.png",
+      "sha256": "f4a2da7fa9a3ce3d7ca8be797862f64b0294f3a44281dc225d52bba520d3ee6b"
+    },
+    {
+      "id": "FORM-36EB1594F3D7",
+      "original": "catalog-originals/fns/male-uniform-sekretar-2-klassa.png",
+      "sha256": "56d07371f2e6bc47e854c7a160ef67a00bececa1f5aa7fddaeb0ebaa0d3f75dd"
+    },
+    {
+      "id": "FORM-43D969651458",
+      "original": "catalog-originals/fns/male-uniform-sekretar-3-klassa.png",
+      "sha256": "25bf6a4ae44a2a9fdc3f8f1b7c8983f282ef671f02d91bdbc18d03c78bff3e11"
+    },
+    {
+      "id": "FORM-643097BFF562",
+      "original": "catalog-originals/fns/male-uniform-sovetnik-1-klassa.png",
+      "sha256": "776654246abf0627daf740bfaa167cf40122bc81ae688a866d4d87d9f256fb95"
+    },
+    {
+      "id": "FORM-312A1E10DCD1",
+      "original": "catalog-originals/fns/male-uniform-sovetnik-2-klassa.png",
+      "sha256": "afe150c0d7c1a1842f720302311e7295489b878734e93ecb8fb82454d10e17e2"
+    },
+    {
+      "id": "FORM-30F2252224D8",
+      "original": "catalog-originals/fns/male-uniform-sovetnik-3-klassa.png",
+      "sha256": "a5cc7926d480e4f8c6cceff7e29d365a33bcedf7d0ac0b252a02d348236294c3"
+    },
+    {
+      "id": "FORM-B062AA9707C4",
+      "original": "catalog-originals/fsb/female-uniform-kapitan.png",
+      "sha256": "dd953c22633a723af640e00fe7c03dc165349c079b105672eed1bb8278527966"
+    },
+    {
+      "id": "FORM-CC74FF5529D3",
+      "original": "catalog-originals/fsb/female-uniform-leytenant.png",
+      "sha256": "6503ee7122fe1bab59d18c1b5063d9e430b248924920d141c0580165363be6bc"
+    },
+    {
+      "id": "FORM-D0C401532982",
+      "original": "catalog-originals/fsb/female-uniform-mayor.png",
+      "sha256": "7022dcb3a28c519857702bad0893ef63cbe7cd452a2fe9f9c9fea917de483a2d"
+    },
+    {
+      "id": "FORM-AB8AF19191FC",
+      "original": "catalog-originals/fsb/female-uniform-mladshiy-leytenant.png",
+      "sha256": "1d650e14fe6653acc91d23a51ad83524e6fdcb555a78398bc1b193ff189dfbe7"
+    },
+    {
+      "id": "FORM-666A6D5F0959",
+      "original": "catalog-originals/fsb/female-uniform-podpolkovnik.png",
+      "sha256": "4c1c0a3764c6ab252dd01bb7b033da419838fa09827460228009aac9b3cb0b52"
+    },
+    {
+      "id": "FORM-4D8AA998BCF2",
+      "original": "catalog-originals/fsb/female-uniform-polkovnik.png",
+      "sha256": "27b426b9388e4bae82330e2e27b265a6b954587953b4854b8f555fd3dddf1284"
+    },
+    {
+      "id": "FORM-91ECE0BFF8E2",
+      "original": "catalog-originals/fsb/female-uniform-praporshchik.png",
+      "sha256": "abc86040a03e57fbfbd75ae7327ba2a08447810955732e697643bfa86f5c32d5"
+    },
+    {
+      "id": "FORM-C6997F5AF7BD",
+      "original": "catalog-originals/fsb/female-uniform-starshiy-leytenant.png",
+      "sha256": "bf3a69b81587a24b1a53a9aa91f559ba571a6090825a627ab16fe202517c4f61"
+    },
+    {
+      "id": "FORM-F0D141CE3B4D",
+      "original": "catalog-originals/fsb/female-uniform-starshiy-praporshchik.png",
+      "sha256": "15c2afd81536d8144505616a2ceb7cbd7c2a18fea8ba1071bbdaf965f6ec0043"
+    },
+    {
+      "id": "FORM-D47DD9E8F027",
+      "original": "catalog-originals/fsb/male-uniform-kapitan.png",
+      "sha256": "bc0a97ef4b66b19df4f8794c5ba22bd9e7a42040570e093f1eec5803f2e28dda"
+    },
+    {
+      "id": "FORM-53695BAB8896",
+      "original": "catalog-originals/fsb/male-uniform-leytenant.png",
+      "sha256": "bcdb27d7785ef594da1470614532cb367dc427eb4063fb7a393974dea89dd3e6"
+    },
+    {
+      "id": "FORM-DB5F66958383",
+      "original": "catalog-originals/fsb/male-uniform-mayor.png",
+      "sha256": "040952f221e337907f46c9afa6e20c7e22341bbe1c8655b2eb088f87522f1e48"
+    },
+    {
+      "id": "FORM-9259A6F70985",
+      "original": "catalog-originals/fsb/male-uniform-mladshiy-leytenant.png",
+      "sha256": "8e7806ec1d16fd8f2b277a4f5c386ed7ce986e9539db7cf4da4d8eaecc3d927d"
+    },
+    {
+      "id": "FORM-F01F8CEA6B2A",
+      "original": "catalog-originals/fsb/male-uniform-podpolkovnik.png",
+      "sha256": "dda95cd7a2c6a29c8f9eb90319b368116aff32de14caaf4180695740bc4a9028"
+    },
+    {
+      "id": "FORM-A1DD94818AE2",
+      "original": "catalog-originals/fsb/male-uniform-polkovnik.png",
+      "sha256": "aa1be041e3d5e86c8ca52cb2722c75a0b88a3d755973e3374e828ed1641a4243"
+    },
+    {
+      "id": "FORM-76216671856D",
+      "original": "catalog-originals/fsb/male-uniform-praporshchik.png",
+      "sha256": "5d35a58f47cb2dcfc6822f3a074813f14591f2e79be5e6ac125156221338c52f"
+    },
+    {
+      "id": "FORM-31875BBE0F56",
+      "original": "catalog-originals/fsb/male-uniform-starshiy-leytenant.png",
+      "sha256": "77c27971cacfe98a0059015a2762188e96604d9b40ef2ac7b8580eb296ef50a3"
+    },
+    {
+      "id": "FORM-393535702E5D",
+      "original": "catalog-originals/fsb/male-uniform-starshiy-praporshchik.png",
+      "sha256": "7047b985b5b0dd73fc9070aa0dcb1600d55913a5851018264bb8832d8fe33708"
+    },
+    {
+      "id": "FORM-F097C0B4C0C8",
+      "original": "catalog-originals/fsin/female-uniform-kapitan.png",
+      "sha256": "6b7ee180984e935b2e1d7e86379f6d2fddbe2bf8fc0a8a937c68ebcd77c0570e"
+    },
+    {
+      "id": "FORM-7581B77C02AD",
+      "original": "catalog-originals/fsin/female-uniform-leytenant.png",
+      "sha256": "a5f942417e9d1eeda8f978b975488f5681cd07ae88ebb8b7449032a6f58972bb"
+    },
+    {
+      "id": "FORM-C24497C10CBE",
+      "original": "catalog-originals/fsin/female-uniform-mayor.png",
+      "sha256": "937717fdf794ec52538d845aedc2f40c6caf4b25c66e2b1f78f9b808defe4eeb"
+    },
+    {
+      "id": "FORM-C28541FFC9E2",
+      "original": "catalog-originals/fsin/female-uniform-mladshiy-leytenant.png",
+      "sha256": "d3167561de960674d124acc66d7c555b31ed37dd9b4db52c8014658fa6452a1e"
+    },
+    {
+      "id": "FORM-4D25F248B4A2",
+      "original": "catalog-originals/fsin/female-uniform-mladshiy-serzhant.png",
+      "sha256": "70492b0bc15710f1ba2fc81ffe0d286e6a4e1cd7db241acf86b8f0f780721900"
+    },
+    {
+      "id": "FORM-BC3DE9AB35FA",
+      "original": "catalog-originals/fsin/female-uniform-podpolkovnik.png",
+      "sha256": "980dd265f058dc1b89d1f78b884c437bb8b6fcd5dd3e42b653e950f53e584eb2"
+    },
+    {
+      "id": "FORM-DDEB4E8B1015",
+      "original": "catalog-originals/fsin/female-uniform-polkovnik.png",
+      "sha256": "76049ab5074afe5fb97ca9aa487d84c7908f447cd51b72b7ff565a2eef6f5dc2"
+    },
+    {
+      "id": "FORM-7887ACE6492B",
+      "original": "catalog-originals/fsin/female-uniform-praporshchik.png",
+      "sha256": "1066cb4a793d3f11d6b0734602f7c5ab3c77e5ab283cd1c93ac4b1405802b4d4"
+    },
+    {
+      "id": "FORM-AD8ADC92CF82",
+      "original": "catalog-originals/fsin/female-uniform-ryadovoy.png",
+      "sha256": "d770ce24cd58e39c89a25e0aa5b8e35a5119faf529804a27996681d244acc922"
+    },
+    {
+      "id": "FORM-5FE841EF08E4",
+      "original": "catalog-originals/fsin/female-uniform-serzhant.png",
+      "sha256": "ee96fa2563bb228d96682ad55b192a9782e49de677155a142975227f409f7685"
+    },
+    {
+      "id": "FORM-9AA46678A805",
+      "original": "catalog-originals/fsin/female-uniform-starshina.png",
+      "sha256": "c2c0d1b794cba809bb5f0a178c97718a6c958037dea85295ad7469655bb375c7"
+    },
+    {
+      "id": "FORM-0F1F125101A5",
+      "original": "catalog-originals/fsin/female-uniform-starshiy-leytenant.png",
+      "sha256": "ce0af5c7b8577cdd05c7dd985d84e212aa3547a569123175af25a0cb557e4f1f"
+    },
+    {
+      "id": "FORM-67F935B25A73",
+      "original": "catalog-originals/fsin/female-uniform-starshiy-praporshchik.png",
+      "sha256": "89164787bdf078c3d928024bb5b9f4f34e0fe6624af01ec0a56f47745e1618c4"
+    },
+    {
+      "id": "FORM-53AB00CA3789",
+      "original": "catalog-originals/fsin/female-uniform-starshiy-serzhant.png",
+      "sha256": "aa9930b11b6483445ef060aa056e9b5715f2c9fd1286a30af7d51cbfd4c596dd"
+    },
+    {
+      "id": "FORM-AFFEA169F155",
+      "original": "catalog-originals/fsin/male-uniform-kapitan.png",
+      "sha256": "65eae8af80677f0faf5719c99436f300a998120f233e2cf5b754239d65c97f53"
+    },
+    {
+      "id": "FORM-FEC01A07BD2D",
+      "original": "catalog-originals/fsin/male-uniform-leytenant.png",
+      "sha256": "cf84d908e8dedb080b5a54a296196d65fd0c455cfa13dab68f4354163be1816c"
+    },
+    {
+      "id": "FORM-79EB940339AA",
+      "original": "catalog-originals/fsin/male-uniform-mayor.png",
+      "sha256": "15fe0927aebea75990a823a95d6b27f547d77b7eb238c71566476f4f062a78ad"
+    },
+    {
+      "id": "FORM-15CF2328C0A7",
+      "original": "catalog-originals/fsin/male-uniform-mladshiy-leytenant.png",
+      "sha256": "e7486e0b9fc4ce700e234c1662a737fcc3e9c9401173cab1594f9f6af7dc7277"
+    },
+    {
+      "id": "FORM-8608AE2D358D",
+      "original": "catalog-originals/fsin/male-uniform-mladshiy-serzhant.png",
+      "sha256": "48ce55b1a2063c4767f1c0ff8d552d0778ba67a5f2e0c38687200130446640fa"
+    },
+    {
+      "id": "FORM-A42AEDC9736A",
+      "original": "catalog-originals/fsin/male-uniform-podpolkovnik.png",
+      "sha256": "a0e209f73cb321609414d6e5cb59ed753ea4caa2b8585ff277395691a200a8aa"
+    },
+    {
+      "id": "FORM-3890D9F407ED",
+      "original": "catalog-originals/fsin/male-uniform-polkovnik.png",
+      "sha256": "5685ae94b6c4b08883ca19fba07a30e1b1879e3903d187d2b8e5e0c57087c762"
+    },
+    {
+      "id": "FORM-7DE2599F28E1",
+      "original": "catalog-originals/fsin/male-uniform-praporshchik.png",
+      "sha256": "e6c62930a852cf334a9a8c19f2e1af49068ceb5b51d8b1542697b9df9dddbb01"
+    },
+    {
+      "id": "FORM-402721B6BAA4",
+      "original": "catalog-originals/fsin/male-uniform-ryadovoy.png",
+      "sha256": "df2b550fe75ff2fe6f2bc4feb287f7bf00c4dee5e9c18d5f40fa0012fe49d931"
+    },
+    {
+      "id": "FORM-87B595A9F7FF",
+      "original": "catalog-originals/fsin/male-uniform-serzhant.png",
+      "sha256": "f7571141cd2ba7566904303d8118061509b2e289c0947f7eb73be482020155f0"
+    },
+    {
+      "id": "FORM-082D1AC5AE23",
+      "original": "catalog-originals/fsin/male-uniform-starshina.png",
+      "sha256": "3e496d79331a6addaa5e9c71684857aff81e9ff6aa294d39f2363bce3504cc72"
+    },
+    {
+      "id": "FORM-E2ABB43D913E",
+      "original": "catalog-originals/fsin/male-uniform-starshiy-leytenant.png",
+      "sha256": "b2a7076abf935500c70d4d12d4a10641fcc2a956787087baed7c5da566ba5ce6"
+    },
+    {
+      "id": "FORM-D3DFB164E74F",
+      "original": "catalog-originals/fsin/male-uniform-starshiy-praporshchik.png",
+      "sha256": "a414d71f90d4d46ad3b70a4b53a14bdcb03d4e6e7035f97b330d11ca01ecf798"
+    },
+    {
+      "id": "FORM-5CB1C4124E7D",
+      "original": "catalog-originals/fsin/male-uniform-starshiy-serzhant.png",
+      "sha256": "56925edc9a3dd21aff1ed2034041a06f78224fa232a201d1fdc7405c91985da4"
+    },
+    {
+      "id": "FORM-6FAAB9097510",
+      "original": "catalog-originals/fso/male-uniform-kapitan.png",
+      "sha256": "b7b55da1d6c523994d5b6fe973b344f472480776860d5645cd352fbec4b412ea"
+    },
+    {
+      "id": "FORM-2E4AFA50F581",
+      "original": "catalog-originals/fso/male-uniform-leytenant.png",
+      "sha256": "1fdf6315031e598635b40eb8a75e65ed285215e69550051814926b609e8546bc"
+    },
+    {
+      "id": "FORM-C734D446DB92",
+      "original": "catalog-originals/fso/male-uniform-mayor.png",
+      "sha256": "b295fe96b67381df09a9badd7c1aaa2b45044bde5068592106c786666b485284"
+    },
+    {
+      "id": "FORM-FF886FAF4EB1",
+      "original": "catalog-originals/fso/male-uniform-mladshiy-leytenant.png",
+      "sha256": "8aa002e386937c46cbfa37b66375a922a19e7c9f5d033f62d7e59a302ee349b9"
+    },
+    {
+      "id": "FORM-A6D0FCC80B0E",
+      "original": "catalog-originals/fso/male-uniform-podpolkovnik.png",
+      "sha256": "613f3413d39121d39627cb240c274bb779e0ed922017764a9eab2d0d57acc541"
+    },
+    {
+      "id": "FORM-480AE42A8FB4",
+      "original": "catalog-originals/fso/male-uniform-polkovnik.png",
+      "sha256": "38d7fadc3c14087e81ced4e5a9d4ed7b6535d3210895556fb57fedc15059a569"
+    },
+    {
+      "id": "FORM-EB5EA3C356F0",
+      "original": "catalog-originals/fso/male-uniform-starshiy-leytenant.png",
+      "sha256": "c66b109e556f8c6064ca5138a619823a29a7fbac2c88ffda0db3511f30155a5a"
+    },
+    {
+      "id": "FORM-148872A6B1CA",
+      "original": "catalog-originals/fssp/female-uniform-sekretar-1-klassa.png",
+      "sha256": "f194bed54662e82991d8020f739f87bf9b82ea0b86d28d0b0f1a0be577e9312a"
+    },
+    {
+      "id": "FORM-10FA4D1A22ED",
+      "original": "catalog-originals/fssp/female-uniform-sekretar-2-klassa.png",
+      "sha256": "8be12ca4fb8c3f831332139ac47926fc2a0418dc1a7f7e59a05311a73eee698b"
+    },
+    {
+      "id": "FORM-3789F16CF21E",
+      "original": "catalog-originals/fssp/female-uniform-sekretar-3-klassa.png",
+      "sha256": "48cd2b6706cb95562c53ce4e5a478a464e115c7e7c5b03bbc7d76ab82842a379"
+    },
+    {
+      "id": "FORM-EDB2C2B81E36",
+      "original": "catalog-originals/fssp/female-uniform-sovetnik-yustitsii-1-kl.png",
+      "sha256": "8247d830f3544308d4be161cf26aea3f26e25b1351703eb1ed723b31518456ae"
+    },
+    {
+      "id": "FORM-E6560CF6EAFE",
+      "original": "catalog-originals/fssp/female-uniform-sovetnik-yustitsii-2-kl.png",
+      "sha256": "adce07c556784d4fdabe72a90e3025d95f2ee1de9b3cd3d35b0f53025f6c1858"
+    },
+    {
+      "id": "FORM-F3D737A8AF44",
+      "original": "catalog-originals/fssp/female-uniform-sovetnik-yustitsii-3-kl.png",
+      "sha256": "0211085091ed100135d1ef8bbfce068e94e62126aa6954b91b97bc45c9d7b85d"
+    },
+    {
+      "id": "FORM-A471199B627E",
+      "original": "catalog-originals/fssp/female-uniform-yurist-1-klassa.png",
+      "sha256": "b8dfc2ede53e97f0b74fceb3e65bc261dab5276c7c8380574b782a0cd2d10746"
+    },
+    {
+      "id": "FORM-5E850404D59C",
+      "original": "catalog-originals/fssp/female-uniform-yurist-2-klassa.png",
+      "sha256": "8b91370fa54d0483d5a220b3320588c78ebcf85c9cdf01055f8d4936bc5ea627"
+    },
+    {
+      "id": "FORM-36FE59256423",
+      "original": "catalog-originals/fssp/female-uniform-yurist-3-klassa.png",
+      "sha256": "faf7e59f9627c72a7ece86b57feb4ea0ee4650a748e5a209d241ffbf0ad04ab4"
+    },
+    {
+      "id": "FORM-CF799B3EB2D9",
+      "original": "catalog-originals/fssp/male-uniform-sekretar-1-klassa.png",
+      "sha256": "32a39e36b8266e85c1d76674e2a9910961e1649a60b78cc7b0a4e8c4cb7fbf3b"
+    },
+    {
+      "id": "FORM-A59458FD615F",
+      "original": "catalog-originals/fssp/male-uniform-sekretar-2-klassa.png",
+      "sha256": "43d8a8cb45b3b6741cf7b4414ca06388b9a54bf0393a047047e665857e2e9744"
+    },
+    {
+      "id": "FORM-20275C6BA7A6",
+      "original": "catalog-originals/fssp/male-uniform-sekretar-3-klassa.png",
+      "sha256": "53c273e4ec8504c25bb72f04ac10e6385c24ce835e5736f1b66c9886a16933e4"
+    },
+    {
+      "id": "FORM-45E6A3AEA91D",
+      "original": "catalog-originals/fssp/male-uniform-sovetnik-yustitsii-1-kl.png",
+      "sha256": "c2d0577d87bb7f0177d73bf3bd399271d5e35edf689a18b293b6afa68a20f094"
+    },
+    {
+      "id": "FORM-E854F1021B9E",
+      "original": "catalog-originals/fssp/male-uniform-sovetnik-yustitsii-2-kl.png",
+      "sha256": "97204d947fbf3910c0d1499c744956d6c07fd8ad2fd5da16500ac9c028f73727"
+    },
+    {
+      "id": "FORM-FDFE63EFCA74",
+      "original": "catalog-originals/fssp/male-uniform-sovetnik-yustitsii-3-kl.png",
+      "sha256": "4d981c68cad7469e9c78900a8d93a310494f895d18f19d3098afec8f2c279fde"
+    },
+    {
+      "id": "FORM-3DC153E3674F",
+      "original": "catalog-originals/fssp/male-uniform-yurist-1-klassa.png",
+      "sha256": "255dac936e587190c3b6973f6f94cd904f543234ba1aad205dac3b0911d87a64"
+    },
+    {
+      "id": "FORM-BBDE3F47DFBC",
+      "original": "catalog-originals/fssp/male-uniform-yurist-2-klassa.png",
+      "sha256": "ffa0db76a8a1e58a7fd449a3569d71f9263701ca1accee810b0a2ccaead3d3da"
+    },
+    {
+      "id": "FORM-C77FDAD6D3AA",
+      "original": "catalog-originals/fssp/male-uniform-yurist-3-klassa.png",
+      "sha256": "9333378d6da5190b9f3e58bccb5f6277697296a734df175879386f8ec4afc1f9"
+    },
+    {
+      "id": "FORM-D56833FBF4F7",
+      "original": "catalog-originals/fts/male-uniform-kapitan.png",
+      "sha256": "79fc9e4f6ba201c6b8d434870c47478d3f57a9f04e6b52aff49dd1255e7c3d88"
+    },
+    {
+      "id": "FORM-6854243BEF7B",
+      "original": "catalog-originals/fts/male-uniform-leytenant.png",
+      "sha256": "72bdb3dbe6bf107053f3880cddacef0deb028400fa93bc67cdf6986422ed1bc3"
+    },
+    {
+      "id": "FORM-5352C7BDA93A",
+      "original": "catalog-originals/fts/male-uniform-mayor.png",
+      "sha256": "b76ee1ed28268158312444196fe8ec9ad676d68f9a6476e63cbafb584b6417d1"
+    },
+    {
+      "id": "FORM-932BC6D07F32",
+      "original": "catalog-originals/fts/male-uniform-mladshiy-leytenant.png",
+      "sha256": "43e3f9ee79a366bcd01fb0ce9736f5215fd894a5a9b156405509df463a10655f"
+    },
+    {
+      "id": "FORM-3ED30025A2DF",
+      "original": "catalog-originals/fts/male-uniform-podpolkovnik.png",
+      "sha256": "334c9535e6bef76830d8e5410e125c3c58c730dcff162de6fb22a287c18010d5"
+    },
+    {
+      "id": "FORM-58A8DDED6116",
+      "original": "catalog-originals/fts/male-uniform-polkovnik.png",
+      "sha256": "a9b187e7bafa9ff30d52b911376d32738cb850a9b8ed76196996b2706d385c76"
+    },
+    {
+      "id": "FORM-96D857D33FDC",
+      "original": "catalog-originals/fts/male-uniform-praporshchik.png",
+      "sha256": "26113d50418881813c989008ee3c9e933c255b81da6ec34c138376043fb61b3c"
+    },
+    {
+      "id": "FORM-9AF713EF2F1C",
+      "original": "catalog-originals/fts/male-uniform-starshiy-leytenant.png",
+      "sha256": "b81bf564e1fe2eca2c9bb55139eeae734d78d90751588bab9cc8002753d26a6f"
+    },
+    {
+      "id": "FORM-8F4F61CBA0DD",
+      "original": "catalog-originals/fts/male-uniform-starshiy-praporshchik.png",
+      "sha256": "d3619c42c4de02f2a2027a80f9816b1816bad001f45fdd35fb5b9c045c7f2963"
+    },
+    {
+      "id": "FORM-026A74BD442B",
+      "original": "catalog-originals/investigative-committee/female-uniform-kapitan.png",
+      "sha256": "2b991bac390bfb07fd4ab64f726c8b626f0583e389ccf497b2784b65f11b9295"
+    },
+    {
+      "id": "FORM-07ABA4B6F068",
+      "original": "catalog-originals/investigative-committee/female-uniform-leytenant.png",
+      "sha256": "b52d62fc3b92b12b02cec2e7dca1d6c4856df2e9f04b0f102f481d79cad33fed"
+    },
+    {
+      "id": "FORM-8D769CA75CC7",
+      "original": "catalog-originals/investigative-committee/female-uniform-mayor.png",
+      "sha256": "e7320d5dfb180be342fb78de05fb71a719df57d743177e5c5fb36468371c7a5d"
+    },
+    {
+      "id": "FORM-587B995AD78B",
+      "original": "catalog-originals/investigative-committee/female-uniform-mladshiy-leytenant.png",
+      "sha256": "12a3e4215dac720c5d05bdb8407d76a911c75b8087f325577f34f54f58b09812"
+    },
+    {
+      "id": "FORM-EC8756B7E049",
+      "original": "catalog-originals/investigative-committee/female-uniform-podpolkovnik.png",
+      "sha256": "98abb6e6838633fd405fc3f8bd8db146a43e2a53cea397ab4b9a197a105d157f"
+    },
+    {
+      "id": "FORM-C8C4F8618A91",
+      "original": "catalog-originals/investigative-committee/female-uniform-polkovnik.png",
+      "sha256": "181dcc57e6409e2f08ca9643033ee25a563fc50751574e3d5925acb00200677a"
+    },
+    {
+      "id": "FORM-60765527856F",
+      "original": "catalog-originals/investigative-committee/female-uniform-starshiy-leytenant.png",
+      "sha256": "20d60dcecd4def5a3d85a52a3ea8c4ea329904cf34c5ebaaa31bc34897174429"
+    },
+    {
+      "id": "FORM-1DB251812712",
+      "original": "catalog-originals/investigative-committee/male-uniform-kapitan.png",
+      "sha256": "c5af90bb69c1ca0fc8d40689d9bf231b3fa56942d13ee7815464e5f06a6224c7"
+    },
+    {
+      "id": "FORM-80F0CF0CFD2C",
+      "original": "catalog-originals/investigative-committee/male-uniform-leytenant.png",
+      "sha256": "8506c19d3a25ecb06b7007c1bb1eae6070163d1cc0afce0b96e33f104fcd81d4"
+    },
+    {
+      "id": "FORM-1BF7399AB034",
+      "original": "catalog-originals/investigative-committee/male-uniform-mayor.png",
+      "sha256": "e692fae403ec6fd5bb5df4988f36c616702de7098d55104195222e02bd7d383f"
+    },
+    {
+      "id": "FORM-C452DF9BF199",
+      "original": "catalog-originals/investigative-committee/male-uniform-mladshiy-leytenant.png",
+      "sha256": "dfa4887e8071df48d05e998b99eacab18ab410e8b3045bb7ea7b142f6dbabd16"
+    },
+    {
+      "id": "FORM-20FE512FA12C",
+      "original": "catalog-originals/investigative-committee/male-uniform-podpolkovnik.png",
+      "sha256": "89136822504e028144377b93a105637a27da7906e3b06234ea1b4a4cf91ed04a"
+    },
+    {
+      "id": "FORM-D5944A18CDFD",
+      "original": "catalog-originals/investigative-committee/male-uniform-polkovnik.png",
+      "sha256": "2a6065c0380712b96b7979cfc16f656109662d32b22c15bad8d41e1dbb476a40"
+    },
+    {
+      "id": "FORM-84D90B43D562",
+      "original": "catalog-originals/investigative-committee/male-uniform-starshiy-leytenant.png",
+      "sha256": "495c45b43fb16df77d160777ca70848f4d0398a7f37a1327f68ed13705d32caf"
+    },
+    {
+      "id": "FORM-87BBBF80F554",
+      "original": "catalog-originals/mchs/female-uniform-ambiguous-insignia.png",
+      "sha256": "b955747d1a97c83c1ba26a1dbf3c69553d331d1285a4b74a03a086e145479a36"
+    },
+    {
+      "id": "FORM-6B2A3789E9C7",
+      "original": "catalog-originals/mchs/female-uniform-kapitan.png",
+      "sha256": "5da188e2d3ef35c7dfac0d69e16a57ca14d0ec0c91cd5b831607f5c18c0521b5"
+    },
+    {
+      "id": "FORM-BA1D36CE1881",
+      "original": "catalog-originals/mchs/female-uniform-kursant.png",
+      "sha256": "1a997930fc2d311260017b32b49fc18b1e50dc2c017ffe0c2dbccd06c174cf27"
+    },
+    {
+      "id": "FORM-4D5EE44D7AB8",
+      "original": "catalog-originals/mchs/female-uniform-leytenant.png",
+      "sha256": "c1364e6d53137938dacb79b2882a562d8bbce97400a3eef5c760795a4e8d9031"
+    },
+    {
+      "id": "FORM-D50C26A69162",
+      "original": "catalog-originals/mchs/female-uniform-mayor.png",
+      "sha256": "06e12461b497003568377a20cfbb178404e28b3497ac0b178fa67ce3a18ebf85"
+    },
+    {
+      "id": "FORM-BA74084A2F13",
+      "original": "catalog-originals/mchs/female-uniform-mladshiy-leytenant.png",
+      "sha256": "79a4a0d69b0a6022cd3eef8f5a98957f32802125fcb64c63d28203ac62afcdcc"
+    },
+    {
+      "id": "FORM-3B49DDF8ABE4",
+      "original": "catalog-originals/mchs/female-uniform-mladshiy-serzhant.png",
+      "sha256": "506adc5a03b4944dafee46f1c945f5f3ff3274117601df83b48e3885f9f9034b"
+    },
+    {
+      "id": "FORM-3BC4E015DFA8",
+      "original": "catalog-originals/mchs/female-uniform-podpolkovnik.png",
+      "sha256": "3af1dfb220435557234dbc60b45cde9aee7819cf5ab16766b4009c820655b9f2"
+    },
+    {
+      "id": "FORM-5DF4DC95CCBE",
+      "original": "catalog-originals/mchs/female-uniform-polkovnik.png",
+      "sha256": "1ef624a316d176a446c5c0ec8ac4a05d99a16eec0fdb6541a841b7eb6718b64c"
+    },
+    {
+      "id": "FORM-7C0102E3E35C",
+      "original": "catalog-originals/mchs/female-uniform-praporshchik.png",
+      "sha256": "1373ae68c02e8a1a0e4c4aa1fa58a0a557db3349501b8d2faefc0b0363d24db4"
+    },
+    {
+      "id": "FORM-2102768223D1",
+      "original": "catalog-originals/mchs/female-uniform-serzhant.png",
+      "sha256": "797e784fa5926f850872932137bd808dd4998c5f34b1bc9e1e489b9f1095e6aa"
+    },
+    {
+      "id": "FORM-7BA4C7A22D54",
+      "original": "catalog-originals/mchs/female-uniform-starshina.png",
+      "sha256": "11209915aa77ca6660dbcd4f4db8ecfc47e9aed496cd166c4a1120226abb844a"
+    },
+    {
+      "id": "FORM-0D67BF79FF2E",
+      "original": "catalog-originals/mchs/female-uniform-starshiy-leytenant.png",
+      "sha256": "cde5593b07879b660da1a5c0fcb0574170462ebda3e12eb2184738a76f831d19"
+    },
+    {
+      "id": "FORM-256C0EB00BBB",
+      "original": "catalog-originals/mchs/female-uniform-starshiy-praporshchik.png",
+      "sha256": "97d9cd89915875926ddb55c4cbf75568233a5cc743aa62a39758dfad8a0e63a3"
+    },
+    {
+      "id": "FORM-9557C1F60A14",
+      "original": "catalog-originals/mchs/female-uniform-starshiy-serzhant.png",
+      "sha256": "5d2223729f65497a1d4339a2de10e7f3a3dc5dc71f032e1af8f0a53ad61fe503"
+    },
+    {
+      "id": "FORM-889BC3D246C4",
+      "original": "catalog-originals/mchs/male-uniform-ambiguous-insignia.png",
+      "sha256": "9cb3603f3a928d194c6b898f59adb5b11ca8f93e763b7dd790b72091e5f47c25"
+    },
+    {
+      "id": "FORM-C62039A05BA9",
+      "original": "catalog-originals/mchs/male-uniform-kapitan.png",
+      "sha256": "0a9dc74194b3c65f4147878b4ab884d5501715c5f4e4b8512e337a3c4887cca7"
+    },
+    {
+      "id": "FORM-97F03D873A58",
+      "original": "catalog-originals/mchs/male-uniform-kursant.png",
+      "sha256": "db90a5e5d153c27b2bf24efdfdb750b886a41dd64a2d33ab9e4f34cd4932be19"
+    },
+    {
+      "id": "FORM-0FFA10DD9665",
+      "original": "catalog-originals/mchs/male-uniform-leytenant.png",
+      "sha256": "aa02f3cd1621e254d40b5692ecae1588a063a551cf7a10a85e8d160052a67e93"
+    },
+    {
+      "id": "FORM-3883A7358944",
+      "original": "catalog-originals/mchs/male-uniform-mayor.png",
+      "sha256": "9957520766a5c438cb0daca4e812a86847644d39554d5d4bec783a30567a1eaa"
+    },
+    {
+      "id": "FORM-0CA2478A7C2D",
+      "original": "catalog-originals/mchs/male-uniform-mladshiy-leytenant.png",
+      "sha256": "3ade4618c8fc57231bacef9e5343448d2ec9bab53481d9358c0696528b503f29"
+    },
+    {
+      "id": "FORM-BBE7229A6F80",
+      "original": "catalog-originals/mchs/male-uniform-mladshiy-serzhant.png",
+      "sha256": "ea397c197cfce2467677d39a6de7a80352ca4709dcf56193eef40ecc72c7b85b"
+    },
+    {
+      "id": "FORM-730E951B975B",
+      "original": "catalog-originals/mchs/male-uniform-podpolkovnik.png",
+      "sha256": "2ee8c7b83c1654b99a30cd302b6f5177ad2e3761f87b0f00787d3e9a51c27606"
+    },
+    {
+      "id": "FORM-CA925248B04D",
+      "original": "catalog-originals/mchs/male-uniform-polkovnik.png",
+      "sha256": "f437bdd2d571477c688906dc8b2f5c6a5bfdb2691fbf35cb158b30adea022f59"
+    },
+    {
+      "id": "FORM-B9B63571C133",
+      "original": "catalog-originals/mchs/male-uniform-praporshchik.png",
+      "sha256": "65781fd75dfc8cf9bdb5f853413ff8167e9a56edaa9a358a41f2152e77c6e86b"
+    },
+    {
+      "id": "FORM-2725B02501ED",
+      "original": "catalog-originals/mchs/male-uniform-serzhant.png",
+      "sha256": "7c196ee7d4be2ae2680c96ee475cf798a9367c0bae8cf3b36cff0d2267ba43a1"
+    },
+    {
+      "id": "FORM-F087707A04D2",
+      "original": "catalog-originals/mchs/male-uniform-starshina.png",
+      "sha256": "745fd82f335e7127b80e1fabcb1218eb70259483ca5d43af77467717678017c6"
+    },
+    {
+      "id": "FORM-933FE69BCB21",
+      "original": "catalog-originals/mchs/male-uniform-starshiy-leytenant.png",
+      "sha256": "a597bb67029124fed41089ed38fba33d24d202a298fceac7228b3a2f89e75443"
+    },
+    {
+      "id": "FORM-8CB623063BAF",
+      "original": "catalog-originals/mchs/male-uniform-starshiy-praporshchik.png",
+      "sha256": "675bf86c2962149c859986ff8137c6e872b5d932265137585700a650ceac6332"
+    },
+    {
+      "id": "FORM-CFA70667DABA",
+      "original": "catalog-originals/mchs/male-uniform-starshiy-serzhant.png",
+      "sha256": "3ffd6229cc87125e260a0cc728868aba4aa6a9fd7c4c5e11662372ef76320cca"
+    },
+    {
+      "id": "FORM-99A3FBAF96FE",
+      "original": "catalog-originals/minjust/male-uniform-kapitan.png",
+      "sha256": "b9423a7a7d746a941ba9ebebefad3a1b99ef9812efc0a1852be05e6fa50532ec"
+    },
+    {
+      "id": "FORM-11E03BE8315A",
+      "original": "catalog-originals/minjust/male-uniform-leytenant.png",
+      "sha256": "4c0cd32a3cc077c78438e44c3d66de915597128e87e47a894da9142e647ec444"
+    },
+    {
+      "id": "FORM-0817039ECF46",
+      "original": "catalog-originals/minjust/male-uniform-mayor.png",
+      "sha256": "3717f09c7728dccdc470a74f25bc0e41566759197b2fd3327f3562c6b7d291f3"
+    },
+    {
+      "id": "FORM-83D968C67DAD",
+      "original": "catalog-originals/minjust/male-uniform-mladshiy-leytenant.png",
+      "sha256": "19aaddb92fb0ca45812ae58d121aae00c9a92a61f5a96b63afb3124ceaa26b8f"
+    },
+    {
+      "id": "FORM-5950B02C496C",
+      "original": "catalog-originals/minjust/male-uniform-mladshiy-serzhant.png",
+      "sha256": "918f144d5be291b81a8e38866fb2d632ac0b2aafb6b1b1c6251e3e9b545c49fe"
+    },
+    {
+      "id": "FORM-9BEB885CA71C",
+      "original": "catalog-originals/minjust/male-uniform-podpolkovnik.png",
+      "sha256": "90fd8d7d785518a0ce56aaf490651d8765803c1c1f0473b5017cc2df0655e77d"
+    },
+    {
+      "id": "FORM-B0FE08BF43F4",
+      "original": "catalog-originals/minjust/male-uniform-polkovnik.png",
+      "sha256": "8ffec7fc7f7055fe41b0a66d36c302ec9dfdfdefaa64c28649038d486c0f65c1"
+    },
+    {
+      "id": "FORM-FFAA6852B934",
+      "original": "catalog-originals/minjust/male-uniform-praporshchik.png",
+      "sha256": "52f1d22f4a089aae8e98ec92b7bd4cd5e99761b9f8883ea361f349c7565e6eda"
+    },
+    {
+      "id": "FORM-AB54019FECAB",
+      "original": "catalog-originals/minjust/male-uniform-ryadovoy.png",
+      "sha256": "bf46ad6822a4e8b3999116ef784f0784995d921373f52a84d17e1b40e29b6a2c"
+    },
+    {
+      "id": "FORM-D4C6FACBC40D",
+      "original": "catalog-originals/minjust/male-uniform-serzhant.png",
+      "sha256": "b51cd0de9f49ce3f9562a196d78ce03404bb31df3cf646758b6d65c4bf02276e"
+    },
+    {
+      "id": "FORM-73F559048501",
+      "original": "catalog-originals/minjust/male-uniform-starshina.png",
+      "sha256": "17bcea0a35324217aba84c626fec3c7eb925d8cf72355470bc4a4ae7e721c000"
+    },
+    {
+      "id": "FORM-470875A75FB0",
+      "original": "catalog-originals/minjust/male-uniform-starshiy-leytenant.png",
+      "sha256": "d1dbb3d01fe3f12bea9ee0f151bde6d392e0a2eeeefebc838ff4179060c03b54"
+    },
+    {
+      "id": "FORM-9119FBF83A36",
+      "original": "catalog-originals/minjust/male-uniform-starshiy-praporshchik.png",
+      "sha256": "bc1f3f942362623e51ed2cf99d316c1c7867803e7117192c4df22a0f962a0278"
+    },
+    {
+      "id": "FORM-DF91414EBB14",
+      "original": "catalog-originals/minjust/male-uniform-starshiy-serzhant.png",
+      "sha256": "d04e6eb73ee7301c3abd3830d3b063e5225aacff02eb00b4736362f35d2d3ceb"
+    },
+    {
+      "id": "FORM-113959A511D3",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-kapitan.png",
+      "sha256": "91479149a222e18e055a190e0b434e9323dec78d137deb165aa0e86024c46711"
+    },
+    {
+      "id": "FORM-DF6D43187162",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-leytenant.png",
+      "sha256": "e9ed321421e5bec7b500e39c96a31ef9ad9d8ed61cdcedff65d466b48602e232"
+    },
+    {
+      "id": "FORM-F2051085A89E",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-mayor.png",
+      "sha256": "e4cc1e4b4da49f5bd8a14d0d7c35afedeab32504bba9b896527a6a0a00961eb8"
+    },
+    {
+      "id": "FORM-854DDD9EA48A",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-mladshiy-leytenant.png",
+      "sha256": "828d2a9cdf92a5a1b3e758b01a87d7f9c7c3edb4bf7fa8cdab370edcbe314c57"
+    },
+    {
+      "id": "FORM-6385BC1FC454",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-mladshiy-serzhant.png",
+      "sha256": "28e5b7b9049fa4e4375f728e8cec407d5eff3f30174071809e3987fd237ebb46"
+    },
+    {
+      "id": "FORM-B00822AE89F2",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-podpolkovnik.png",
+      "sha256": "baa5801a1929acc673f8ad92724470c74b67eaf05e1ebdb34d3c6efc9f7491e7"
+    },
+    {
+      "id": "FORM-659CF86407FE",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-polkovnik.png",
+      "sha256": "36e709321f80534243e0c979957e1b15b2bad26cacf65b65f9fccc1fd98f90c5"
+    },
+    {
+      "id": "FORM-CC096A404CC2",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-praporshchik.png",
+      "sha256": "62a0204e1f109d31dae1e7f34ae571a4de0f15f6f5e399c530ee86d2efe40e44"
+    },
+    {
+      "id": "FORM-8B8AAE0A9A90",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-ryadovoy.png",
+      "sha256": "3b637e65c10895e5bc3d315a0c7ed645b3951c692521b30f393e14bf2068ea81"
+    },
+    {
+      "id": "FORM-73584F0A1F13",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-serzhant.png",
+      "sha256": "6ecdc422e043df10486d2e7af41c164c1df3235ba2306d5dec5d1e17d023642d"
+    },
+    {
+      "id": "FORM-564792F28C2A",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-starshina.png",
+      "sha256": "9e724f639fbd70b556865cf7685c31c5a09dad41a8bfa70d4de66940a7be0989"
+    },
+    {
+      "id": "FORM-3B0D955AA215",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-starshiy-leytenant.png",
+      "sha256": "a9c8d8124a5a273c8a9c7ca812ba85c8d0b7add7b87109ba20c452acac1cd1a4"
+    },
+    {
+      "id": "FORM-0359740879E0",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-starshiy-praporshchik.png",
+      "sha256": "4b94258598ee58c8563073230bbf88408dfc799aeb16fe55efae902f904c635a"
+    },
+    {
+      "id": "FORM-C0320312E61E",
+      "original": "catalog-originals/mvd/internal-service/female-uniform-starshiy-serzhant.png",
+      "sha256": "8de9d4d731ff3587c9a61a06a5ef0be311c46b00112b8f6fff41fd566f4f4e47"
+    },
+    {
+      "id": "FORM-43B2D72409C7",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-leytenant.png",
+      "sha256": "6f7ec0ce845e2d4eb89d61f98d43cc9b8ca6bc3914f976c815435a2c80fd8ff5"
+    },
+    {
+      "id": "FORM-B42913D24198",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-mladshiy-leytenant.png",
+      "sha256": "416c3b8277aecc588472e633ac83700aa29ce5ac1b87d6880f28b48ef2305a60"
+    },
+    {
+      "id": "FORM-956D5267829F",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-mladshiy-serzhant.png",
+      "sha256": "1550f4df4d9e47e5d426350a4d40d2e00899e95f695608332f64392b1339aa34"
+    },
+    {
+      "id": "FORM-E1A9DC2534D4",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-ryadovoy.png",
+      "sha256": "e14bc46da27d42fe9d827c4c64742e1b113ad2566e5ec271c2c68ddd8d8fe178"
+    },
+    {
+      "id": "FORM-C92ABB5443A5",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-serzhant.png",
+      "sha256": "797eb233e469692b7e98d4bbb7b25521087925abb0d51322ea9341d04e667b18"
+    },
+    {
+      "id": "FORM-E373931CAB60",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-starshina.png",
+      "sha256": "47696433d795b3190a81d67d9cdfcaaa38c0396356dbada6f65a299404c85937"
+    },
+    {
+      "id": "FORM-62BF66160682",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-starshiy-praporshchik-variant-02.png",
+      "sha256": "747222039cba877de7e098919e1156d6b151021957c5d30f0ff3ada0e2a292e1"
+    },
+    {
+      "id": "FORM-2A5F4F0F2029",
+      "original": "catalog-originals/mvd/internal-service/male-uniform-starshiy-praporshchik.png",
+      "sha256": "32b1c186c607d1f12efbb3928db742cd619a80fad857e3fe81f26bef152ca330"
+    },
+    {
+      "id": "FORM-A57237A85753",
+      "original": "catalog-originals/mvd/police/female-uniform-kapitan.png",
+      "sha256": "4193eecb2ab33b0572cf44a27ab4b6f06dcaf7901b04172c5377fb37acbbe6a1"
+    },
+    {
+      "id": "FORM-6391329D1F9C",
+      "original": "catalog-originals/mvd/police/female-uniform-leytenant.png",
+      "sha256": "fa9b5996564c6aa22939551b72d91e8ccde1af1f229370585a563e45af7e58e9"
+    },
+    {
+      "id": "FORM-F19EBC4880FD",
+      "original": "catalog-originals/mvd/police/female-uniform-mayor.png",
+      "sha256": "597eb2e1a9c4f98c64f4e0b043b4487432827369fb767ab10806b476291dd9df"
+    },
+    {
+      "id": "FORM-1B0CEFC832E6",
+      "original": "catalog-originals/mvd/police/female-uniform-mladshiy-leytenant.png",
+      "sha256": "08e733231d30b9efe05f55d1c889db592725bea8481db3c3430132cab883b3d2"
+    },
+    {
+      "id": "FORM-86509A69A2F8",
+      "original": "catalog-originals/mvd/police/female-uniform-mladshiy-serzhant.png",
+      "sha256": "f59382064371177c9a2289e2c6d7683b4742a98fdd174184b2c8fe3001aaaf47"
+    },
+    {
+      "id": "FORM-70D61E05F2B5",
+      "original": "catalog-originals/mvd/police/female-uniform-podpolkovnik.png",
+      "sha256": "c4b0f88ddc1e1607fa6b276603fa53a30ccf53feb344b82d10ca65d18b7616ca"
+    },
+    {
+      "id": "FORM-372D70DF6A18",
+      "original": "catalog-originals/mvd/police/female-uniform-polkovnik.png",
+      "sha256": "8b628dafb1d373e9534b28767dfa209cf83e102864a0c125c9f6c80706f9476f"
+    },
+    {
+      "id": "FORM-7797E0D2F333",
+      "original": "catalog-originals/mvd/police/female-uniform-praporshchik.png",
+      "sha256": "4326cce063bccafa21e25a0343f700b9b57bbf1df156891e9ce165278b3e3e2b"
+    },
+    {
+      "id": "FORM-C3FAFA45DDF7",
+      "original": "catalog-originals/mvd/police/female-uniform-ryadovoy.png",
+      "sha256": "b8f7e87f83e72de78d5b97a6b8c1fa28dc7ccdbd53a4f0e919813a1ac6612005"
+    },
+    {
+      "id": "FORM-366A7C8E5354",
+      "original": "catalog-originals/mvd/police/female-uniform-serzhant.png",
+      "sha256": "73e65906ce39ac751242c076ad7bd4acb0800615aae9b6d9f231699c43bf5858"
+    },
+    {
+      "id": "FORM-3FA190905751",
+      "original": "catalog-originals/mvd/police/female-uniform-starshina.png",
+      "sha256": "60195909dc5244e04aca6ebee6cad8c8f3af9475d09bfbee40071d03558a627a"
+    },
+    {
+      "id": "FORM-8645917B45E5",
+      "original": "catalog-originals/mvd/police/female-uniform-starshiy-leytenant.png",
+      "sha256": "697e489651ea832151af43ccc900d3a92165d4efa127f9bf37ceee71da7382c5"
+    },
+    {
+      "id": "FORM-578357FB7761",
+      "original": "catalog-originals/mvd/police/female-uniform-starshiy-praporshchik.png",
+      "sha256": "4f791a51cc57f9c41740641c57200244b70c325b93c8ee012f8b1dea2337350d"
+    },
+    {
+      "id": "FORM-2C0316D00843",
+      "original": "catalog-originals/mvd/police/female-uniform-starshiy-serzhant.png",
+      "sha256": "5e80eb41a3814c2adf4f965010955d2407ef600da230377d166588016855fe37"
+    },
+    {
+      "id": "FORM-08FCE1A330BC",
+      "original": "catalog-originals/mvd/police/male-uniform-kapitan.png",
+      "sha256": "20c7cd99a2caf79fffe00080bfda13b0f99f57ce973307e7f7fd989a1f0c90a1"
+    },
+    {
+      "id": "FORM-D1896C224213",
+      "original": "catalog-originals/mvd/police/male-uniform-leytenant.png",
+      "sha256": "5378c7f68cb96d7f27cc0d5351c2cbbd3aec9237cad3592fc8ffe216bf46bed1"
+    },
+    {
+      "id": "FORM-00D04668198D",
+      "original": "catalog-originals/mvd/police/male-uniform-mayor.png",
+      "sha256": "43a82407b3c90286a386a691d97980aea282e44a29a6e506fb1d0d868ccd61fd"
+    },
+    {
+      "id": "FORM-8434B4626D41",
+      "original": "catalog-originals/mvd/police/male-uniform-mladshiy-leytenant.png",
+      "sha256": "abe37b01e2dcf9057eeab305a2931d6c76e0d8a92dbbe2a4e04d58320cb4a08b"
+    },
+    {
+      "id": "FORM-8EFFB87834C6",
+      "original": "catalog-originals/mvd/police/male-uniform-mladshiy-serzhant.png",
+      "sha256": "0019d367b59aeb3cdb3a832986c7010e497772590f479703a831a1d26a020b0c"
+    },
+    {
+      "id": "FORM-39402E893835",
+      "original": "catalog-originals/mvd/police/male-uniform-podpolkovnik.png",
+      "sha256": "421258a10384445cb237a5cf77a4cfacc7762924a1b6818a2f8f3815586f87a3"
+    },
+    {
+      "id": "FORM-2CAA7D6F07E4",
+      "original": "catalog-originals/mvd/police/male-uniform-polkovnik.png",
+      "sha256": "ebcb2f5d1ae5c569ea66bca062fd545fd70f18b22333ae2a73a3e7d6da910c27"
+    },
+    {
+      "id": "FORM-9E28D8A206BA",
+      "original": "catalog-originals/mvd/police/male-uniform-praporshchik.png",
+      "sha256": "a62d4be735c5bafddd87b33679d6b9666a1d49ca17eb4c9e3bdc3be0930bb47e"
+    },
+    {
+      "id": "FORM-7433082FC819",
+      "original": "catalog-originals/mvd/police/male-uniform-ryadovoy.png",
+      "sha256": "cdbc3d694002ca01e2d915f180594e55c7ef39fb7f2a7d713b79c042683afa46"
+    },
+    {
+      "id": "FORM-FFA0D07AE151",
+      "original": "catalog-originals/mvd/police/male-uniform-serzhant.png",
+      "sha256": "47f6a12fe0da905bb37d6a05a58aa53719b946609c3cf134e78aeaf980840533"
+    },
+    {
+      "id": "FORM-A74FB3EAE397",
+      "original": "catalog-originals/mvd/police/male-uniform-starshina.png",
+      "sha256": "fd1e54e95a45b5085bad7cdfd1cffd2d3f6c906ebaeadd29cfe7d997674b73bf"
+    },
+    {
+      "id": "FORM-3F561CBF9066",
+      "original": "catalog-originals/mvd/police/male-uniform-starshiy-leytenant.png",
+      "sha256": "8b9428b856f54f03913777e89410a4b735462ce2e8d260000f0feb9ea88e4359"
+    },
+    {
+      "id": "FORM-FFDD16EE9AF7",
+      "original": "catalog-originals/mvd/police/male-uniform-starshiy-praporshchik.png",
+      "sha256": "f0f8c2c604b4f59054ab7cde1e1dfc34efb01d90688d155c2456ff408fced62a"
+    },
+    {
+      "id": "FORM-140DD7B46D9F",
+      "original": "catalog-originals/mvd/police/male-uniform-starshiy-serzhant.png",
+      "sha256": "c54c5ef75cd5777692e1001bc4c103e40d9600c337258ab2018f13c385e56607"
+    },
+    {
+      "id": "FORM-F00C97DA9308",
+      "original": "catalog-originals/prosecutor-office/female-uniform-mladshiy-sovetnik-variant-02.png",
+      "sha256": "c8911388c2c2ab90197e1bd793923831880411c480e392405acbb908e67c18a8"
+    },
+    {
+      "id": "FORM-59A4D051A81A",
+      "original": "catalog-originals/prosecutor-office/female-uniform-mladshiy-sovetnik.png",
+      "sha256": "4d410161818da742408c159f086eb8325e8737ec84995b039f88e80f981cf87b"
+    },
+    {
+      "id": "FORM-6BFDA79F3955",
+      "original": "catalog-originals/prosecutor-office/female-uniform-sovetnik-variant-02.png",
+      "sha256": "95da397dcbb9f8ed825d5aa3944022a857478bfe8ff989e1733f4f86a9ad5548"
+    },
+    {
+      "id": "FORM-1B7E0095E944",
+      "original": "catalog-originals/prosecutor-office/female-uniform-sovetnik.png",
+      "sha256": "144a91d00944d460a2fe352cb6940b09f6c5b5be8737557e802d7e6702e23b86"
+    },
+    {
+      "id": "FORM-9360E9D2C933",
+      "original": "catalog-originals/prosecutor-office/female-uniform-starshiy-sovetnik-variant-02.png",
+      "sha256": "70b9370b10287a900456c61d2b34b7d6c34afa93596957f518a815e8a077e1f6"
+    },
+    {
+      "id": "FORM-70AB8CEB5012",
+      "original": "catalog-originals/prosecutor-office/female-uniform-starshiy-sovetnik.png",
+      "sha256": "32b50fe9fa76f9f26b11ea0027469d71312fe3210c36464d0979d468fa6f9cce"
+    },
+    {
+      "id": "FORM-E7165BDCB3E5",
+      "original": "catalog-originals/prosecutor-office/female-uniform-yurist-1-klassa-variant-02.png",
+      "sha256": "3849a09c21f800cab29d0cca2473f78de58221f0566fab95dc93c68b3ce12598"
+    },
+    {
+      "id": "FORM-BAA1A5A5D778",
+      "original": "catalog-originals/prosecutor-office/female-uniform-yurist-1-klassa.png",
+      "sha256": "fc39913efad226c11c3de08c6554ea7c33ebad7a0e016d11d19b494c131c91b3"
+    },
+    {
+      "id": "FORM-D18698D3A87D",
+      "original": "catalog-originals/prosecutor-office/female-uniform-yurist-2-klassa-variant-02.png",
+      "sha256": "b36553a7eef043b1828b07af58a71baad269b51f0a46fff6da9bc052ca3ee9b3"
+    },
+    {
+      "id": "FORM-5C9A2738858D",
+      "original": "catalog-originals/prosecutor-office/female-uniform-yurist-2-klassa.png",
+      "sha256": "fe936808caf97eaecb40e1c0a024cdafb85c5474d1a9a82b16363091e7d42e21"
+    },
+    {
+      "id": "FORM-9E3FC53E8CAE",
+      "original": "catalog-originals/prosecutor-office/female-uniform-yurist-3-klassa-variant-02.png",
+      "sha256": "dce8b05da21dd5bb75b2f998a3a2e6abeabe2541c605baa34d4d22ce71816eac"
+    },
+    {
+      "id": "FORM-437FEF130BB4",
+      "original": "catalog-originals/prosecutor-office/female-uniform-yurist-3-klassa.png",
+      "sha256": "b9305ba405063264edd14e60b5ef1b771570026b03e640e9bc3e295608f7f3f8"
+    },
+    {
+      "id": "FORM-577A8BAB570E",
+      "original": "catalog-originals/prosecutor-office/male-uniform-mladshiy-sovetnik.png",
+      "sha256": "3d6857654fbd0d131ee0832c5fd927c6b4361a607a80d9ac146c49f5d492b219"
+    },
+    {
+      "id": "FORM-5D9AAF44D8E4",
+      "original": "catalog-originals/prosecutor-office/male-uniform-sovetnik.png",
+      "sha256": "b20b99bb1aa6ddc8a6f1f6c085fa1db6e8854820709a69fa4113f2fc52328248"
+    },
+    {
+      "id": "FORM-A2EEF0966133",
+      "original": "catalog-originals/prosecutor-office/male-uniform-starshiy-sovetnik.png",
+      "sha256": "0151c900c7c01a1be2872ed7a0251ff68aded45fe00b6772ee8cf02b65aa89ed"
+    },
+    {
+      "id": "FORM-A39DC7C3A7F1",
+      "original": "catalog-originals/prosecutor-office/male-uniform-yurist-1-klassa.png",
+      "sha256": "8560030031083ea8159eede199bbb9a26e8220a6c70237e26115f0d0e3e0a591"
+    },
+    {
+      "id": "FORM-BEB7AA4FDF18",
+      "original": "catalog-originals/prosecutor-office/male-uniform-yurist-2-klassa.png",
+      "sha256": "71be2ec628a687189a597f00f55df1ab23eded2e3073fd0f2c0c1ebe3cb78435"
+    },
+    {
+      "id": "FORM-47309BFF2F73",
+      "original": "catalog-originals/prosecutor-office/male-uniform-yurist-3-klassa.png",
+      "sha256": "a79946b80fb49dde7e621225b453c10c4656471bd2fa1c7d4c1913c0346f1d03"
+    },
+    {
+      "id": "FORM-7130048B6D10",
+      "original": "catalog-originals/rosgvardiya/male-uniform-kapitan.png",
+      "sha256": "8409bfbcf11e332e6346ee266432277b5ed280302dcf020190f1cf82daae99f8"
+    },
+    {
+      "id": "FORM-C5C7CCB435BA",
+      "original": "catalog-originals/rosgvardiya/male-uniform-leytenant.png",
+      "sha256": "cddf0dd8dfc6476d6ba05b7acb50741e5a23788d1e2dd53a476f07f4d9cb04bb"
+    },
+    {
+      "id": "FORM-7622FEA2926D",
+      "original": "catalog-originals/rosgvardiya/male-uniform-mayor.png",
+      "sha256": "9fc07b946e58c5520805ada965955b0df4f6622183374bf6b8fc60762dff6de6"
+    },
+    {
+      "id": "FORM-376D0B123180",
+      "original": "catalog-originals/rosgvardiya/male-uniform-mladshiy-leytenant.png",
+      "sha256": "4b979924c60c1aaa4c32e29f93ddaac4e64d4b05712f606c96f792d53c64987e"
+    },
+    {
+      "id": "FORM-FBC5A6DA1CEB",
+      "original": "catalog-originals/rosgvardiya/male-uniform-mladshiy-serzhant.png",
+      "sha256": "81f7782cef3be492ad84a9c99e4afd042338c600310347fea25336c10440cbe2"
+    },
+    {
+      "id": "FORM-40909FB498F0",
+      "original": "catalog-originals/rosgvardiya/male-uniform-podpolkovnik.png",
+      "sha256": "75bbc7bad3803b0291e59ab0158ddfce720acfd41e4242129bd34ea12be6b3e8"
+    },
+    {
+      "id": "FORM-8270D9C077CA",
+      "original": "catalog-originals/rosgvardiya/male-uniform-polkovnik.png",
+      "sha256": "14d1f4e85b84ff0b9ca66a32e3a6193382e30c5cb2523af6aef826418ea95bf0"
+    },
+    {
+      "id": "FORM-1D0772E9FBE5",
+      "original": "catalog-originals/rosgvardiya/male-uniform-praporshchik.png",
+      "sha256": "a17837af1b4fcf764d0ab5ccbf077cd2ffb0e5951b7f912d8e3dcaba98f744d9"
+    },
+    {
+      "id": "FORM-7B18748DBDC6",
+      "original": "catalog-originals/rosgvardiya/male-uniform-serzhant.png",
+      "sha256": "60874b73d1370874e794197b69cfe012da46f4d60ca0061df71dc7b69856b547"
+    },
+    {
+      "id": "FORM-DD17EEBB697E",
+      "original": "catalog-originals/rosgvardiya/male-uniform-starshina.png",
+      "sha256": "b197e10f7ea441d53d0a975dc058ad42d52721d85b220a485a98abfb38e9178f"
+    },
+    {
+      "id": "FORM-C0BF0F1C3842",
+      "original": "catalog-originals/rosgvardiya/male-uniform-starshiy-leytenant.png",
+      "sha256": "c205a147423855e142c0e56bad1af4dae1bfcad714f6ad8af61a5530cdeeb2cc"
+    },
+    {
+      "id": "FORM-00B75383E631",
+      "original": "catalog-originals/rosgvardiya/male-uniform-starshiy-praporshchik.png",
+      "sha256": "63a7862b5f94f0fca50811f6926b5346b2b859fe109d3121661c04c26751daa9"
+    },
+    {
+      "id": "FORM-DEB48FC7DCAA",
+      "original": "catalog-originals/rosgvardiya/male-uniform-starshiy-serzhant.png",
+      "sha256": "db118e69c6aaf0330848430d305c79f4fbea19acfae494a151d3c5b366647d96"
+    },
+    {
+      "id": "FORM-354A8B320C1C",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-referent-1-klassa.png",
+      "sha256": "75f832fec34ce1f23cbcecd4dd3f40dad67ba290fd468e6bb748605d11f97405"
+    },
+    {
+      "id": "FORM-4E8B5E1EEA0E",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-referent-2-klassa.png",
+      "sha256": "1685fde650d97fd6cacb23a60ffc1cd8c2404776b2713fd1f823995febbe3670"
+    },
+    {
+      "id": "FORM-95F69797A9AE",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-referent-3-klassa.png",
+      "sha256": "ebb78479f6383a2254c23720e956ee2ffbcf60adcbc8973b550d50611bb111f1"
+    },
+    {
+      "id": "FORM-33472F491F6D",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-1-klassa-variant-02.png",
+      "sha256": "dc6903bed271be90c75cb760e31d5c32417f8881a918d6dc0fb00f5ba09292b7"
+    },
+    {
+      "id": "FORM-130E38B0BA6A",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-1-klassa.png",
+      "sha256": "043258bd0f39eb6db7b215195cad5b634fec80abf3a9b02464b303f8e2c84c45"
+    },
+    {
+      "id": "FORM-E2D7953A3569",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-2-klassa-variant-02.png",
+      "sha256": "650ed35b6385e344fffcfaf671fdc4a8cdde03e9d92259973f59ac1b179b6c8b"
+    },
+    {
+      "id": "FORM-BF3E75CBED96",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-2-klassa.png",
+      "sha256": "d43ba7c69326d78b1b14c3e1abc7431e9ea28b172e85f199765a42baa44cfe97"
+    },
+    {
+      "id": "FORM-FFEA4C3A132F",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-3-klassa-variant-02.png",
+      "sha256": "d6f587a1d27a1c7a9f08684dd7c23b83b3ee2c33eba372ee3b3ea04c754433e9"
+    },
+    {
+      "id": "FORM-7D39C87D55FF",
+      "original": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-3-klassa.png",
+      "sha256": "29aefc057cfef60c328a0ba8f118b1cf4204949e0ce4235b6035e119df976654"
+    },
+    {
+      "id": "FORM-D55584BB7906",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-gosudarstvennyy-sovetnik-1-klassa.png",
+      "sha256": "09ab9548cab949a66c2524c5e0864cb17a36e1e7c71288bdb49aeae6f82d4332"
+    },
+    {
+      "id": "FORM-52E9AF601530",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-gosudarstvennyy-sovetnik-2-klassa.png",
+      "sha256": "690f570ec054ef929606aa7431bf6e0fdc48752a976ccac464bc9d1346ca2ecf"
+    },
+    {
+      "id": "FORM-D70AFA9AB786",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-gosudarstvennyy-sovetnik-3-klassa.png",
+      "sha256": "3d1b74cc036af9a492eb6a6bd55d68da543e3daf8ab11519098f0d2704340bbe"
+    },
+    {
+      "id": "FORM-31971BB4BCC1",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-referent-2-klassa.png",
+      "sha256": "b008d3ea80791f2c35d0599017c4a2c06c5ae458535950dd94979d1aad44cdff"
+    },
+    {
+      "id": "FORM-7359FD49C871",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-referent-3-klassa-variant-02.png",
+      "sha256": "ad2739191578465a414ce7f576633ad7cd2549a5adf034ca540cf0142dd78f7e"
+    },
+    {
+      "id": "FORM-295EB9966398",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-referent-3-klassa.png",
+      "sha256": "772a150d5a15b8f9f1ae5bd95569c3bf948911eba9300db394123984ce9b565a"
+    },
+    {
+      "id": "FORM-2D27A4C4147A",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-sekretar-1-klassa.png",
+      "sha256": "c82420b8463e19e8a27ab6129c89d7a9c036a9032ccfa94983728bb099e71000"
+    },
+    {
+      "id": "FORM-F074057E49FA",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-sekretar-2-klassa.png",
+      "sha256": "1e837480e2818c56e229ccac6fcd8b312c6807bdca9ed22b71ce0352e84a6d7e"
+    },
+    {
+      "id": "FORM-C49450DD63DB",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-sekretar-3-klassa.png",
+      "sha256": "e7a63daf9ff9aae3db500940a5d48f6ab6307b5a4fa7b6ba20b419357a80baed"
+    },
+    {
+      "id": "FORM-F3252FA9062E",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-sovetnik-1-klassa.png",
+      "sha256": "f3961e72b4008e5743d3ac1c83e039705b162e1e099da7a3d735cee1d0d3ba23"
+    },
+    {
+      "id": "FORM-C6BB4C5CFAC3",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-sovetnik-2-klassa.png",
+      "sha256": "b8843b46678fbdf0039fd5cdd34428f6926f5ac65a31939b2af57e40a92dea9e"
+    },
+    {
+      "id": "FORM-474001BAD64D",
+      "original": "catalog-originals/rospotrebnadzor/male-uniform-sovetnik-3-klassa.png",
+      "sha256": "b3f6f0a7875d7a922c83d3c9a54b84652274c54c8571b97358cf2846e0473df9"
+    }
+  ]
+}

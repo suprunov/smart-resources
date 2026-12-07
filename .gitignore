@@ -1,0 +1,12 @@
+.local/
+payload/
+packages/
+dist/
+cache/
+__pycache__/
+*.partial
+.env*
+*.key
+*.pfx
+*.p12
+node_modules/

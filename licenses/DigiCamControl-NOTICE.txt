@@ -1,0 +1,10 @@
+Unmodified official digiCamControl 2.1.7.0 installer.
+Source: https://sourceforge.net/projects/digicamcontrol/files/digiCamControlsetup_2.1.7.0.exe/download
+SHA-256: e1f47e28c5073fe190a77353af1496508cdce48f7390f516c666ad1ba365aecf
+Bytes: 90816530. Authenticode: unsigned (original vendor artifact).
+DigiCamControl code: MIT; included copyright/permission notice.
+Bundled vendor SDKs retain their own notices and license terms in the official installer.
+SMart does not repackage or redistribute the vendor DLLs separately.
+The installer is invoked only during an explicitly started SMart installation,
+with /install /passive /norestart. Installing SMart does not auto-start the camera.
+Uninstalling SMart does not remove this shared third-party application.

@@ -1,0 +1,12 @@
+{
+  "generator": "qrcode 8.2 (BSD-3-Clause), build-time only",
+  "payload": "park-kultury.vcf",
+  "image": "park-kultury-vcard.png",
+  "sha256": "eb9e8134ed6190f025715823ad805e05d040d1a853c61a06a679b5ada19364db",
+  "qrVersion": 15,
+  "modulesWithQuietZone": 85,
+  "errorCorrection": "M",
+  "quietZoneModules": 4,
+  "printedSizeMm": 32,
+  "utf8Bytes": 409
+}

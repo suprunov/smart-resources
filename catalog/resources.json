@@ -1,0 +1,2104 @@
+{
+  "schemaVersion": 1,
+  "releaseTag": "resources-2026.12.07",
+  "repository": "suprunov/smart-resources",
+  "assets": [
+    {
+      "file": "smart-clothing-2026.12.05-01-88e9a382cd87.zip",
+      "bytes": 104167851,
+      "sha256": "8018b62b8027b5534c3f8f837a68dba9ba1c908330dae82b6b5278073f5aa044",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-clothing-2026.12.05-01-88e9a382cd87.zip",
+      "kind": "development-package",
+      "mount": "resources/forms",
+      "members": [
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-efreytor.png",
+          "bytes": 1394203,
+          "sha256": "a6339324abb4f0cac04ce3bcd0732f33c149219329a109ffd7c875425cd18abf"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-kapitan.png",
+          "bytes": 1406976,
+          "sha256": "b5bf7a37bb8a31185e54792cec1d36fdc5e930608386c635bfb8bd9baf92a40d"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-leytenant.png",
+          "bytes": 1405260,
+          "sha256": "6fdb34325b01cb755334a2c565a695c0b04a1be5aa79363fbf762381c2cda461"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-mayor.png",
+          "bytes": 1422359,
+          "sha256": "37967db5e75468fa6dbf9641628e11b35e67aeecfdbef972686f9f5914545d40"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1403053,
+          "sha256": "18e2f5b91175bfed33ced04771c1c042898ce84c964a1e861be4ce487629679e"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1396959,
+          "sha256": "6325d74e38d7953700b5b1d89d675f7f82c772f0fd488101065b9ad47a069771"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-podpolkovnik.png",
+          "bytes": 1423001,
+          "sha256": "a599d71f6c8051fbd82dcfee0d24bbd02f15ed5a47aa028944ef4eeb0d445f78"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-polkovnik.png",
+          "bytes": 1424996,
+          "sha256": "c75235571c7d3d8bcdc308fb2f9626ac3fe95b7e9e6622f8d7ecf3c2b9596752"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-praporshchik.png",
+          "bytes": 1410582,
+          "sha256": "b06e3c444f846d605014c36a51c9628fa34328c1bddc1778691ed0f8546cbe48"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-ryadovoy.png",
+          "bytes": 1390354,
+          "sha256": "2ea2d4a8ffff2cc7d63c3549ef607ca2d97813fb1c8e215e66496c74474d5a36"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-serzhant.png",
+          "bytes": 1399775,
+          "sha256": "8750dc382ac3ed891789de2cae223debdc2a6cf667d4d2aba88ae3591d43682e"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-starshina.png",
+          "bytes": 1403109,
+          "sha256": "b3d4eced392c0ceec3ff3c9299ba8197fcccef8e816c14d20a712085a8149abc"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-starshiy-leytenant.png",
+          "bytes": 1405915,
+          "sha256": "9a3528dbac6addbe52e9a24d50d6f5aceac40a7fcea49e3373abc5d2f03620f3"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1413251,
+          "sha256": "8eeefff4b996072812fc72647022d7a19ccd911daaa78e2ac10d7e4704c1614e"
+        },
+        {
+          "path": "catalog-originals/armed-forces/air-force/male-uniform-starshiy-serzhant.png",
+          "bytes": 1395605,
+          "sha256": "0d1a142b1c59ec09163433f58ae37423f99bc54e362171324b46aaaf65020677"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-efreytor.png",
+          "bytes": 2612684,
+          "sha256": "fbda73f997249afe40f9e8fd711c382eed00ae2ee3d1a0cadc68c2166f2d3d9b"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-kapitan.png",
+          "bytes": 2632450,
+          "sha256": "22924140827b20005043061c1da22d7d2fd722495fca90241d30650aeca3cf13"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-leytenant.png",
+          "bytes": 2629813,
+          "sha256": "fdd6951e658464b90674bbcaa41362ccc7b90069b5c319b0bfa7f5a53af908ed"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-mayor.png",
+          "bytes": 2636976,
+          "sha256": "193f34cacbd1e6c7dd58274a92411be6cdebdfdf2339b2c93e13f00a58c9fd0b"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-mladshiy-leytenant.png",
+          "bytes": 2624567,
+          "sha256": "2aae5cd4e42da9990a0080c43a9b887bee91847ed1fc5d8543060c606ad95caf"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-mladshiy-serzhant.png",
+          "bytes": 2616395,
+          "sha256": "762d970ceab265c7e741ec062eb845df77a5221970d2ec001684864e7e18d79a"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-podpolkovnik.png",
+          "bytes": 2639676,
+          "sha256": "f9ffc9041701d4de9bebcf64b39eb9a8bb282da9033a016cae65c56347f9823d"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-polkovnik.png",
+          "bytes": 2643934,
+          "sha256": "612e43d9ca8a02747f3a136c4c4f94112b88d69f0295a3b7672dc7b814c5a8c4"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-praporshchik.png",
+          "bytes": 2640244,
+          "sha256": "9eff2259b505c60bd3f7ce35f166df55b019d8b685c382dcfa9ab329ec737422"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-ryadovoy.png",
+          "bytes": 2608419,
+          "sha256": "86ee4c945b1a165fcef2a2ce1326f999e55e3a7a42ad2f330e43a109dd835057"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-serzhant.png",
+          "bytes": 2619567,
+          "sha256": "06fe71f1470d5521476b1fce16a74a90ab06897618726e1ec61f777bb5db510a"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-starshina.png",
+          "bytes": 2624624,
+          "sha256": "f8c1ce894a488107d9b8504ba0b0605920b03ce4bd35be04a7aefb342f31ba2d"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-starshiy-leytenant.png",
+          "bytes": 2631134,
+          "sha256": "434b5dc44c2ef462a56afb715aaf984c4da4c1888c1b8f85c5fbb8ffefac3df6"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-starshiy-praporshchik.png",
+          "bytes": 2643166,
+          "sha256": "794b83f9e1d5c3b733896d68657ffc38865426ce7b2b3eff533166f47d2e1ab0"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/female-uniform-starshiy-serzhant.png",
+          "bytes": 2614294,
+          "sha256": "cda823458bf4d8121ce8625ce089362496c048e2ac97ed34d4e8b847db362e39"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-efreytor.png",
+          "bytes": 1638511,
+          "sha256": "651928b5df7f1d41447d85ece2ccd05190fa16e800a59a1b8a56068e0a501f0e"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-kapitan.png",
+          "bytes": 1654414,
+          "sha256": "870c982ba8621d02b355aa544079817343c43846decb0d541be09f558139b43a"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-leytenant.png",
+          "bytes": 1652417,
+          "sha256": "1225e42ea7fb35ffe2e9789cf4da47fc53fcb69629846a8f98c2ca85d924bd42"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-mayor.png",
+          "bytes": 1662354,
+          "sha256": "e17a1ab6df61827deecffdc6131f5040fa69ab3c18c2bae47490b9bea6c3ffb6"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1648468,
+          "sha256": "511d7c6b94d063c1c77dfafd6ae55b84dc0e19f1ccd92907161b95591dc5c655"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1642530,
+          "sha256": "40a64bc9e78396bd47aaa0bda7f8106363f7dc2810427fee2740d4a9993eed15"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-podpolkovnik.png",
+          "bytes": 1664053,
+          "sha256": "2d311c85a7e2c03543d6ef32feee91cd824a57cd50eccd6ec4759d52e722ed69"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-polkovnik.png",
+          "bytes": 1667211,
+          "sha256": "d85b77281fde35615c557228fe5086beeb0c50c098a5139333a30f6120c28274"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-praporshchik.png",
+          "bytes": 1659619,
+          "sha256": "8ac4fb5f894946e0f32144417861514a25f880ad54785fcda10bddf983727521"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-ryadovoy.png",
+          "bytes": 1633824,
+          "sha256": "43598dd305044646fb29d3bee9e4457ec9e8fc205893b2f57d704214d9b648c1"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-serzhant.png",
+          "bytes": 1645243,
+          "sha256": "ed380110ee6e88c163a32f608fed595be050203a8643b687b67567bcaf3819d7"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-starshina.png",
+          "bytes": 1649967,
+          "sha256": "fc8f8d6bd5faa934d39fe811ba293a38a6c385e2d21d99b858cfe50119ce1fd5"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-starshiy-leytenant.png",
+          "bytes": 1653245,
+          "sha256": "f0e4983e0dea84c9665153afb43f22d0bc1c5c0e1b8ceac1fe5bb757e373af97"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1662162,
+          "sha256": "4d079242341f70b786a5261c3fffd585b3ce241569b066d9dc582cd72f098b3e"
+        },
+        {
+          "path": "catalog-originals/armed-forces/general/male-uniform-starshiy-serzhant.png",
+          "bytes": 1639974,
+          "sha256": "4d7b8b1f1f9464429b8a7c5a3dcdf77de585d516f940d3506ba69081bb563ade"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-efreytor.png",
+          "bytes": 2685770,
+          "sha256": "f56975a25c8bf76f928c491abf51dbb4fa5d8dd6a77d4c49a7379081f283431a"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-kapitan.png",
+          "bytes": 2708249,
+          "sha256": "5b23e531d557d2b92daf18878014fac047639704841ec4b7fe0c1985c8f3b0e7"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-leytenant.png",
+          "bytes": 2704461,
+          "sha256": "26cc7c9ad48d5e2581e76a1bfde9369e1dcf056456d84e9f713048e40f090a81"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-mayor.png",
+          "bytes": 2714217,
+          "sha256": "cc3ed57f545d4d7358d6d1ae66fa6391de74dbff26870f1e3c6412644cd3a6ee"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-mladshiy-leytenant.png",
+          "bytes": 2699241,
+          "sha256": "41a43550fd421a0d3cfe441a03d590f66a36927e7ef117f488ce2dac91b4be2f"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-mladshiy-serzhant.png",
+          "bytes": 2689047,
+          "sha256": "0c7cbfdd97eb9971aa5f756ed2b0a40be8f5392bc73aceca630fe5e7e9785053"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-podpolkovnik.png",
+          "bytes": 2717256,
+          "sha256": "99e033e67d359aec6cd25636e5e07b0ded7eb8b80ca56717227826c0ff867dfc"
+        }
+      ]
+    },
+    {
+      "file": "smart-clothing-2026.12.05-02-20c8e53c05e9.zip",
+      "bytes": 102919980,
+      "sha256": "9751da1842cc4702643599666b132699395b113e7596b93aa2278c8a3b814c78",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-clothing-2026.12.05-02-20c8e53c05e9.zip",
+      "kind": "development-package",
+      "mount": "resources/forms",
+      "members": [
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-polkovnik.png",
+          "bytes": 2721762,
+          "sha256": "b98236c9eb39846142e6f719f44eced724d2f0b92ae443d05e0e54fbd8046bd3"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-praporshchik.png",
+          "bytes": 2718147,
+          "sha256": "4ecc366c254da08fb47f696034b38825c93bc91053dc7c754711e3d94abcb01d"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-ryadovoy.png",
+          "bytes": 2680731,
+          "sha256": "3a7b8f1405e4ea72dd6412c0cbe305f0520e518f1723fe8f2e306f13af1520a6"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-serzhant.png",
+          "bytes": 2692185,
+          "sha256": "50f74554d76f3223daee8a0812e6f423529fe41ab22cef13f4fc2f6be90b87b4"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshina.png",
+          "bytes": 2698545,
+          "sha256": "14f07578fec8a190f216628792fed228c1586ed11d6302a89e72856c7dd8b843"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshiy-leytenant.png",
+          "bytes": 2705834,
+          "sha256": "ed22e37675cdb2875fa4b3699a192cb7de8da2a93805853d4b46b653a76dc626"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshiy-praporshchik.png",
+          "bytes": 2720775,
+          "sha256": "877579b0a5fbaf09f0d1e4e65dec7bb14b0d324cac569b4b240dd489dc139175"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/female-uniform-starshiy-serzhant.png",
+          "bytes": 2686706,
+          "sha256": "3951420fe5914ff9d353706e6ef65c54a0d9768f614d5505a301bc18962e8f14"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-efreytor.png",
+          "bytes": 1893849,
+          "sha256": "bf3672d1166376dd4bc281b6eeceb497d282e4c943ab6adac59514d0617d098b"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-kapitan.png",
+          "bytes": 1912038,
+          "sha256": "650ae62429441bd2051f0113571ad0351e53c15ea59a16e2e7effcefd19bb65b"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-leytenant.png",
+          "bytes": 1909435,
+          "sha256": "f2ade5b6468cc94ce7da1294998526cf455505689a95f10e5a27c62dca65beba"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-mayor.png",
+          "bytes": 1922335,
+          "sha256": "2a53a8c778ace7cf329797a9568451d45cb4205f10cb75c890c80712131bd888"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1904664,
+          "sha256": "2cab9e1d06ffdbe8d3be6dc811296bf20c47eb4ef5d7a06e3e71fbc369b7de32"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1898870,
+          "sha256": "7cc0defb0bb30864aa2db75ae56f2a38460c9130301a4fba7253304282ad580e"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-podpolkovnik.png",
+          "bytes": 1924143,
+          "sha256": "e0015ea5d1f38a1fe9fa8fd9ca025fbef05e8fea11ca7786d638e898d47f978d"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-polkovnik.png",
+          "bytes": 1929323,
+          "sha256": "fcc1fc0d6dd142024b9892ab53a134ce397f1018da919e44f17bd723bb00dea2"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-praporshchik.png",
+          "bytes": 1920773,
+          "sha256": "152ad47f2092fbb6d58451add6387f27cbe9a799b16c24f52cb08a18fd3e6852"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-ryadovoy.png",
+          "bytes": 1889167,
+          "sha256": "7c4a1a5963ddce9633b46e2ef598145fd759b013e6f43254e3ab767023517ad2"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-serzhant.png",
+          "bytes": 1901587,
+          "sha256": "ae6f3fa27cab177d2dc0e881f8a2e75706e3ae280863f0bcf6cea1dae8862fdc"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshina.png",
+          "bytes": 1909403,
+          "sha256": "5aeeb07686b38006e15515ad4f3938ceb6ce2056726bc4253ec081ecf139a658"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshiy-leytenant.png",
+          "bytes": 1911102,
+          "sha256": "3323b06f8886dfeca8747026f7cd6598f6ab45c63338400972fe5c456d99a06b"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1923211,
+          "sha256": "49f6a48ce638eb66073acb3a5a2d5a54e80a05191482d2e0e515ca73e3338171"
+        },
+        {
+          "path": "catalog-originals/armed-forces/missile-artillery/male-uniform-starshiy-serzhant.png",
+          "bytes": 1895991,
+          "sha256": "1545ffdac31bfb5a289bcc032428fde6a1e560f2e4d27c474c2ebd9ed878c5ba"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-glavnyy-korabelnyy-starshina.png",
+          "bytes": 1778291,
+          "sha256": "11c721b6964a287efc1c3ec62ca350142e6c6d63030c88fb6dabe2d0862e2c41"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-glavnyy-starshina.png",
+          "bytes": 1775498,
+          "sha256": "3222e1c310e850b1abb98cd280e8611011cc709c848bfeab0b5f91efbe908fa7"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-kapitan.png",
+          "bytes": 1549312,
+          "sha256": "84d881088fb668c3bd78073a435249abb1151d02d04ab852d7b418bbca1298cf"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-leytenant.png",
+          "bytes": 1546609,
+          "sha256": "270391dff387ce694748549a50743af629c463b91c2009dafacf5707205569a8"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-michman.png",
+          "bytes": 1776993,
+          "sha256": "b5c3512ada462e0751c8d0265587e9570f0a1fdcd7e977e887fbe73c3677861f"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1540386,
+          "sha256": "ee185c5879bad51fb49062959f41fff57529b7c29274d82e18bae01e65162e1d"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-ryadovoy.png",
+          "bytes": 1771021,
+          "sha256": "b6513fb2b0887969a80d7ee80b932c8e0290c4c089ca87ce2bb10ed702fe424d"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-starshina-1-stati.png",
+          "bytes": 1783081,
+          "sha256": "2a67b2275111d1b6e2cfcaa19e79346d94e73f87b913d2dafcf035a8fc546c68"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-starshina-2-stati.png",
+          "bytes": 1778786,
+          "sha256": "d6f8a044e645ad08ab30e55a52a2a29389af47cdafa78bcf98d355d31562beb8"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-starshiy-leytenant.png",
+          "bytes": 1547884,
+          "sha256": "3e9ed007b262c5c7bdea1f79a3e88820621022f6351e081cee924e76c263d948"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-starshiy-matros.png",
+          "bytes": 1775731,
+          "sha256": "cdc9a63b4b7beba19bf5d796d45aa2f6479456d9dc66982e7097b2608af4cb7a"
+        },
+        {
+          "path": "catalog-originals/armed-forces/navy/male-uniform-starshiy-michman.png",
+          "bytes": 1780012,
+          "sha256": "7f0a4e54ff4135a2158abe4f1399954be08d4e0e05b8a55da8325156870cfe61"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-bluzka-goluboy-v-kletku.png",
+          "bytes": 1739124,
+          "sha256": "d8adf89ff4fc907caed0f132e9682175f5a9bc89fcd74d459c325d3196be5531"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-bluzka-tyomno-siniy-s-sheynym-platkom.png",
+          "bytes": 1929446,
+          "sha256": "a910776e0097f334c61eccf042b3c9e40409d5bc147b804ca21c2d94733c87da"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy-variant-02.png",
+          "bytes": 1338044,
+          "sha256": "13153492e2befe239e28ed2038f1c54591c97e23998ba0ad6a842fc8a387330c"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy-variant-03.png",
+          "bytes": 1162306,
+          "sha256": "6493109e7bf7219829f07c8d066c08dee9beb093920997f89524a10da30cb0a2"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy-variant-04.png",
+          "bytes": 1316549,
+          "sha256": "7869804417f9ba5879bd3259c2553237a5ef91247c87d5a136b7a44654e477fd"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-beloy-bluzkoy.png",
+          "bytes": 1154572,
+          "sha256": "65bb144fbd47d3dfdb950498fcf9f79f85224a7599d22b4319940b1189db0c82"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-pidzhak-chyornyy-s-vodolazkoy.png",
+          "bytes": 2029562,
+          "sha256": "5b4c5444cf883059279cc8152901f6f4c144e6497847e1c3fd3daadc135aa930"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-pidzhak-seryy-s-vodolazkoy.png",
+          "bytes": 2840702,
+          "sha256": "41e2654fafb8438a848237916c07fa3b798b3566ccd11e5c794ab429eb7e803d"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-rubashka-goluboy-s-golubym-galstukom-variant-02.png",
+          "bytes": 1962276,
+          "sha256": "78c8f8317695d48c75e505b31b0282f4b6328be9ac4ced1abc68739ed5c9b8e5"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-rubashka-goluboy-s-golubym-galstukom.png",
+          "bytes": 1401151,
+          "sha256": "d85f0a62249e2893ad83cf82daee969585085513e28763a91ee25a5390e95f2f"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-zhilet-chyornyy-s-beloy-bluzkoy-variant-02.png",
+          "bytes": 980819,
+          "sha256": "23074291738fe9710ee3b88f93b5401ee79eec5ba7546e75e4b4feefb853f88f"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-zhilet-chyornyy-s-beloy-bluzkoy.png",
+          "bytes": 1329330,
+          "sha256": "282ef34084543277c43062cb698ba1a39567da62f130a7e6d81b6c72d8de7bfa"
+        },
+        {
+          "path": "catalog-originals/civilian/female-classic-zhilet-siniy-s-beloy-bluzkoy-i-ukrasheniem.png",
+          "bytes": 1452233,
+          "sha256": "74498133c988ccfb5455be5d5a48ca682bbd6403500bc5c5f28e32d9c2f9ddf4"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-chyornoy-rubashkoy.png",
+          "bytes": 2103539,
+          "sha256": "0a37ec972f434a75c319aef3d48aefa4c34cdf4ff48cc7a3961d04ed79fcbb11"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-chyornym-galstukom-variant-02.png",
+          "bytes": 1264043,
+          "sha256": "4816cde2359b25d6b876959ccecce0fa900212a58aa18b3ef2c0dfd503ff737e"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-chyornym-galstukom.png",
+          "bytes": 1396109,
+          "sha256": "ba0d8bd842273cda4313bef8e0df9e013162425a63a6b4a1d7dafeac8ea6c5cf"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-chyornyy-s-polosatym-galstukom.png",
+          "bytes": 1643304,
+          "sha256": "2a11724ab5daeb393c38613aa1a5d88d9fa33d0a549038e637f0738828891002"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-chyornyy-so-svetlym-galstukom.png",
+          "bytes": 1812413,
+          "sha256": "b0cb3dc1c6cdc7b994aeedcb1cb2a2e2323c0f8c4689cde9e03952ee8c60762c"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-chyornyy-v-polosku-s-polosatym-galstukom.png",
+          "bytes": 1823895,
+          "sha256": "df814088487451e4dfa682727e7771482c98f879ec0c96eec4e09247798e388d"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-tyomno-siniy-s-chyornym-galstukom.png",
+          "bytes": 1619756,
+          "sha256": "53f4e74d0f091556a5c068012310a394f8e56dd0877153b4c7ec8ce40b321f58"
+        }
+      ]
+    },
+    {
+      "file": "smart-clothing-2026.12.05-03-cc698f6e329c.zip",
+      "bytes": 103826703,
+      "sha256": "14f1b3adc7feaa3b17f7bc29cd816462c5d3924f87639381b2c7a3ab01286460",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-clothing-2026.12.05-03-cc698f6e329c.zip",
+      "kind": "development-package",
+      "mount": "resources/forms",
+      "members": [
+        {
+          "path": "catalog-originals/civilian/male-classic-kostyum-tyomno-siniy-so-svetlym-polosatym-galstukom.png",
+          "bytes": 2166524,
+          "sha256": "18659925c38e68aa9a2cc24a2f9d123804c80916fa18803180a69493498b45c4"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-pidzhak-seryy-so-svetlym-galstukom.png",
+          "bytes": 2085631,
+          "sha256": "040bf1cdbbecfeb5eb1a13d0be0df0eb876fbf6af1f07a9f6dc4b5c93d9448e9"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-rubashka-belyy-s-chyornym-galstukom.png",
+          "bytes": 1146968,
+          "sha256": "e254834c8afaa7f1e3b9ee1dc5b689f108067213a3022fb69327a250a13ffb72"
+        },
+        {
+          "path": "catalog-originals/civilian/male-classic-zhilet-seryy-s-rubashkoy-i-galstukom.png",
+          "bytes": 2196031,
+          "sha256": "da1334402271122cc582ff5a5f291f98875b35500a7582cdc1072c097172709f"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-referent-1-klassa.png",
+          "bytes": 1617807,
+          "sha256": "fdb0657321be946062edb4029dfe38b00291d22fb8964c30574f36a69c0db609"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-referent-2-klassa.png",
+          "bytes": 1609819,
+          "sha256": "04526b4bfa283e5ecec9e2a4934b2552b7ddedae4cb8f8a05e108eada012bf56"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-referent-3-klassa.png",
+          "bytes": 1607476,
+          "sha256": "cb1377fa5d002a6d6e11ee9f846a44e26995e1bc19b756a6695db7f48a6e5d0f"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-sekretar-1-klassa.png",
+          "bytes": 1604009,
+          "sha256": "f4a2da7fa9a3ce3d7ca8be797862f64b0294f3a44281dc225d52bba520d3ee6b"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-sekretar-2-klassa.png",
+          "bytes": 1608685,
+          "sha256": "56d07371f2e6bc47e854c7a160ef67a00bececa1f5aa7fddaeb0ebaa0d3f75dd"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-sekretar-3-klassa.png",
+          "bytes": 1613269,
+          "sha256": "25bf6a4ae44a2a9fdc3f8f1b7c8983f282ef671f02d91bdbc18d03c78bff3e11"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-sovetnik-1-klassa.png",
+          "bytes": 1624953,
+          "sha256": "776654246abf0627daf740bfaa167cf40122bc81ae688a866d4d87d9f256fb95"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-sovetnik-2-klassa.png",
+          "bytes": 1612615,
+          "sha256": "afe150c0d7c1a1842f720302311e7295489b878734e93ecb8fb82454d10e17e2"
+        },
+        {
+          "path": "catalog-originals/fns/male-uniform-sovetnik-3-klassa.png",
+          "bytes": 1610681,
+          "sha256": "a5cc7926d480e4f8c6cceff7e29d365a33bcedf7d0ac0b252a02d348236294c3"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-kapitan.png",
+          "bytes": 1271297,
+          "sha256": "dd953c22633a723af640e00fe7c03dc165349c079b105672eed1bb8278527966"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-leytenant.png",
+          "bytes": 1252243,
+          "sha256": "6503ee7122fe1bab59d18c1b5063d9e430b248924920d141c0580165363be6bc"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-mayor.png",
+          "bytes": 1249299,
+          "sha256": "7022dcb3a28c519857702bad0893ef63cbe7cd452a2fe9f9c9fea917de483a2d"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-mladshiy-leytenant.png",
+          "bytes": 1231478,
+          "sha256": "1d650e14fe6653acc91d23a51ad83524e6fdcb555a78398bc1b193ff189dfbe7"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-podpolkovnik.png",
+          "bytes": 1268693,
+          "sha256": "4c1c0a3764c6ab252dd01bb7b033da419838fa09827460228009aac9b3cb0b52"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-polkovnik.png",
+          "bytes": 1268843,
+          "sha256": "27b426b9388e4bae82330e2e27b265a6b954587953b4854b8f555fd3dddf1284"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-praporshchik.png",
+          "bytes": 1254317,
+          "sha256": "abc86040a03e57fbfbd75ae7327ba2a08447810955732e697643bfa86f5c32d5"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-starshiy-leytenant.png",
+          "bytes": 1241914,
+          "sha256": "bf3a69b81587a24b1a53a9aa91f559ba571a6090825a627ab16fe202517c4f61"
+        },
+        {
+          "path": "catalog-originals/fsb/female-uniform-starshiy-praporshchik.png",
+          "bytes": 1237586,
+          "sha256": "15c2afd81536d8144505616a2ceb7cbd7c2a18fea8ba1071bbdaf965f6ec0043"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-kapitan.png",
+          "bytes": 1273469,
+          "sha256": "bc0a97ef4b66b19df4f8794c5ba22bd9e7a42040570e093f1eec5803f2e28dda"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-leytenant.png",
+          "bytes": 1252920,
+          "sha256": "bcdb27d7785ef594da1470614532cb367dc427eb4063fb7a393974dea89dd3e6"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-mayor.png",
+          "bytes": 1284283,
+          "sha256": "040952f221e337907f46c9afa6e20c7e22341bbe1c8655b2eb088f87522f1e48"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1249388,
+          "sha256": "8e7806ec1d16fd8f2b277a4f5c386ed7ce986e9539db7cf4da4d8eaecc3d927d"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-podpolkovnik.png",
+          "bytes": 1285050,
+          "sha256": "dda95cd7a2c6a29c8f9eb90319b368116aff32de14caaf4180695740bc4a9028"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-polkovnik.png",
+          "bytes": 1285227,
+          "sha256": "aa1be041e3d5e86c8ca52cb2722c75a0b88a3d755973e3374e828ed1641a4243"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-praporshchik.png",
+          "bytes": 1261161,
+          "sha256": "5d35a58f47cb2dcfc6822f3a074813f14591f2e79be5e6ac125156221338c52f"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-starshiy-leytenant.png",
+          "bytes": 1275383,
+          "sha256": "77c27971cacfe98a0059015a2762188e96604d9b40ef2ac7b8580eb296ef50a3"
+        },
+        {
+          "path": "catalog-originals/fsb/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1243394,
+          "sha256": "7047b985b5b0dd73fc9070aa0dcb1600d55913a5851018264bb8832d8fe33708"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-kapitan.png",
+          "bytes": 2377527,
+          "sha256": "6b7ee180984e935b2e1d7e86379f6d2fddbe2bf8fc0a8a937c68ebcd77c0570e"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-leytenant.png",
+          "bytes": 2379985,
+          "sha256": "a5f942417e9d1eeda8f978b975488f5681cd07ae88ebb8b7449032a6f58972bb"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-mayor.png",
+          "bytes": 2457532,
+          "sha256": "937717fdf794ec52538d845aedc2f40c6caf4b25c66e2b1f78f9b808defe4eeb"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-mladshiy-leytenant.png",
+          "bytes": 2368702,
+          "sha256": "d3167561de960674d124acc66d7c555b31ed37dd9b4db52c8014658fa6452a1e"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-mladshiy-serzhant.png",
+          "bytes": 2245968,
+          "sha256": "70492b0bc15710f1ba2fc81ffe0d286e6a4e1cd7db241acf86b8f0f780721900"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-podpolkovnik.png",
+          "bytes": 2461834,
+          "sha256": "980dd265f058dc1b89d1f78b884c437bb8b6fcd5dd3e42b653e950f53e584eb2"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-polkovnik.png",
+          "bytes": 2465924,
+          "sha256": "76049ab5074afe5fb97ca9aa487d84c7908f447cd51b72b7ff565a2eef6f5dc2"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-praporshchik.png",
+          "bytes": 2535300,
+          "sha256": "1066cb4a793d3f11d6b0734602f7c5ab3c77e5ab283cd1c93ac4b1405802b4d4"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-ryadovoy.png",
+          "bytes": 2534537,
+          "sha256": "d770ce24cd58e39c89a25e0aa5b8e35a5119faf529804a27996681d244acc922"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-serzhant.png",
+          "bytes": 2247565,
+          "sha256": "ee96fa2563bb228d96682ad55b192a9782e49de677155a142975227f409f7685"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-starshina.png",
+          "bytes": 2178455,
+          "sha256": "c2c0d1b794cba809bb5f0a178c97718a6c958037dea85295ad7469655bb375c7"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-starshiy-leytenant.png",
+          "bytes": 2374948,
+          "sha256": "ce0af5c7b8577cdd05c7dd985d84e212aa3547a569123175af25a0cb557e4f1f"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-starshiy-praporshchik.png",
+          "bytes": 2538391,
+          "sha256": "89164787bdf078c3d928024bb5b9f4f34e0fe6624af01ec0a56f47745e1618c4"
+        },
+        {
+          "path": "catalog-originals/fsin/female-uniform-starshiy-serzhant.png",
+          "bytes": 2242678,
+          "sha256": "aa9930b11b6483445ef060aa056e9b5715f2c9fd1286a30af7d51cbfd4c596dd"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-kapitan.png",
+          "bytes": 2273890,
+          "sha256": "65eae8af80677f0faf5719c99436f300a998120f233e2cf5b754239d65c97f53"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-leytenant.png",
+          "bytes": 2269268,
+          "sha256": "cf84d908e8dedb080b5a54a296196d65fd0c455cfa13dab68f4354163be1816c"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-mayor.png",
+          "bytes": 1765588,
+          "sha256": "15fe0927aebea75990a823a95d6b27f547d77b7eb238c71566476f4f062a78ad"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-mladshiy-leytenant.png",
+          "bytes": 2344307,
+          "sha256": "e7486e0b9fc4ce700e234c1662a737fcc3e9c9401173cab1594f9f6af7dc7277"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-mladshiy-serzhant.png",
+          "bytes": 2031226,
+          "sha256": "48ce55b1a2063c4767f1c0ff8d552d0778ba67a5f2e0c38687200130446640fa"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-podpolkovnik.png",
+          "bytes": 2157664,
+          "sha256": "a0e209f73cb321609414d6e5cb59ed753ea4caa2b8585ff277395691a200a8aa"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-polkovnik.png",
+          "bytes": 1895340,
+          "sha256": "5685ae94b6c4b08883ca19fba07a30e1b1879e3903d187d2b8e5e0c57087c762"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-praporshchik.png",
+          "bytes": 2136458,
+          "sha256": "e6c62930a852cf334a9a8c19f2e1af49068ceb5b51d8b1542697b9df9dddbb01"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-ryadovoy.png",
+          "bytes": 2069065,
+          "sha256": "df2b550fe75ff2fe6f2bc4feb287f7bf00c4dee5e9c18d5f40fa0012fe49d931"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-serzhant.png",
+          "bytes": 2036871,
+          "sha256": "f7571141cd2ba7566904303d8118061509b2e289c0947f7eb73be482020155f0"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-starshina.png",
+          "bytes": 2363098,
+          "sha256": "3e496d79331a6addaa5e9c71684857aff81e9ff6aa294d39f2363bce3504cc72"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-starshiy-leytenant.png",
+          "bytes": 2351980,
+          "sha256": "b2a7076abf935500c70d4d12d4a10641fcc2a956787087baed7c5da566ba5ce6"
+        }
+      ]
+    },
+    {
+      "file": "smart-clothing-2026.12.05-04-f3877fe57d15.zip",
+      "bytes": 104242883,
+      "sha256": "77881d71fea92f8541b6808660c153b93661a11391b80393801831d217e23ef2",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-clothing-2026.12.05-04-f3877fe57d15.zip",
+      "kind": "development-package",
+      "mount": "resources/forms",
+      "members": [
+        {
+          "path": "catalog-originals/fsin/male-uniform-starshiy-praporshchik.png",
+          "bytes": 2125917,
+          "sha256": "a414d71f90d4d46ad3b70a4b53a14bdcb03d4e6e7035f97b330d11ca01ecf798"
+        },
+        {
+          "path": "catalog-originals/fsin/male-uniform-starshiy-serzhant.png",
+          "bytes": 2268356,
+          "sha256": "56925edc9a3dd21aff1ed2034041a06f78224fa232a201d1fdc7405c91985da4"
+        },
+        {
+          "path": "catalog-originals/fso/male-uniform-kapitan.png",
+          "bytes": 1590441,
+          "sha256": "b7b55da1d6c523994d5b6fe973b344f472480776860d5645cd352fbec4b412ea"
+        },
+        {
+          "path": "catalog-originals/fso/male-uniform-leytenant.png",
+          "bytes": 1582577,
+          "sha256": "1fdf6315031e598635b40eb8a75e65ed285215e69550051814926b609e8546bc"
+        },
+        {
+          "path": "catalog-originals/fso/male-uniform-mayor.png",
+          "bytes": 1644695,
+          "sha256": "b295fe96b67381df09a9badd7c1aaa2b45044bde5068592106c786666b485284"
+        },
+        {
+          "path": "catalog-originals/fso/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1609256,
+          "sha256": "8aa002e386937c46cbfa37b66375a922a19e7c9f5d033f62d7e59a302ee349b9"
+        },
+        {
+          "path": "catalog-originals/fso/male-uniform-podpolkovnik.png",
+          "bytes": 1647308,
+          "sha256": "613f3413d39121d39627cb240c274bb779e0ed922017764a9eab2d0d57acc541"
+        },
+        {
+          "path": "catalog-originals/fso/male-uniform-polkovnik.png",
+          "bytes": 1650713,
+          "sha256": "38d7fadc3c14087e81ced4e5a9d4ed7b6535d3210895556fb57fedc15059a569"
+        },
+        {
+          "path": "catalog-originals/fso/male-uniform-starshiy-leytenant.png",
+          "bytes": 1622940,
+          "sha256": "c66b109e556f8c6064ca5138a619823a29a7fbac2c88ffda0db3511f30155a5a"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-sekretar-1-klassa.png",
+          "bytes": 1695793,
+          "sha256": "f194bed54662e82991d8020f739f87bf9b82ea0b86d28d0b0f1a0be577e9312a"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-sekretar-2-klassa.png",
+          "bytes": 1693078,
+          "sha256": "8be12ca4fb8c3f831332139ac47926fc2a0418dc1a7f7e59a05311a73eee698b"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-sekretar-3-klassa.png",
+          "bytes": 1682506,
+          "sha256": "48cd2b6706cb95562c53ce4e5a478a464e115c7e7c5b03bbc7d76ab82842a379"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-sovetnik-yustitsii-1-kl.png",
+          "bytes": 1704394,
+          "sha256": "8247d830f3544308d4be161cf26aea3f26e25b1351703eb1ed723b31518456ae"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-sovetnik-yustitsii-2-kl.png",
+          "bytes": 1700929,
+          "sha256": "adce07c556784d4fdabe72a90e3025d95f2ee1de9b3cd3d35b0f53025f6c1858"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-sovetnik-yustitsii-3-kl.png",
+          "bytes": 1690756,
+          "sha256": "0211085091ed100135d1ef8bbfce068e94e62126aa6954b91b97bc45c9d7b85d"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-yurist-1-klassa.png",
+          "bytes": 1700697,
+          "sha256": "b8dfc2ede53e97f0b74fceb3e65bc261dab5276c7c8380574b782a0cd2d10746"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-yurist-2-klassa.png",
+          "bytes": 1697552,
+          "sha256": "8b91370fa54d0483d5a220b3320588c78ebcf85c9cdf01055f8d4936bc5ea627"
+        },
+        {
+          "path": "catalog-originals/fssp/female-uniform-yurist-3-klassa.png",
+          "bytes": 1687379,
+          "sha256": "faf7e59f9627c72a7ece86b57feb4ea0ee4650a748e5a209d241ffbf0ad04ab4"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-sekretar-1-klassa.png",
+          "bytes": 1427297,
+          "sha256": "32a39e36b8266e85c1d76674e2a9910961e1649a60b78cc7b0a4e8c4cb7fbf3b"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-sekretar-2-klassa.png",
+          "bytes": 1424055,
+          "sha256": "43d8a8cb45b3b6741cf7b4414ca06388b9a54bf0393a047047e665857e2e9744"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-sekretar-3-klassa.png",
+          "bytes": 1420914,
+          "sha256": "53c273e4ec8504c25bb72f04ac10e6385c24ce835e5736f1b66c9886a16933e4"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-sovetnik-yustitsii-1-kl.png",
+          "bytes": 1431670,
+          "sha256": "c2d0577d87bb7f0177d73bf3bd399271d5e35edf689a18b293b6afa68a20f094"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-sovetnik-yustitsii-2-kl.png",
+          "bytes": 1429764,
+          "sha256": "97204d947fbf3910c0d1499c744956d6c07fd8ad2fd5da16500ac9c028f73727"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-sovetnik-yustitsii-3-kl.png",
+          "bytes": 1426288,
+          "sha256": "4d981c68cad7469e9c78900a8d93a310494f895d18f19d3098afec8f2c279fde"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-yurist-1-klassa.png",
+          "bytes": 1430645,
+          "sha256": "255dac936e587190c3b6973f6f94cd904f543234ba1aad205dac3b0911d87a64"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-yurist-2-klassa.png",
+          "bytes": 1427350,
+          "sha256": "ffa0db76a8a1e58a7fd449a3569d71f9263701ca1accee810b0a2ccaead3d3da"
+        },
+        {
+          "path": "catalog-originals/fssp/male-uniform-yurist-3-klassa.png",
+          "bytes": 1424356,
+          "sha256": "9333378d6da5190b9f3e58bccb5f6277697296a734df175879386f8ec4afc1f9"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-kapitan.png",
+          "bytes": 1495318,
+          "sha256": "79fc9e4f6ba201c6b8d434870c47478d3f57a9f04e6b52aff49dd1255e7c3d88"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-leytenant.png",
+          "bytes": 1488593,
+          "sha256": "72bdb3dbe6bf107053f3880cddacef0deb028400fa93bc67cdf6986422ed1bc3"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-mayor.png",
+          "bytes": 2295473,
+          "sha256": "b76ee1ed28268158312444196fe8ec9ad676d68f9a6476e63cbafb584b6417d1"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1486455,
+          "sha256": "43e3f9ee79a366bcd01fb0ce9736f5215fd894a5a9b156405509df463a10655f"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-podpolkovnik.png",
+          "bytes": 2297105,
+          "sha256": "334c9535e6bef76830d8e5410e125c3c58c730dcff162de6fb22a287c18010d5"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-polkovnik.png",
+          "bytes": 2302001,
+          "sha256": "a9b187e7bafa9ff30d52b911376d32738cb850a9b8ed76196996b2706d385c76"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-praporshchik.png",
+          "bytes": 1490842,
+          "sha256": "26113d50418881813c989008ee3c9e933c255b81da6ec34c138376043fb61b3c"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-starshiy-leytenant.png",
+          "bytes": 1491772,
+          "sha256": "b81bf564e1fe2eca2c9bb55139eeae734d78d90751588bab9cc8002753d26a6f"
+        },
+        {
+          "path": "catalog-originals/fts/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1495479,
+          "sha256": "d3619c42c4de02f2a2027a80f9816b1816bad001f45fdd35fb5b9c045c7f2963"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/female-uniform-kapitan.png",
+          "bytes": 1768585,
+          "sha256": "2b991bac390bfb07fd4ab64f726c8b626f0583e389ccf497b2784b65f11b9295"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/female-uniform-leytenant.png",
+          "bytes": 1766018,
+          "sha256": "b52d62fc3b92b12b02cec2e7dca1d6c4856df2e9f04b0f102f481d79cad33fed"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/female-uniform-mayor.png",
+          "bytes": 1800301,
+          "sha256": "e7320d5dfb180be342fb78de05fb71a719df57d743177e5c5fb36468371c7a5d"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/female-uniform-mladshiy-leytenant.png",
+          "bytes": 1760485,
+          "sha256": "12a3e4215dac720c5d05bdb8407d76a911c75b8087f325577f34f54f58b09812"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/female-uniform-podpolkovnik.png",
+          "bytes": 1808373,
+          "sha256": "98abb6e6838633fd405fc3f8bd8db146a43e2a53cea397ab4b9a197a105d157f"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/female-uniform-polkovnik.png",
+          "bytes": 1796722,
+          "sha256": "181dcc57e6409e2f08ca9643033ee25a563fc50751574e3d5925acb00200677a"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/female-uniform-starshiy-leytenant.png",
+          "bytes": 1764746,
+          "sha256": "20d60dcecd4def5a3d85a52a3ea8c4ea329904cf34c5ebaaa31bc34897174429"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/male-uniform-kapitan.png",
+          "bytes": 1224179,
+          "sha256": "c5af90bb69c1ca0fc8d40689d9bf231b3fa56942d13ee7815464e5f06a6224c7"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/male-uniform-leytenant.png",
+          "bytes": 1316333,
+          "sha256": "8506c19d3a25ecb06b7007c1bb1eae6070163d1cc0afce0b96e33f104fcd81d4"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/male-uniform-mayor.png",
+          "bytes": 1203723,
+          "sha256": "e692fae403ec6fd5bb5df4988f36c616702de7098d55104195222e02bd7d383f"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1760389,
+          "sha256": "dfa4887e8071df48d05e998b99eacab18ab410e8b3045bb7ea7b142f6dbabd16"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/male-uniform-podpolkovnik.png",
+          "bytes": 1224980,
+          "sha256": "89136822504e028144377b93a105637a27da7906e3b06234ea1b4a4cf91ed04a"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/male-uniform-polkovnik.png",
+          "bytes": 1266581,
+          "sha256": "2a6065c0380712b96b7979cfc16f656109662d32b22c15bad8d41e1dbb476a40"
+        },
+        {
+          "path": "catalog-originals/investigative-committee/male-uniform-starshiy-leytenant.png",
+          "bytes": 1239875,
+          "sha256": "495c45b43fb16df77d160777ca70848f4d0398a7f37a1327f68ed13705d32caf"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-ambiguous-insignia.png",
+          "bytes": 2592855,
+          "sha256": "b955747d1a97c83c1ba26a1dbf3c69553d331d1285a4b74a03a086e145479a36"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-kapitan.png",
+          "bytes": 2575457,
+          "sha256": "5da188e2d3ef35c7dfac0d69e16a57ca14d0ec0c91cd5b831607f5c18c0521b5"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-kursant.png",
+          "bytes": 2309841,
+          "sha256": "1a997930fc2d311260017b32b49fc18b1e50dc2c017ffe0c2dbccd06c174cf27"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-leytenant.png",
+          "bytes": 2569061,
+          "sha256": "c1364e6d53137938dacb79b2882a562d8bbce97400a3eef5c760795a4e8d9031"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-mayor.png",
+          "bytes": 2567781,
+          "sha256": "06e12461b497003568377a20cfbb178404e28b3497ac0b178fa67ce3a18ebf85"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-mladshiy-leytenant.png",
+          "bytes": 2565013,
+          "sha256": "79a4a0d69b0a6022cd3eef8f5a98957f32802125fcb64c63d28203ac62afcdcc"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-mladshiy-serzhant.png",
+          "bytes": 2599879,
+          "sha256": "506adc5a03b4944dafee46f1c945f5f3ff3274117601df83b48e3885f9f9034b"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-podpolkovnik.png",
+          "bytes": 2572979,
+          "sha256": "3af1dfb220435557234dbc60b45cde9aee7819cf5ab16766b4009c820655b9f2"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-polkovnik.png",
+          "bytes": 2578727,
+          "sha256": "1ef624a316d176a446c5c0ec8ac4a05d99a16eec0fdb6541a841b7eb6718b64c"
+        }
+      ]
+    },
+    {
+      "file": "smart-clothing-2026.12.05-05-bfc7cf7f0ba6.zip",
+      "bytes": 104026917,
+      "sha256": "252ee2659a9e9311062f8fc27ec0f08581a7350cc9735728ca5521185233fe01",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-clothing-2026.12.05-05-bfc7cf7f0ba6.zip",
+      "kind": "development-package",
+      "mount": "resources/forms",
+      "members": [
+        {
+          "path": "catalog-originals/mchs/female-uniform-praporshchik.png",
+          "bytes": 2273099,
+          "sha256": "1373ae68c02e8a1a0e4c4aa1fa58a0a557db3349501b8d2faefc0b0363d24db4"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-serzhant.png",
+          "bytes": 2606304,
+          "sha256": "797e784fa5926f850872932137bd808dd4998c5f34b1bc9e1e489b9f1095e6aa"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-starshina.png",
+          "bytes": 2276776,
+          "sha256": "11209915aa77ca6660dbcd4f4db8ecfc47e9aed496cd166c4a1120226abb844a"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-starshiy-leytenant.png",
+          "bytes": 1284689,
+          "sha256": "cde5593b07879b660da1a5c0fcb0574170462ebda3e12eb2184738a76f831d19"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-starshiy-praporshchik.png",
+          "bytes": 2308799,
+          "sha256": "97d9cd89915875926ddb55c4cbf75568233a5cc743aa62a39758dfad8a0e63a3"
+        },
+        {
+          "path": "catalog-originals/mchs/female-uniform-starshiy-serzhant.png",
+          "bytes": 2270718,
+          "sha256": "5d2223729f65497a1d4339a2de10e7f3a3dc5dc71f032e1af8f0a53ad61fe503"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-ambiguous-insignia.png",
+          "bytes": 1636237,
+          "sha256": "9cb3603f3a928d194c6b898f59adb5b11ca8f93e763b7dd790b72091e5f47c25"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-kapitan.png",
+          "bytes": 1668475,
+          "sha256": "0a9dc74194b3c65f4147878b4ab884d5501715c5f4e4b8512e337a3c4887cca7"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-kursant.png",
+          "bytes": 1678629,
+          "sha256": "db90a5e5d153c27b2bf24efdfdb750b886a41dd64a2d33ab9e4f34cd4932be19"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-leytenant.png",
+          "bytes": 1664286,
+          "sha256": "aa02f3cd1621e254d40b5692ecae1588a063a551cf7a10a85e8d160052a67e93"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-mayor.png",
+          "bytes": 1650444,
+          "sha256": "9957520766a5c438cb0daca4e812a86847644d39554d5d4bec783a30567a1eaa"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1662054,
+          "sha256": "3ade4618c8fc57231bacef9e5343448d2ec9bab53481d9358c0696528b503f29"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1646487,
+          "sha256": "ea397c197cfce2467677d39a6de7a80352ca4709dcf56193eef40ecc72c7b85b"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-podpolkovnik.png",
+          "bytes": 1676123,
+          "sha256": "2ee8c7b83c1654b99a30cd302b6f5177ad2e3761f87b0f00787d3e9a51c27606"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-polkovnik.png",
+          "bytes": 1701612,
+          "sha256": "f437bdd2d571477c688906dc8b2f5c6a5bfdb2691fbf35cb158b30adea022f59"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-praporshchik.png",
+          "bytes": 1644927,
+          "sha256": "65781fd75dfc8cf9bdb5f853413ff8167e9a56edaa9a358a41f2152e77c6e86b"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-serzhant.png",
+          "bytes": 1641233,
+          "sha256": "7c196ee7d4be2ae2680c96ee475cf798a9367c0bae8cf3b36cff0d2267ba43a1"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-starshina.png",
+          "bytes": 1641489,
+          "sha256": "745fd82f335e7127b80e1fabcb1218eb70259483ca5d43af77467717678017c6"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-starshiy-leytenant.png",
+          "bytes": 1668737,
+          "sha256": "a597bb67029124fed41089ed38fba33d24d202a298fceac7228b3a2f89e75443"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1648498,
+          "sha256": "675bf86c2962149c859986ff8137c6e872b5d932265137585700a650ceac6332"
+        },
+        {
+          "path": "catalog-originals/mchs/male-uniform-starshiy-serzhant.png",
+          "bytes": 1615362,
+          "sha256": "3ffd6229cc87125e260a0cc728868aba4aa6a9fd7c4c5e11662372ef76320cca"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-kapitan.png",
+          "bytes": 1406188,
+          "sha256": "b9423a7a7d746a941ba9ebebefad3a1b99ef9812efc0a1852be05e6fa50532ec"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-leytenant.png",
+          "bytes": 1402917,
+          "sha256": "4c0cd32a3cc077c78438e44c3d66de915597128e87e47a894da9142e647ec444"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-mayor.png",
+          "bytes": 1333441,
+          "sha256": "3717f09c7728dccdc470a74f25bc0e41566759197b2fd3327f3562c6b7d291f3"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1398409,
+          "sha256": "19aaddb92fb0ca45812ae58d121aae00c9a92a61f5a96b63afb3124ceaa26b8f"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1336460,
+          "sha256": "918f144d5be291b81a8e38866fb2d632ac0b2aafb6b1b1c6251e3e9b545c49fe"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-podpolkovnik.png",
+          "bytes": 1348535,
+          "sha256": "90fd8d7d785518a0ce56aaf490651d8765803c1c1f0473b5017cc2df0655e77d"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-polkovnik.png",
+          "bytes": 1370666,
+          "sha256": "8ffec7fc7f7055fe41b0a66d36c302ec9dfdfdefaa64c28649038d486c0f65c1"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-praporshchik.png",
+          "bytes": 1334979,
+          "sha256": "52f1d22f4a089aae8e98ec92b7bd4cd5e99761b9f8883ea361f349c7565e6eda"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-ryadovoy.png",
+          "bytes": 1322644,
+          "sha256": "bf46ad6822a4e8b3999116ef784f0784995d921373f52a84d17e1b40e29b6a2c"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-serzhant.png",
+          "bytes": 1343131,
+          "sha256": "b51cd0de9f49ce3f9562a196d78ce03404bb31df3cf646758b6d65c4bf02276e"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-starshina.png",
+          "bytes": 1400688,
+          "sha256": "17bcea0a35324217aba84c626fec3c7eb925d8cf72355470bc4a4ae7e721c000"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-starshiy-leytenant.png",
+          "bytes": 1404013,
+          "sha256": "d1dbb3d01fe3f12bea9ee0f151bde6d392e0a2eeeefebc838ff4179060c03b54"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1338490,
+          "sha256": "bc1f3f942362623e51ed2cf99d316c1c7867803e7117192c4df22a0f962a0278"
+        },
+        {
+          "path": "catalog-originals/minjust/male-uniform-starshiy-serzhant.png",
+          "bytes": 1331391,
+          "sha256": "d04e6eb73ee7301c3abd3830d3b063e5225aacff02eb00b4736362f35d2d3ceb"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-kapitan.png",
+          "bytes": 1442529,
+          "sha256": "91479149a222e18e055a190e0b434e9323dec78d137deb165aa0e86024c46711"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-leytenant.png",
+          "bytes": 1346290,
+          "sha256": "e9ed321421e5bec7b500e39c96a31ef9ad9d8ed61cdcedff65d466b48602e232"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-mayor.png",
+          "bytes": 1497532,
+          "sha256": "e4cc1e4b4da49f5bd8a14d0d7c35afedeab32504bba9b896527a6a0a00961eb8"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-mladshiy-leytenant.png",
+          "bytes": 1391100,
+          "sha256": "828d2a9cdf92a5a1b3e758b01a87d7f9c7c3edb4bf7fa8cdab370edcbe314c57"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-mladshiy-serzhant.png",
+          "bytes": 1414759,
+          "sha256": "28e5b7b9049fa4e4375f728e8cec407d5eff3f30174071809e3987fd237ebb46"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-podpolkovnik.png",
+          "bytes": 1454799,
+          "sha256": "baa5801a1929acc673f8ad92724470c74b67eaf05e1ebdb34d3c6efc9f7491e7"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-polkovnik.png",
+          "bytes": 1455459,
+          "sha256": "36e709321f80534243e0c979957e1b15b2bad26cacf65b65f9fccc1fd98f90c5"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-praporshchik.png",
+          "bytes": 1383669,
+          "sha256": "62a0204e1f109d31dae1e7f34ae571a4de0f15f6f5e399c530ee86d2efe40e44"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-ryadovoy.png",
+          "bytes": 1348161,
+          "sha256": "3b637e65c10895e5bc3d315a0c7ed645b3951c692521b30f393e14bf2068ea81"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-serzhant.png",
+          "bytes": 1443159,
+          "sha256": "6ecdc422e043df10486d2e7af41c164c1df3235ba2306d5dec5d1e17d023642d"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-starshina.png",
+          "bytes": 1409109,
+          "sha256": "9e724f639fbd70b556865cf7685c31c5a09dad41a8bfa70d4de66940a7be0989"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-starshiy-leytenant.png",
+          "bytes": 1351673,
+          "sha256": "a9c8d8124a5a273c8a9c7ca812ba85c8d0b7add7b87109ba20c452acac1cd1a4"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-starshiy-praporshchik.png",
+          "bytes": 1390405,
+          "sha256": "4b94258598ee58c8563073230bbf88408dfc799aeb16fe55efae902f904c635a"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/female-uniform-starshiy-serzhant.png",
+          "bytes": 1425039,
+          "sha256": "8de9d4d731ff3587c9a61a06a5ef0be311c46b00112b8f6fff41fd566f4f4e47"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-leytenant.png",
+          "bytes": 1414776,
+          "sha256": "6f7ec0ce845e2d4eb89d61f98d43cc9b8ca6bc3914f976c815435a2c80fd8ff5"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1410402,
+          "sha256": "416c3b8277aecc588472e633ac83700aa29ce5ac1b87d6880f28b48ef2305a60"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1537546,
+          "sha256": "1550f4df4d9e47e5d426350a4d40d2e00899e95f695608332f64392b1339aa34"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-ryadovoy.png",
+          "bytes": 1348062,
+          "sha256": "e14bc46da27d42fe9d827c4c64742e1b113ad2566e5ec271c2c68ddd8d8fe178"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-serzhant.png",
+          "bytes": 1531538,
+          "sha256": "797eb233e469692b7e98d4bbb7b25521087925abb0d51322ea9341d04e667b18"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-starshina.png",
+          "bytes": 1496365,
+          "sha256": "47696433d795b3190a81d67d9cdfcaaa38c0396356dbada6f65a299404c85937"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-starshiy-praporshchik-variant-02.png",
+          "bytes": 1468236,
+          "sha256": "747222039cba877de7e098919e1156d6b151021957c5d30f0ff3ada0e2a292e1"
+        },
+        {
+          "path": "catalog-originals/mvd/internal-service/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1417587,
+          "sha256": "32b1c186c607d1f12efbb3928db742cd619a80fad857e3fe81f26bef152ca330"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-kapitan.png",
+          "bytes": 1425997,
+          "sha256": "4193eecb2ab33b0572cf44a27ab4b6f06dcaf7901b04172c5377fb37acbbe6a1"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-leytenant.png",
+          "bytes": 1406534,
+          "sha256": "fa9b5996564c6aa22939551b72d91e8ccde1af1f229370585a563e45af7e58e9"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-mayor.png",
+          "bytes": 1485759,
+          "sha256": "597eb2e1a9c4f98c64f4e0b043b4487432827369fb767ab10806b476291dd9df"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-mladshiy-leytenant.png",
+          "bytes": 1461336,
+          "sha256": "08e733231d30b9efe05f55d1c889db592725bea8481db3c3430132cab883b3d2"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-mladshiy-serzhant.png",
+          "bytes": 1450270,
+          "sha256": "f59382064371177c9a2289e2c6d7683b4742a98fdd174184b2c8fe3001aaaf47"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-podpolkovnik.png",
+          "bytes": 1437614,
+          "sha256": "c4b0f88ddc1e1607fa6b276603fa53a30ccf53feb344b82d10ca65d18b7616ca"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-polkovnik.png",
+          "bytes": 1433782,
+          "sha256": "8b628dafb1d373e9534b28767dfa209cf83e102864a0c125c9f6c80706f9476f"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-praporshchik.png",
+          "bytes": 1409560,
+          "sha256": "4326cce063bccafa21e25a0343f700b9b57bbf1df156891e9ce165278b3e3e2b"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-ryadovoy.png",
+          "bytes": 1387618,
+          "sha256": "b8f7e87f83e72de78d5b97a6b8c1fa28dc7ccdbd53a4f0e919813a1ac6612005"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-serzhant.png",
+          "bytes": 1460665,
+          "sha256": "73e65906ce39ac751242c076ad7bd4acb0800615aae9b6d9f231699c43bf5858"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-starshina.png",
+          "bytes": 1442198,
+          "sha256": "60195909dc5244e04aca6ebee6cad8c8f3af9475d09bfbee40071d03558a627a"
+        }
+      ]
+    },
+    {
+      "file": "smart-clothing-2026.12.05-06-65d3b0187b3a.zip",
+      "bytes": 104644056,
+      "sha256": "d6c45c0ac0a30efbe2d2113d2d9d4938f015e14dc885045eeafd33bd8b1adde1",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-clothing-2026.12.05-06-65d3b0187b3a.zip",
+      "kind": "development-package",
+      "mount": "resources/forms",
+      "members": [
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-starshiy-leytenant.png",
+          "bytes": 1410027,
+          "sha256": "697e489651ea832151af43ccc900d3a92165d4efa127f9bf37ceee71da7382c5"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-starshiy-praporshchik.png",
+          "bytes": 1373443,
+          "sha256": "4f791a51cc57f9c41740641c57200244b70c325b93c8ee012f8b1dea2337350d"
+        },
+        {
+          "path": "catalog-originals/mvd/police/female-uniform-starshiy-serzhant.png",
+          "bytes": 1431260,
+          "sha256": "5e80eb41a3814c2adf4f965010955d2407ef600da230377d166588016855fe37"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-kapitan.png",
+          "bytes": 1518712,
+          "sha256": "20c7cd99a2caf79fffe00080bfda13b0f99f57ce973307e7f7fd989a1f0c90a1"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-leytenant.png",
+          "bytes": 1525564,
+          "sha256": "5378c7f68cb96d7f27cc0d5351c2cbbd3aec9237cad3592fc8ffe216bf46bed1"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-mayor.png",
+          "bytes": 1554244,
+          "sha256": "43a82407b3c90286a386a691d97980aea282e44a29a6e506fb1d0d868ccd61fd"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1529722,
+          "sha256": "abe37b01e2dcf9057eeab305a2931d6c76e0d8a92dbbe2a4e04d58320cb4a08b"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1484155,
+          "sha256": "0019d367b59aeb3cdb3a832986c7010e497772590f479703a831a1d26a020b0c"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-podpolkovnik.png",
+          "bytes": 1514428,
+          "sha256": "421258a10384445cb237a5cf77a4cfacc7762924a1b6818a2f8f3815586f87a3"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-polkovnik.png",
+          "bytes": 1531636,
+          "sha256": "ebcb2f5d1ae5c569ea66bca062fd545fd70f18b22333ae2a73a3e7d6da910c27"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-praporshchik.png",
+          "bytes": 1441747,
+          "sha256": "a62d4be735c5bafddd87b33679d6b9666a1d49ca17eb4c9e3bdc3be0930bb47e"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-ryadovoy.png",
+          "bytes": 1422091,
+          "sha256": "cdbc3d694002ca01e2d915f180594e55c7ef39fb7f2a7d713b79c042683afa46"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-serzhant.png",
+          "bytes": 1506224,
+          "sha256": "47f6a12fe0da905bb37d6a05a58aa53719b946609c3cf134e78aeaf980840533"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-starshina.png",
+          "bytes": 1510291,
+          "sha256": "fd1e54e95a45b5085bad7cdfd1cffd2d3f6c906ebaeadd29cfe7d997674b73bf"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-starshiy-leytenant.png",
+          "bytes": 1545867,
+          "sha256": "8b9428b856f54f03913777e89410a4b735462ce2e8d260000f0feb9ea88e4359"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1474918,
+          "sha256": "f0f8c2c604b4f59054ab7cde1e1dfc34efb01d90688d155c2456ff408fced62a"
+        },
+        {
+          "path": "catalog-originals/mvd/police/male-uniform-starshiy-serzhant.png",
+          "bytes": 1487153,
+          "sha256": "c54c5ef75cd5777692e1001bc4c103e40d9600c337258ab2018f13c385e56607"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-mladshiy-sovetnik-variant-02.png",
+          "bytes": 1831813,
+          "sha256": "c8911388c2c2ab90197e1bd793923831880411c480e392405acbb908e67c18a8"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-mladshiy-sovetnik.png",
+          "bytes": 1692316,
+          "sha256": "4d410161818da742408c159f086eb8325e8737ec84995b039f88e80f981cf87b"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-sovetnik-variant-02.png",
+          "bytes": 2139454,
+          "sha256": "95da397dcbb9f8ed825d5aa3944022a857478bfe8ff989e1733f4f86a9ad5548"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-sovetnik.png",
+          "bytes": 1793308,
+          "sha256": "144a91d00944d460a2fe352cb6940b09f6c5b5be8737557e802d7e6702e23b86"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-starshiy-sovetnik-variant-02.png",
+          "bytes": 1964040,
+          "sha256": "70b9370b10287a900456c61d2b34b7d6c34afa93596957f518a815e8a077e1f6"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-starshiy-sovetnik.png",
+          "bytes": 1645238,
+          "sha256": "32b50fe9fa76f9f26b11ea0027469d71312fe3210c36464d0979d468fa6f9cce"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-yurist-1-klassa-variant-02.png",
+          "bytes": 2261784,
+          "sha256": "3849a09c21f800cab29d0cca2473f78de58221f0566fab95dc93c68b3ce12598"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-yurist-1-klassa.png",
+          "bytes": 1925114,
+          "sha256": "fc39913efad226c11c3de08c6554ea7c33ebad7a0e016d11d19b494c131c91b3"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-yurist-2-klassa-variant-02.png",
+          "bytes": 1966863,
+          "sha256": "b36553a7eef043b1828b07af58a71baad269b51f0a46fff6da9bc052ca3ee9b3"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-yurist-2-klassa.png",
+          "bytes": 1626648,
+          "sha256": "fe936808caf97eaecb40e1c0a024cdafb85c5474d1a9a82b16363091e7d42e21"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-yurist-3-klassa-variant-02.png",
+          "bytes": 2026300,
+          "sha256": "dce8b05da21dd5bb75b2f998a3a2e6abeabe2541c605baa34d4d22ce71816eac"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/female-uniform-yurist-3-klassa.png",
+          "bytes": 2355331,
+          "sha256": "b9305ba405063264edd14e60b5ef1b771570026b03e640e9bc3e295608f7f3f8"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/male-uniform-mladshiy-sovetnik.png",
+          "bytes": 1735458,
+          "sha256": "3d6857654fbd0d131ee0832c5fd927c6b4361a607a80d9ac146c49f5d492b219"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/male-uniform-sovetnik.png",
+          "bytes": 1709462,
+          "sha256": "b20b99bb1aa6ddc8a6f1f6c085fa1db6e8854820709a69fa4113f2fc52328248"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/male-uniform-starshiy-sovetnik.png",
+          "bytes": 1976511,
+          "sha256": "0151c900c7c01a1be2872ed7a0251ff68aded45fe00b6772ee8cf02b65aa89ed"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/male-uniform-yurist-1-klassa.png",
+          "bytes": 1877647,
+          "sha256": "8560030031083ea8159eede199bbb9a26e8220a6c70237e26115f0d0e3e0a591"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/male-uniform-yurist-2-klassa.png",
+          "bytes": 1868128,
+          "sha256": "71be2ec628a687189a597f00f55df1ab23eded2e3073fd0f2c0c1ebe3cb78435"
+        },
+        {
+          "path": "catalog-originals/prosecutor-office/male-uniform-yurist-3-klassa.png",
+          "bytes": 1602446,
+          "sha256": "a79946b80fb49dde7e621225b453c10c4656471bd2fa1c7d4c1913c0346f1d03"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-kapitan.png",
+          "bytes": 1025890,
+          "sha256": "8409bfbcf11e332e6346ee266432277b5ed280302dcf020190f1cf82daae99f8"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-leytenant.png",
+          "bytes": 1020562,
+          "sha256": "cddf0dd8dfc6476d6ba05b7acb50741e5a23788d1e2dd53a476f07f4d9cb04bb"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-mayor.png",
+          "bytes": 1032664,
+          "sha256": "9fc07b946e58c5520805ada965955b0df4f6622183374bf6b8fc60762dff6de6"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-mladshiy-leytenant.png",
+          "bytes": 1028007,
+          "sha256": "4b979924c60c1aaa4c32e29f93ddaac4e64d4b05712f606c96f792d53c64987e"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-mladshiy-serzhant.png",
+          "bytes": 1017583,
+          "sha256": "81f7782cef3be492ad84a9c99e4afd042338c600310347fea25336c10440cbe2"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-podpolkovnik.png",
+          "bytes": 1034288,
+          "sha256": "75bbc7bad3803b0291e59ab0158ddfce720acfd41e4242129bd34ea12be6b3e8"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-polkovnik.png",
+          "bytes": 1033529,
+          "sha256": "14d1f4e85b84ff0b9ca66a32e3a6193382e30c5cb2523af6aef826418ea95bf0"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-praporshchik.png",
+          "bytes": 1474762,
+          "sha256": "a17837af1b4fcf764d0ab5ccbf077cd2ffb0e5951b7f912d8e3dcaba98f744d9"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-serzhant.png",
+          "bytes": 1044429,
+          "sha256": "60874b73d1370874e794197b69cfe012da46f4d60ca0061df71dc7b69856b547"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-starshina.png",
+          "bytes": 1496166,
+          "sha256": "b197e10f7ea441d53d0a975dc058ad42d52721d85b220a485a98abfb38e9178f"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-starshiy-leytenant.png",
+          "bytes": 1459512,
+          "sha256": "c205a147423855e142c0e56bad1af4dae1bfcad714f6ad8af61a5530cdeeb2cc"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-starshiy-praporshchik.png",
+          "bytes": 1022275,
+          "sha256": "63a7862b5f94f0fca50811f6926b5346b2b859fe109d3121661c04c26751daa9"
+        },
+        {
+          "path": "catalog-originals/rosgvardiya/male-uniform-starshiy-serzhant.png",
+          "bytes": 1032551,
+          "sha256": "db118e69c6aaf0330848430d305c79f4fbea19acfae494a151d3c5b366647d96"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-referent-1-klassa.png",
+          "bytes": 1701611,
+          "sha256": "75f832fec34ce1f23cbcecd4dd3f40dad67ba290fd468e6bb748605d11f97405"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-referent-2-klassa.png",
+          "bytes": 1695185,
+          "sha256": "1685fde650d97fd6cacb23a60ffc1cd8c2404776b2713fd1f823995febbe3670"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-referent-3-klassa.png",
+          "bytes": 1689504,
+          "sha256": "ebb78479f6383a2254c23720e956ee2ffbcf60adcbc8973b550d50611bb111f1"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-1-klassa-variant-02.png",
+          "bytes": 1702686,
+          "sha256": "dc6903bed271be90c75cb760e31d5c32417f8881a918d6dc0fb00f5ba09292b7"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-1-klassa.png",
+          "bytes": 1702765,
+          "sha256": "043258bd0f39eb6db7b215195cad5b634fec80abf3a9b02464b303f8e2c84c45"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-2-klassa-variant-02.png",
+          "bytes": 1692983,
+          "sha256": "650ed35b6385e344fffcfaf671fdc4a8cdde03e9d92259973f59ac1b179b6c8b"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-2-klassa.png",
+          "bytes": 1698674,
+          "sha256": "d43ba7c69326d78b1b14c3e1abc7431e9ea28b172e85f199765a42baa44cfe97"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-3-klassa-variant-02.png",
+          "bytes": 1686655,
+          "sha256": "d6f587a1d27a1c7a9f08684dd7c23b83b3ee2c33eba372ee3b3ea04c754433e9"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/female-uniform-sovetnik-3-klassa.png",
+          "bytes": 1693374,
+          "sha256": "29aefc057cfef60c328a0ba8f118b1cf4204949e0ce4235b6035e119df976654"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-gosudarstvennyy-sovetnik-1-klassa.png",
+          "bytes": 1720119,
+          "sha256": "09ab9548cab949a66c2524c5e0864cb17a36e1e7c71288bdb49aeae6f82d4332"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-gosudarstvennyy-sovetnik-2-klassa.png",
+          "bytes": 1715152,
+          "sha256": "690f570ec054ef929606aa7431bf6e0fdc48752a976ccac464bc9d1346ca2ecf"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-gosudarstvennyy-sovetnik-3-klassa.png",
+          "bytes": 1710053,
+          "sha256": "3d1b74cc036af9a492eb6a6bd55d68da543e3daf8ab11519098f0d2704340bbe"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-referent-2-klassa.png",
+          "bytes": 1722780,
+          "sha256": "b008d3ea80791f2c35d0599017c4a2c06c5ae458535950dd94979d1aad44cdff"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-referent-3-klassa-variant-02.png",
+          "bytes": 1718466,
+          "sha256": "ad2739191578465a414ce7f576633ad7cd2549a5adf034ca540cf0142dd78f7e"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-referent-3-klassa.png",
+          "bytes": 1727587,
+          "sha256": "772a150d5a15b8f9f1ae5bd95569c3bf948911eba9300db394123984ce9b565a"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-sekretar-1-klassa.png",
+          "bytes": 1726123,
+          "sha256": "c82420b8463e19e8a27ab6129c89d7a9c036a9032ccfa94983728bb099e71000"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-sekretar-2-klassa.png",
+          "bytes": 1721104,
+          "sha256": "1e837480e2818c56e229ccac6fcd8b312c6807bdca9ed22b71ce0352e84a6d7e"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-sekretar-3-klassa.png",
+          "bytes": 1716118,
+          "sha256": "e7a63daf9ff9aae3db500940a5d48f6ab6307b5a4fa7b6ba20b419357a80baed"
+        }
+      ]
+    },
+    {
+      "file": "smart-clothing-2026.12.05-07-74c8f25d7508.zip",
+      "bytes": 5258653,
+      "sha256": "2da90377eb87b7566f04827e9fa1c43f3437d81d9460367c0c5585919458a881",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-clothing-2026.12.05-07-74c8f25d7508.zip",
+      "kind": "development-package",
+      "mount": "resources/forms",
+      "members": [
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-sovetnik-1-klassa.png",
+          "bytes": 1728588,
+          "sha256": "f3961e72b4008e5743d3ac1c83e039705b162e1e099da7a3d735cee1d0d3ba23"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-sovetnik-2-klassa.png",
+          "bytes": 1724561,
+          "sha256": "b8843b46678fbdf0039fd5cdd34428f6926f5ac65a31939b2af57e40a92dea9e"
+        },
+        {
+          "path": "catalog-originals/rospotrebnadzor/male-uniform-sovetnik-3-klassa.png",
+          "bytes": 1781083,
+          "sha256": "b3f6f0a7875d7a922c83d3c9a54b84652274c54c8571b97358cf2846e0473df9"
+        },
+        {
+          "path": "desktop-catalog.json",
+          "bytes": 202310,
+          "sha256": "edc89a7aab423515f97fe2ada02643b688fb99518926c1192ded9816a8c73596"
+        }
+      ]
+    },
+    {
+      "file": "smart-local-ai-2026.12.05-01-6e24a76a1804.zip",
+      "bytes": 11546108,
+      "sha256": "202106be0a38a16b9fae81592b07f0d3f336845f57a1de08b1fa23710406a3b6",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-local-ai-2026.12.05-01-6e24a76a1804.zip",
+      "kind": "development-package",
+      "mount": "resources/ai",
+      "members": [
+        {
+          "path": "NOTICE.txt",
+          "bytes": 565,
+          "sha256": "7dacd5b7e2dabeab7cfaff4ba8d0dbe76c8ef5966981685b9e2d17933213829f"
+        },
+        {
+          "path": "licenses/MediaPipe-Pose-Apache-2.0.txt",
+          "bytes": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "path": "licenses/ONNX-Runtime-MIT.txt",
+          "bytes": 1073,
+          "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+        },
+        {
+          "path": "licenses/ONNX-ThirdPartyNotices.txt",
+          "bytes": 338088,
+          "sha256": "143764b952fdb1a7c69ce653bfba74a7744d6a8a573bfb73e235fba356c83de3"
+        },
+        {
+          "path": "licenses/OpenCV-Apache-2.0.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "licenses/U2-Net-Apache-2.0.txt",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "licenses/YuNet-MIT.txt",
+          "bytes": 1085,
+          "sha256": "c83b8120c50ccbd4c4f96edf53141bdd566ebb8f8e9227e415326aa1b1aba958"
+        },
+        {
+          "path": "licenses/rembg-MIT.txt",
+          "bytes": 1069,
+          "sha256": "90a3215072968fd304669c5389f04f1274a587abdd0507d99dead0f5511f8999"
+        },
+        {
+          "path": "manifest.json",
+          "bytes": 4866,
+          "sha256": "bb15d3e4c79d15ccc08aecd76b3845af590f5786bc642cc0fe757f6ef61b5dde"
+        },
+        {
+          "path": "ort-wasm-simd-threaded.mjs",
+          "bytes": 24381,
+          "sha256": "e13f7f94fc51b4ca72b12faeb1ee95f4ace6dfbc8939bc718aabdc0a27c4299b"
+        },
+        {
+          "path": "ort-wasm-simd-threaded.wasm",
+          "bytes": 14239897,
+          "sha256": "3398c10d07d229bd91b364548e130e0e51a8e5704b88c7c083ebbeb78842dee2"
+        },
+        {
+          "path": "pose.onnx",
+          "bytes": 5557238,
+          "sha256": "9d89c599319a18fb7d2e28451a883476164543182bafca5f09eb2cf767ed2f3f"
+        },
+        {
+          "path": "u2netp.onnx",
+          "bytes": 4574861,
+          "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8"
+        },
+        {
+          "path": "yunet.onnx",
+          "bytes": 232589,
+          "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+        }
+      ]
+    },
+    {
+      "file": "smart-digicamcontrol-2026.12.05-01-11f8b1989a02.zip",
+      "bytes": 90307522,
+      "sha256": "9e3bdff2914bb1d10c8222414bebf99f064b4c43640496e5eeb23b21735f48ee",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-digicamcontrol-2026.12.05-01-11f8b1989a02.zip",
+      "kind": "development-package",
+      "mount": "resources/dependencies",
+      "members": [
+        {
+          "path": "DigiCamControl-MIT.txt",
+          "bytes": 1119,
+          "sha256": "1d30d02dca59ac83728a5e08fbd14408ca50167346f79f7ff6f78447a89b84db"
+        },
+        {
+          "path": "README.txt",
+          "bytes": 757,
+          "sha256": "c06eb4479e984a6a7f68acbc19d8dba4cdf730dbc06c003e63708dfc6c544371"
+        },
+        {
+          "path": "digiCamControlsetup_2.1.7.0.exe",
+          "bytes": 90816530,
+          "sha256": "e1f47e28c5073fe190a77353af1496508cdce48f7390f516c666ad1ba365aecf"
+        }
+      ]
+    },
+    {
+      "file": "smart-support-2026.12.07.zip",
+      "bytes": 6660571,
+      "sha256": "becddc3c167d685a9d5f57815c884aad728e2f95b3b0d0bb4b1f66c603ae9ede",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-support-2026.12.07.zip",
+      "kind": "development-package",
+      "mount": ".",
+      "members": [
+        {
+          "path": "resources/camera-fixtures/manifest.json",
+          "bytes": 329,
+          "sha256": "59319033457237ed12e23d934cef1cfaca907947641a2d3cac131a141ac285b6"
+        },
+        {
+          "path": "resources/camera-fixtures/NOTICE.txt",
+          "bytes": 610,
+          "sha256": "a9d2f9e1d6cbe77ec4d0b68a147e03027e88b81a909e565e9bde0f38bfefa3bc"
+        },
+        {
+          "path": "resources/camera-fixtures/portrait.png",
+          "bytes": 2325261,
+          "sha256": "6f31f34d8bcd8ee81c5ce52628d9526ea399d2df0022ae31f212976f6f850b86"
+        },
+        {
+          "path": "resources/camera-sdk/digicamcontrol-2.1.7.json",
+          "bytes": 20411,
+          "sha256": "1dc6f52817a7dff29abd75a1c24d49f481c6d31f823071cbae3b23ea006df424"
+        },
+        {
+          "path": "resources/forms/catalog.json",
+          "bytes": 798642,
+          "sha256": "51376447f2241850cade97c4832617cbac9572822e850b6fda1adef50eee4eee"
+        },
+        {
+          "path": "resources/labels/manifest.json",
+          "bytes": 367,
+          "sha256": "354ba75bf4f43b6c2990cf1f7e33b36aa2aa08f18b13a96df8aaa29eb6a50c26"
+        },
+        {
+          "path": "resources/labels/park-kultury-60x40.smart-label.json",
+          "bytes": 11020,
+          "sha256": "312687fb870cfedab501d3a5902bc132f4af8dd5acd0f4fec4fe4d8e6e55faa5"
+        },
+        {
+          "path": "resources/labels/park-kultury-vcard.png",
+          "bytes": 6245,
+          "sha256": "eb9e8134ed6190f025715823ad805e05d040d1a853c61a06a679b5ada19364db"
+        },
+        {
+          "path": "resources/labels/park-kultury.smart-label.json",
+          "bytes": 10822,
+          "sha256": "51d99a53f6eac519f83b51f44c5e2679317984f19c177ee308f7d4cfbf3fcf10"
+        },
+        {
+          "path": "resources/labels/park-kultury.vcf",
+          "bytes": 409,
+          "sha256": "a80342896660d01039801be71614d55ef62d27d3513433f2923f4a765c4ae4b4"
+        },
+        {
+          "path": "resources/labels/QR_GENERATOR_LICENSE.txt",
+          "bytes": 2143,
+          "sha256": "40dfb903c94ee3f789500131311186548ecba5cefd3557623d7700e2522ab994"
+        },
+        {
+          "path": "resources/pdf-sources/liberation-fonts-1.07.4.tar.gz",
+          "bytes": 2958944,
+          "sha256": "05a8cc739f41d33fbc6d18f83f597cbebb91725bba028d7f1e36f7a211173abd"
+        },
+        {
+          "path": "resources/pdf-sources/README.txt",
+          "bytes": 1504,
+          "sha256": "46bbd29688e31ee142558738a1afda5bae4bba265a00d2ec66d88bcc0aab07b6"
+        },
+        {
+          "path": "resources/sm-logo.png",
+          "bytes": 59550,
+          "sha256": "00476e701424641b2f02ec3669d9a5cdabd8a9743a58987f2286836782886976"
+        },
+        {
+          "path": "resources/sm-logo.svg",
+          "bytes": 3779,
+          "sha256": "1d2315ab526c05d1faf10ba067c8c881f1382370ea12fd5b2ae00d40090eefff"
+        },
+        {
+          "path": "resources/smart-icon.png",
+          "bytes": 4206,
+          "sha256": "faa30e6171be2fb393b6f0c80f524b8873f378bfb220672666b87f7b0b48c712"
+        },
+        {
+          "path": "resources/smart-icon.svg",
+          "bytes": 234,
+          "sha256": "f78c0383c45226c09239ab67d398da42e0a3fdb5dffc57070cc3326a723f060b"
+        },
+        {
+          "path": "resources/SMArtAgentLogo.png",
+          "bytes": 1483996,
+          "sha256": "21489fc8ea09b8d0766cf007fa914d0877cf97ccacd78e9be741747ddaa39f8d"
+        }
+      ]
+    },
+    {
+      "file": "digiCamControlsetup_2.1.7.0.exe",
+      "bytes": 90816530,
+      "sha256": "e1f47e28c5073fe190a77353af1496508cdce48f7390f516c666ad1ba365aecf",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/digiCamControlsetup_2.1.7.0.exe",
+      "kind": "installer",
+      "license": "MIT; vendor SDK terms remain in unchanged upstream installer",
+      "source": "https://sourceforge.net/projects/digicamcontrol/files/digiCamControlsetup_2.1.7.0.exe/download",
+      "authenticode": "NotSigned (upstream)"
+    },
+    {
+      "file": "smart-labels-60x60-60x40.zip",
+      "bytes": 16596,
+      "sha256": "da8063c75ea93eed57f9d24b63823734ed4f25d57bdb3587707aa5471365283e",
+      "url": "https://github.com/suprunov/smart-resources/releases/download/resources-2026.12.07/smart-labels-60x60-60x40.zip",
+      "kind": "templates"
+    }
+  ]
+}

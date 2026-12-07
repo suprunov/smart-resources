@@ -1,0 +1,10 @@
+SMart test camera fixtures — PS-IMPLEMENT-01, 2026-12-05
+
+portrait.png is a byte-identical copy of the existing project asset
+src/renderer/src/assets/demo-portrait.png: an AI-generated fictional adult portrait.
+It is not a customer photograph and does not depict a verified camera capture.
+The test adapter produces three deterministic crops in memory and always labels
+the preview and resulting originals as an emulation. No hardware claim is made.
+
+Distribution basis: existing project demo fixture, reused with the same provenance
+recorded in build/THIRD_PARTY_NOTICES.txt and the P2A/P2B implementation.

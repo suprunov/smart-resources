@@ -1,0 +1,23 @@
+SMartAgent PDF.js standard font sources
+
+The LiberationSans 1.07.4 TrueType fonts shipped unchanged by pdfjs-dist 6.4.299
+are licensed under GPL v2 with the Liberation font exception. Their license,
+including the GPL text, is in ../pdf-assets/standard_fonts/LICENSE_LIBERATION.
+The complete corresponding source release, including FontForge SFD files,
+build instructions and Makefile, is provided alongside this notice:
+liberation-fonts-1.07.4.tar.gz
+
+Upstream source snapshot (release commit):
+https://github.com/liberationfonts/liberation-1.7-fonts/tree/dbeb786b4ede1eaec2ec5cb8d3b75d21641e2a35
+Archive: https://codeload.github.com/liberationfonts/liberation-1.7-fonts/tar.gz/dbeb786b4ede1eaec2ec5cb8d3b75d21641e2a35
+The historical releases.pagure.org source URL returned HTTP 404 during preparation.
+Upstream project: https://github.com/liberationfonts/liberation-1.7-fonts
+PDF.js provenance: https://github.com/mozilla/pdf.js/blob/v6.4.299/external/standard_fonts/README.md
+
+You may access, modify and rebuild these fonts under their license. They are
+ordinary files outside app.asar in resources/pdf-assets/standard_fonts. The
+application does not install them into Windows or restrict their replacement.
+When replacing fonts, preserve glyph order or regenerate the relevant PDF.js
+width/factor tables as documented upstream. No local modifications were made
+to the bundled font files. This font license does not change the application
+license or apply to customer documents merely using the fonts.
