@@ -74,7 +74,7 @@ def main():
             try:future.result()
             except Exception as error:failures.append(str(error))
         if failures:raise RuntimeError('; '.join(failures))
-    final=api('PATCH',f"/releases/{release['id']}",{'draft':False,'prerelease':manifest.get('prerelease',False),'make_latest':'false'})
+    final=api('PATCH',f"/releases/{release['id']}",{'draft':False,'prerelease':manifest.get('prerelease',False),'make_latest':'false','name':manifest.get('title',tag),'body':manifest.get('notes',release.get('body',''))})
     result={'status':'PASS','url':final['html_url'],'releaseId':final['id'],'assets':len(manifest['assets']),'bytes':sum(x['bytes'] for x in manifest['assets']),'verified':'GitHub server SHA-256 equals every local manifest hash'}
     (ROOT/'.local').mkdir(exist_ok=True);(ROOT/'.local'/f'published-{tag}.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print(json.dumps(result),flush=True)

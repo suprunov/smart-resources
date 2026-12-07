@@ -5,15 +5,13 @@
   "title": "SMart 0.1.0 — Windows x64, 2026-12-07",
   "prerelease": true,
   "resourceRelease": "resources-2026.12.07",
-  "notes": "Development preview, unsigned Windows x64 installers. Full includes all optional component packages; Online downloads pinned packages from the resources-2026.12.07 release and verifies SHA-256. digiCamControl installation remains an explicit installer option. Clean Windows installation and camera acceptance are not completed; historical WIN-GATE restrictions remain. No driver binary is bundled. Labels 60x60 and 60x40 are available separately in this repository.",
+  "notes": "Development preview: unsigned Windows x64 Online installer, the default distribution. Downloads pinned component packages from resources-2026.12.07 and verifies SHA-256. Full remains an optional offline build via yarn dist:win:full and is not included in this release. digiCamControl installation remains an explicit installer option. Clean Windows installation and camera acceptance are not completed; historical WIN-GATE restrictions remain. No driver binary is bundled. Labels 60x60 and 60x40 are available separately in this repository.",
+  "buildOptions": {
+    "default": "online",
+    "onlineCommand": "yarn dist:win:online",
+    "fullCommand": "yarn dist:win:full"
+  },
   "assets": [
-    {
-      "file": "SMart-0.1.0-x64-Full.exe",
-      "bytes": 862391365,
-      "sha256": "8bfd648ea96a3034ae8d95647bce1192ef352119ad3cb596684f2b4acd80521a",
-      "url": "https://github.com/suprunov/smart-resources/releases/download/smart-0.1.0-20261207/SMart-0.1.0-x64-Full.exe",
-      "kind": "windows-x64-installer"
-    },
     {
       "file": "SMart-0.1.0-x64-Online.exe",
       "bytes": 131473655,
