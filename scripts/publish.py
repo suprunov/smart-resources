@@ -10,7 +10,7 @@ def sha(p):
         while b:=f.read(4*1024*1024):h.update(b)
     return h.hexdigest()
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--catalog',default='catalog/resources.json');ap.add_argument('--files',default='packages');ap.add_argument('--workers',type=int,default=3,choices=range(1,5));a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--catalog',default='catalog/resources.json');ap.add_argument('--files',default='packages');ap.add_argument('--workers',type=int,default=3,choices=range(1,5));ap.add_argument('--retry-incomplete',type=int,action='append',default=[],help='Explicit asset ID of a confirmed interrupted draft upload');a=ap.parse_args()
     manifest=json.loads((ROOT/a.catalog).read_text(encoding='utf-8'))
     if manifest['repository']!=REPO:raise ValueError('Wrong repository')
     for row in manifest['assets']:
@@ -39,9 +39,11 @@ def main():
             if existing['state']=='uploaded':
                 if existing['size']!=row['bytes'] or existing.get('digest')!='sha256:'+row['sha256']:raise ValueError('Existing Release asset differs; immutable assets not overwritten')
                 print('Already verified '+row['file'],flush=True);return
-            if not release['draft'] or existing['state'] not in ['starter','open'] or existing['size']!=0:
-                raise ValueError('Unexpected partial asset; manual review required')
-            # Only a zero-byte unfinished upload in our draft release is retried.
+            if (not release['draft'] or existing['state'] not in ['starter','open']
+                or existing.get('digest') is not None or existing['size'] not in [0,row['bytes']]
+                or existing['id'] not in a.retry_incomplete):
+                raise ValueError('Interrupted draft asset requires explicit --retry-incomplete ID: '+str(existing['id'])+' '+row['file'])
+            # A completed asset is never removed. Explicit IDs prevent racing another active upload.
             api('DELETE',f"/releases/assets/{existing['id']}")
             print('Retrying interrupted draft upload: '+row['file'],flush=True)
         upload=urllib.parse.urlsplit(release['upload_url'].split('{')[0])
@@ -63,7 +65,12 @@ def main():
             print('Uploaded and server SHA-256 verified: '+row['file'],flush=True)
         finally:conn.close()
     with concurrent.futures.ThreadPoolExecutor(max_workers=a.workers) as pool:
-        list(pool.map(upload_one,manifest['assets']))
+        futures=[pool.submit(upload_one,row) for row in manifest['assets']]
+        failures=[]
+        for future in concurrent.futures.as_completed(futures):
+            try:future.result()
+            except Exception as error:failures.append(str(error))
+        if failures:raise RuntimeError('; '.join(failures))
     final=api('PATCH',f"/releases/{release['id']}",{'draft':False,'prerelease':manifest.get('prerelease',False),'make_latest':'false'})
     result={'status':'PASS','url':final['html_url'],'releaseId':final['id'],'assets':len(manifest['assets']),'bytes':sum(x['bytes'] for x in manifest['assets']),'verified':'GitHub server SHA-256 equals every local manifest hash'}
     (ROOT/'.local').mkdir(exist_ok=True);(ROOT/'.local'/f'published-{tag}.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
