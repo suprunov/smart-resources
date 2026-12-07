@@ -1,7 +1,7 @@
 """Publish explicit catalog assets to this repository's Releases using Git Credential Manager.
 No tokens are written to files, arguments or logs. Existing differing assets are never replaced.
 """
-import argparse,hashlib,http.client,json,os,pathlib,subprocess,time,urllib.request,urllib.parse
+import argparse,hashlib,http.client,json,os,pathlib,subprocess,time,urllib.request,urllib.parse,concurrent.futures
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 REPO='suprunov/smart-resources'
 def sha(p):
@@ -10,7 +10,7 @@ def sha(p):
         while b:=f.read(4*1024*1024):h.update(b)
     return h.hexdigest()
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--catalog',default='catalog/resources.json');ap.add_argument('--files',default='packages');a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--catalog',default='catalog/resources.json');ap.add_argument('--files',default='packages');ap.add_argument('--workers',type=int,default=3,choices=range(1,5));a=ap.parse_args()
     manifest=json.loads((ROOT/a.catalog).read_text(encoding='utf-8'))
     if manifest['repository']!=REPO:raise ValueError('Wrong repository')
     for row in manifest['assets']:
@@ -23,7 +23,8 @@ def main():
     def api(method,path,value=None):
         data=None if value is None else json.dumps(value).encode()
         req=urllib.request.Request('https://api.github.com/repos/'+REPO+path,data=data,headers={**headers,'Content-Type':'application/json'},method=method)
-        with urllib.request.urlopen(req,timeout=60) as response:return json.load(response)
+        with urllib.request.urlopen(req,timeout=60) as response:
+            return None if response.status==204 else json.load(response)
     repo=api('GET','')
     if repo['private'] or not repo['permissions']['push']:raise ValueError('Expected public repository with push access')
     releases=api('GET','/releases?per_page=100');tag=manifest['releaseTag']
@@ -32,11 +33,17 @@ def main():
     if release is None:
         release=api('POST','/releases',{'tag_name':tag,'target_commitish':head,'name':manifest.get('title',tag),'body':manifest.get('notes','Pinned SMart resource packages. SHA-256 and licenses are in the master branch. No installers run automatically.'),'draft':True,'prerelease':manifest.get('prerelease',False),'make_latest':'false'})
     uploaded={x['name']:x for x in api('GET',f"/releases/{release['id']}/assets?per_page=100")}
-    for row in manifest['assets']:
+    def upload_one(row):
         existing=uploaded.get(row['file'])
         if existing:
-            if existing['size']!=row['bytes'] or existing.get('digest')!='sha256:'+row['sha256']:raise ValueError('Existing Release asset differs; immutable assets not overwritten')
-            print('Already verified '+row['file'],flush=True);continue
+            if existing['state']=='uploaded':
+                if existing['size']!=row['bytes'] or existing.get('digest')!='sha256:'+row['sha256']:raise ValueError('Existing Release asset differs; immutable assets not overwritten')
+                print('Already verified '+row['file'],flush=True);return
+            if not release['draft'] or existing['state'] not in ['starter','open'] or existing['size']!=0:
+                raise ValueError('Unexpected partial asset; manual review required')
+            # Only a zero-byte unfinished upload in our draft release is retried.
+            api('DELETE',f"/releases/assets/{existing['id']}")
+            print('Retrying interrupted draft upload: '+row['file'],flush=True)
         upload=urllib.parse.urlsplit(release['upload_url'].split('{')[0])
         if upload.scheme!='https' or upload.hostname!='uploads.github.com':raise ValueError('Unexpected upload host')
         conn=http.client.HTTPSConnection(upload.hostname,timeout=300)
@@ -55,6 +62,8 @@ def main():
             if item['size']!=row['bytes'] or item.get('digest')!='sha256:'+row['sha256']:raise ValueError('Server asset digest mismatch')
             print('Uploaded and server SHA-256 verified: '+row['file'],flush=True)
         finally:conn.close()
+    with concurrent.futures.ThreadPoolExecutor(max_workers=a.workers) as pool:
+        list(pool.map(upload_one,manifest['assets']))
     final=api('PATCH',f"/releases/{release['id']}",{'draft':False,'prerelease':manifest.get('prerelease',False),'make_latest':'false'})
     result={'status':'PASS','url':final['html_url'],'releaseId':final['id'],'assets':len(manifest['assets']),'bytes':sum(x['bytes'] for x in manifest['assets']),'verified':'GitHub server SHA-256 equals every local manifest hash'}
     (ROOT/'.local').mkdir(exist_ok=True);(ROOT/'.local'/f'published-{tag}.json').write_text(json.dumps(result,indent=2),encoding='utf-8')

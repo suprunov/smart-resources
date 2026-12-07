@@ -1,0 +1,2 @@
+8bfd648ea96a3034ae8d95647bce1192ef352119ad3cb596684f2b4acd80521a  SMart-0.1.0-x64-Full.exe
+e5e3ba8c823f95f0efcbe414e3fc9d0d9e802297cf586b772780d264ede12ff3  SMart-0.1.0-x64-Online.exe
